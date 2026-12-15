@@ -95,12 +95,19 @@ var NOTIFICATIONS = [
 
 // 友情链接
 var FRIEND_LINKS = [
-  { name: 'GitHub', url: 'https://github.com', desc: '全球最大的代码托管平台' },
-  { name: '小红书 · 神机 SHENJI', url: 'https://www.xiaohongshu.com', desc: '小红书号 JY0000413，扫码关注' },
-  { name: '开源中国', url: 'https://www.oschina.net', desc: '国内开源技术社区' },
-  { name: '少数派', url: 'https://sspai.com', desc: '高效工作，品质生活' },
-  { name: '掘金', url: 'https://juejin.cn', desc: '开发者技术社区' },
-  { name: '阮一峰的网络日志', url: 'https://www.ruanyifeng.com', desc: '科技爱好者周刊' }
+  { name: '小红书', emoji: '📕', url: 'https://www.xiaohongshu.com/user/profile/662371840000000003030326', desc: '小红书号 JY0000413 · 扫码关注' },
+  { name: '神☯机 · SHENJI免费资源大全', emoji: '🎁', url: 'https://shenji-resource-workbench-09920.app.workbuddy.host/?sharecode=D3KACNHCUW', desc: '免费资源一站式大全' },
+  { name: '神☯机▪SHENJI爆款选题工作台', emoji: '🔥', url: 'https://viral-topic-distill-26900.app.workbuddy.host/?sharecode=ZHYWZ2LMR5', desc: '爆款选题灵感工作台' },
+  { name: '神☯机▪SHENJI▪IP品牌', emoji: '🏷️', url: 'https://shenji-website.app.workbuddy.host/?sharecode=4LURJKPOSR', desc: 'IP 品牌官方主页' },
+  { name: '雅思备考网', emoji: '📖', url: 'https://a775025d3fb18ebee.app.workbuddy.host/?sharecode=ZPAPPTY4KA', desc: '雅思备考资料与工具' },
+  { name: '神☯机▪SHENJI Skill 商店', emoji: '🛠️', url: 'https://skillpay.alipay.com/public/shenji-1314', desc: 'SHENJI Skill 技能商店' },
+  { name: '一卦天机 · 八字排盘', emoji: '☯️', url: 'https://cyber-fortune-27815.app.workbuddy.host/?sharecode=55KSUQ7TI5', desc: '八字排盘 · 一卦天机' },
+  { name: '神机·SHENJI·小豆码池', emoji: '🫘', url: 'https://xiaodou-code-pool-e54blnpc9ma.qoder.website/', desc: '小豆码池 · 资源分享' },
+  { name: '神☯机•SHENJI中小学智慧教育平台', emoji: '🎓', url: 'https://adda3229596a4f040.app.workbuddy.host/?source=pwa', desc: 'K12 智慧教育平台' },
+  { name: '神☯机▪SHENJI聊天助手', emoji: '💬', url: 'https://jev-chat-assistant.app.workbuddy.host/?sharecode=F5OLMAJWYQ#top', desc: 'SHENJI AI 聊天助手' },
+  { name: '神☯机▪IPFinal · IP 纯度检测', emoji: '🧪', url: 'https://ip-purity-check-31772.app.workbuddy.host/?sharecode=D26FJQPDM4', desc: 'IP 纯度检测工具' },
+  { name: 'AI漫剧全自动流水线', emoji: '🎬', url: 'https://lingfeng-ai-workbench.app.workbuddy.host/?sharecode=6HXGEIRCI3', desc: 'AI 漫剧全自动流水线' },
+  { name: 'AI资源聚合平台社区', emoji: '🤖', url: 'https://shenji4131.cc.cd', desc: 'AI 资源聚合平台社区' }
 ];
 
 // 赞助商

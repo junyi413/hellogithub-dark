@@ -481,7 +481,7 @@
     return `${pageHeader('🔗', '友情链接', '与优秀的社区一起，共建开源生态。')}
       <div class="friend-grid">${FRIEND_LINKS.map((f, i) => `
         <a class="friend-card" ${f.url.startsWith('http') ? `href="${f.url}" data-external="${esc(f.name)}" target="_blank"` : 'href="#"'}>
-          <div class="f-logo">${['🌐','📣','💻','⚡','🥝','📚'][i % 6]}</div>
+          <div class="f-logo">${f.emoji || ['🌐','📣','💻','⚡','🥝','📚'][i % 6]}</div>
           <div><h4>${esc(f.name)}</h4><p>${esc(f.desc)}</p></div>
         </a>`).join('')}</div>
       <div class="info-card" style="margin-top:20px;text-align:center"><p style="color:var(--text-3)">虚位以待，欢迎优质站点互换友链</p></div>`;
