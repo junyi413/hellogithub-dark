@@ -2,6 +2,9 @@
 
 本项目已配置好 **GitHub Pages 托管 + GitHub Actions 定时同步**：部署后是一个公开网址，原站数据更新后会自动同步、站点自动重新部署，全程零维护。
 
+> **线上地址**：https://junyi413.github.io/hellogithub-dark/
+> **仓库地址**：https://github.com/junyi413/hellogithub-dark
+
 ## 工作原理
 
 ```
