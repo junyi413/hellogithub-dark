@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>有趣的开源社区 - HelloGitHub</title>
+  <meta name="description" content="HelloGitHub 开源社区，专注于发现和分享有趣、入门级的开源项目。" />
+  <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- ============ 顶部导航 ============ -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="nav-left">
+        <a class="brand" href="#/" aria-label="首页">
+          <img src="./assets/logo.svg" alt="HelloGitHub" class="brand-logo" />
+          <span class="brand-name">HelloGitHub</span>
+        </a>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" class="icon"><path d="M21 21l-4.35-4.35M11 19a8 8 0 1 1 0-16 8 8 0 0 1 0 16z"/></svg>
+          <input type="text" id="searchInput" placeholder="搜索开源项目" autocomplete="off" />
+          <kbd>/</kbd>
+        </div>
+      </div>
+      <nav class="nav-center" aria-label="主导航">
+        <a href="#/" class="nav-link" data-nav="home">首页</a>
+        <a href="#/periodical" class="nav-link" data-nav="periodical">月刊</a>
+        <a href="#/rank" class="nav-link" data-nav="rank">榜单</a>
+        <a href="#/article" class="nav-link" data-nav="article">文章</a>
+      </nav>
+      <div class="nav-right">
+        <a href="#/submit" class="btn btn-gold btn-submit">提交项目</a>
+        <button class="lang-switch" id="langSwitch" title="切换语言">EN</button>
+        <button class="icon-btn theme-toggle" id="themeToggle" title="切换主题" aria-label="切换主题">
+          <svg viewBox="0 0 24 24" class="icon icon-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg viewBox="0 0 24 24" class="icon icon-moon"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <div class="user-menu" id="userMenu">
+          <button class="user-avatar" id="loginBtn">登录</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ 路由视图容器 ============ -->
+  <main id="app" class="app-root"><!-- JS 渲染 --></main>
+
+  <!-- 回到顶部 -->
+  <button class="back-to-top" id="backToTop" title="回到顶部" aria-label="回到顶部">
+    <svg viewBox="0 0 24 24" class="icon"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <!-- ============ 全局弹窗 ============ -->
+  <div class="modal-mask" id="modalRoot" hidden></div>
+
+  <!-- 外链跳转提示 -->
+  <div class="modal-mask" id="redirectModal" hidden>
+    <div class="modal redirect-modal">
+      <p class="redirect-tip">即将离开 HelloGitHub 社区，跳转到👇</p>
+      <p class="redirect-url" id="redirectUrl">https://github.com</p>
+      <div class="redirect-actions">
+        <button class="btn btn-ghost" id="redirectCancel">取消</button>
+        <a class="btn btn-gold" id="redirectGo" href="#" target="_blank" rel="noopener">立即跳转</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 提示 toast -->
+  <div class="toast-stack" id="toastStack"></div>
+
+  <script src="./data.js"></script>
+  <!-- 实时数据：由 sync.js 定时生成，存在则覆盖上方的内置快照（双击即用兜底） -->
+  <script src="./data-live.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
