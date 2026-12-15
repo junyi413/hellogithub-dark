@@ -1863,7 +1863,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.128",
     "date": "2026-11",
     "num": 128,
-    "title": "HelloGitHub 第 128 期",
+    "title": "ShenJiGitHub 第 128 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -1916,7 +1916,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.127",
     "date": "2026-10",
     "num": 127,
-    "title": "HelloGitHub 第 127 期",
+    "title": "ShenJiGitHub 第 127 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -1970,7 +1970,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.126",
     "date": "2026-09",
     "num": 126,
-    "title": "HelloGitHub 第 126 期",
+    "title": "ShenJiGitHub 第 126 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -2021,7 +2021,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.125",
     "date": "2026-08",
     "num": 125,
-    "title": "HelloGitHub 第 125 期",
+    "title": "ShenJiGitHub 第 125 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -2073,7 +2073,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.124",
     "date": "2026-07",
     "num": 124,
-    "title": "HelloGitHub 第 124 期",
+    "title": "ShenJiGitHub 第 124 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -2125,7 +2125,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.123",
     "date": "2026-06",
     "num": 123,
-    "title": "HelloGitHub 第 123 期",
+    "title": "ShenJiGitHub 第 123 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -2175,7 +2175,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.122",
     "date": "2026-05",
     "num": 122,
-    "title": "HelloGitHub 第 122 期",
+    "title": "ShenJiGitHub 第 122 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -2226,7 +2226,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.121",
     "date": "2026-04",
     "num": 121,
-    "title": "HelloGitHub 第 121 期",
+    "title": "ShenJiGitHub 第 121 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -2278,7 +2278,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.120",
     "date": "2026-03",
     "num": 120,
-    "title": "HelloGitHub 第 120 期",
+    "title": "ShenJiGitHub 第 120 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -2329,7 +2329,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.119",
     "date": "2026-02",
     "num": 119,
-    "title": "HelloGitHub 第 119 期",
+    "title": "ShenJiGitHub 第 119 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -2382,7 +2382,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.118",
     "date": "2026-01",
     "num": 118,
-    "title": "HelloGitHub 第 118 期",
+    "title": "ShenJiGitHub 第 118 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -2435,7 +2435,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.117",
     "date": "2025-12",
     "num": 117,
-    "title": "HelloGitHub 第 117 期",
+    "title": "ShenJiGitHub 第 117 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -2486,7 +2486,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.116",
     "date": "2025-11",
     "num": 116,
-    "title": "HelloGitHub 第 116 期",
+    "title": "ShenJiGitHub 第 116 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -2538,7 +2538,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.115",
     "date": "2025-10",
     "num": 115,
-    "title": "HelloGitHub 第 115 期",
+    "title": "ShenJiGitHub 第 115 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -2591,7 +2591,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.114",
     "date": "2025-09",
     "num": 114,
-    "title": "HelloGitHub 第 114 期",
+    "title": "ShenJiGitHub 第 114 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -2642,7 +2642,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.113",
     "date": "2025-08",
     "num": 113,
-    "title": "HelloGitHub 第 113 期",
+    "title": "ShenJiGitHub 第 113 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -2694,7 +2694,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.112",
     "date": "2025-07",
     "num": 112,
-    "title": "HelloGitHub 第 112 期",
+    "title": "ShenJiGitHub 第 112 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -2748,7 +2748,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.111",
     "date": "2025-06",
     "num": 111,
-    "title": "HelloGitHub 第 111 期",
+    "title": "ShenJiGitHub 第 111 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -2801,7 +2801,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.110",
     "date": "2025-05",
     "num": 110,
-    "title": "HelloGitHub 第 110 期",
+    "title": "ShenJiGitHub 第 110 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -2854,7 +2854,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.109",
     "date": "2025-04",
     "num": 109,
-    "title": "HelloGitHub 第 109 期",
+    "title": "ShenJiGitHub 第 109 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -2909,7 +2909,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.108",
     "date": "2025-03",
     "num": 108,
-    "title": "HelloGitHub 第 108 期",
+    "title": "ShenJiGitHub 第 108 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -2959,7 +2959,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.107",
     "date": "2025-02",
     "num": 107,
-    "title": "HelloGitHub 第 107 期",
+    "title": "ShenJiGitHub 第 107 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -3014,7 +3014,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.106",
     "date": "2025-01",
     "num": 106,
-    "title": "HelloGitHub 第 106 期",
+    "title": "ShenJiGitHub 第 106 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -3068,7 +3068,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.105",
     "date": "2024-12",
     "num": 105,
-    "title": "HelloGitHub 第 105 期",
+    "title": "ShenJiGitHub 第 105 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -3120,7 +3120,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.104",
     "date": "2024-11",
     "num": 104,
-    "title": "HelloGitHub 第 104 期",
+    "title": "ShenJiGitHub 第 104 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -3173,7 +3173,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.103",
     "date": "2024-10",
     "num": 103,
-    "title": "HelloGitHub 第 103 期",
+    "title": "ShenJiGitHub 第 103 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -3228,7 +3228,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.102",
     "date": "2024-09",
     "num": 102,
-    "title": "HelloGitHub 第 102 期",
+    "title": "ShenJiGitHub 第 102 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -3281,7 +3281,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.101",
     "date": "2024-08",
     "num": 101,
-    "title": "HelloGitHub 第 101 期",
+    "title": "ShenJiGitHub 第 101 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -3337,7 +3337,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.100",
     "date": "2024-07",
     "num": 100,
-    "title": "HelloGitHub 第 100 期",
+    "title": "ShenJiGitHub 第 100 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -3390,7 +3390,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.99",
     "date": "2024-06",
     "num": 99,
-    "title": "HelloGitHub 第 99 期",
+    "title": "ShenJiGitHub 第 99 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -3444,7 +3444,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.98",
     "date": "2024-05",
     "num": 98,
-    "title": "HelloGitHub 第 98 期",
+    "title": "ShenJiGitHub 第 98 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -3496,7 +3496,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.97",
     "date": "2024-04",
     "num": 97,
-    "title": "HelloGitHub 第 97 期",
+    "title": "ShenJiGitHub 第 97 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -3548,7 +3548,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.96",
     "date": "2024-03",
     "num": 96,
-    "title": "HelloGitHub 第 96 期",
+    "title": "ShenJiGitHub 第 96 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -3601,7 +3601,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.95",
     "date": "2024-02",
     "num": 95,
-    "title": "HelloGitHub 第 95 期",
+    "title": "ShenJiGitHub 第 95 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -3654,7 +3654,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.94",
     "date": "2024-01",
     "num": 94,
-    "title": "HelloGitHub 第 94 期",
+    "title": "ShenJiGitHub 第 94 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -3705,7 +3705,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.93",
     "date": "2023-12",
     "num": 93,
-    "title": "HelloGitHub 第 93 期",
+    "title": "ShenJiGitHub 第 93 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -3755,7 +3755,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.92",
     "date": "2023-11",
     "num": 92,
-    "title": "HelloGitHub 第 92 期",
+    "title": "ShenJiGitHub 第 92 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -3808,7 +3808,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.91",
     "date": "2023-10",
     "num": 91,
-    "title": "HelloGitHub 第 91 期",
+    "title": "ShenJiGitHub 第 91 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -3862,7 +3862,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.90",
     "date": "2023-09",
     "num": 90,
-    "title": "HelloGitHub 第 90 期",
+    "title": "ShenJiGitHub 第 90 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -3917,7 +3917,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.89",
     "date": "2023-08",
     "num": 89,
-    "title": "HelloGitHub 第 89 期",
+    "title": "ShenJiGitHub 第 89 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -3970,7 +3970,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.88",
     "date": "2023-07",
     "num": 88,
-    "title": "HelloGitHub 第 88 期",
+    "title": "ShenJiGitHub 第 88 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -4021,7 +4021,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.87",
     "date": "2023-06",
     "num": 87,
-    "title": "HelloGitHub 第 87 期",
+    "title": "ShenJiGitHub 第 87 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -4072,7 +4072,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.86",
     "date": "2023-05",
     "num": 86,
-    "title": "HelloGitHub 第 86 期",
+    "title": "ShenJiGitHub 第 86 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -4128,7 +4128,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.85",
     "date": "2023-04",
     "num": 85,
-    "title": "HelloGitHub 第 85 期",
+    "title": "ShenJiGitHub 第 85 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -4185,7 +4185,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.84",
     "date": "2023-03",
     "num": 84,
-    "title": "HelloGitHub 第 84 期",
+    "title": "ShenJiGitHub 第 84 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -4240,7 +4240,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.83",
     "date": "2023-02",
     "num": 83,
-    "title": "HelloGitHub 第 83 期",
+    "title": "ShenJiGitHub 第 83 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -4294,7 +4294,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.82",
     "date": "2023-01",
     "num": 82,
-    "title": "HelloGitHub 第 82 期",
+    "title": "ShenJiGitHub 第 82 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -4347,7 +4347,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.81",
     "date": "2022-12",
     "num": 81,
-    "title": "HelloGitHub 第 81 期",
+    "title": "ShenJiGitHub 第 81 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -4401,7 +4401,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.80",
     "date": "2022-11",
     "num": 80,
-    "title": "HelloGitHub 第 80 期",
+    "title": "ShenJiGitHub 第 80 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -4452,7 +4452,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.79",
     "date": "2022-10",
     "num": 79,
-    "title": "HelloGitHub 第 79 期",
+    "title": "ShenJiGitHub 第 79 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -4506,7 +4506,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.78",
     "date": "2022-09",
     "num": 78,
-    "title": "HelloGitHub 第 78 期",
+    "title": "ShenJiGitHub 第 78 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -4562,7 +4562,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.77",
     "date": "2022-08",
     "num": 77,
-    "title": "HelloGitHub 第 77 期",
+    "title": "ShenJiGitHub 第 77 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -4616,7 +4616,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.76",
     "date": "2022-07",
     "num": 76,
-    "title": "HelloGitHub 第 76 期",
+    "title": "ShenJiGitHub 第 76 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -4669,7 +4669,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.75",
     "date": "2022-06",
     "num": 75,
-    "title": "HelloGitHub 第 75 期",
+    "title": "ShenJiGitHub 第 75 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -4723,7 +4723,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.74",
     "date": "2022-05",
     "num": 74,
-    "title": "HelloGitHub 第 74 期",
+    "title": "ShenJiGitHub 第 74 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -4781,7 +4781,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.73",
     "date": "2022-04",
     "num": 73,
-    "title": "HelloGitHub 第 73 期",
+    "title": "ShenJiGitHub 第 73 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -4837,7 +4837,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.72",
     "date": "2022-03",
     "num": 72,
-    "title": "HelloGitHub 第 72 期",
+    "title": "ShenJiGitHub 第 72 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -4885,7 +4885,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.71",
     "date": "2022-02",
     "num": 71,
-    "title": "HelloGitHub 第 71 期",
+    "title": "ShenJiGitHub 第 71 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -4937,7 +4937,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.70",
     "date": "2022-01",
     "num": 70,
-    "title": "HelloGitHub 第 70 期",
+    "title": "ShenJiGitHub 第 70 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -4988,7 +4988,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.69",
     "date": "2021-12",
     "num": 69,
-    "title": "HelloGitHub 第 69 期",
+    "title": "ShenJiGitHub 第 69 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -5040,7 +5040,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.68",
     "date": "2021-11",
     "num": 68,
-    "title": "HelloGitHub 第 68 期",
+    "title": "ShenJiGitHub 第 68 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -5087,7 +5087,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.67",
     "date": "2021-10",
     "num": 67,
-    "title": "HelloGitHub 第 67 期",
+    "title": "ShenJiGitHub 第 67 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -5135,7 +5135,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.66",
     "date": "2021-09",
     "num": 66,
-    "title": "HelloGitHub 第 66 期",
+    "title": "ShenJiGitHub 第 66 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -5186,7 +5186,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.65",
     "date": "2021-08",
     "num": 65,
-    "title": "HelloGitHub 第 65 期",
+    "title": "ShenJiGitHub 第 65 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -5235,7 +5235,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.64",
     "date": "2021-07",
     "num": 64,
-    "title": "HelloGitHub 第 64 期",
+    "title": "ShenJiGitHub 第 64 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -5288,7 +5288,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.63",
     "date": "2021-06",
     "num": 63,
-    "title": "HelloGitHub 第 63 期",
+    "title": "ShenJiGitHub 第 63 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -5337,7 +5337,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.62",
     "date": "2021-05",
     "num": 62,
-    "title": "HelloGitHub 第 62 期",
+    "title": "ShenJiGitHub 第 62 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -5384,7 +5384,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.61",
     "date": "2021-04",
     "num": 61,
-    "title": "HelloGitHub 第 61 期",
+    "title": "ShenJiGitHub 第 61 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -5431,7 +5431,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.60",
     "date": "2021-03",
     "num": 60,
-    "title": "HelloGitHub 第 60 期",
+    "title": "ShenJiGitHub 第 60 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -5476,7 +5476,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.59",
     "date": "2021-02",
     "num": 59,
-    "title": "HelloGitHub 第 59 期",
+    "title": "ShenJiGitHub 第 59 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -5522,7 +5522,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.58",
     "date": "2021-01",
     "num": 58,
-    "title": "HelloGitHub 第 58 期",
+    "title": "ShenJiGitHub 第 58 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -5570,7 +5570,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.57",
     "date": "2020-12",
     "num": 57,
-    "title": "HelloGitHub 第 57 期",
+    "title": "ShenJiGitHub 第 57 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -5614,7 +5614,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.56",
     "date": "2020-11",
     "num": 56,
-    "title": "HelloGitHub 第 56 期",
+    "title": "ShenJiGitHub 第 56 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -5657,7 +5657,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.55",
     "date": "2020-10",
     "num": 55,
-    "title": "HelloGitHub 第 55 期",
+    "title": "ShenJiGitHub 第 55 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -5699,7 +5699,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.54",
     "date": "2020-09",
     "num": 54,
-    "title": "HelloGitHub 第 54 期",
+    "title": "ShenJiGitHub 第 54 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -5745,7 +5745,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.53",
     "date": "2020-08",
     "num": 53,
-    "title": "HelloGitHub 第 53 期",
+    "title": "ShenJiGitHub 第 53 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -5788,7 +5788,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.52",
     "date": "2020-07",
     "num": 52,
-    "title": "HelloGitHub 第 52 期",
+    "title": "ShenJiGitHub 第 52 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -5830,7 +5830,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.51",
     "date": "2020-06",
     "num": 51,
-    "title": "HelloGitHub 第 51 期",
+    "title": "ShenJiGitHub 第 51 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -5874,7 +5874,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.50",
     "date": "2020-05",
     "num": 50,
-    "title": "HelloGitHub 第 50 期",
+    "title": "ShenJiGitHub 第 50 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -5915,7 +5915,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.49",
     "date": "2020-04",
     "num": 49,
-    "title": "HelloGitHub 第 49 期",
+    "title": "ShenJiGitHub 第 49 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -5958,7 +5958,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.48",
     "date": "2020-03",
     "num": 48,
-    "title": "HelloGitHub 第 48 期",
+    "title": "ShenJiGitHub 第 48 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -5996,7 +5996,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.47",
     "date": "2020-02",
     "num": 47,
-    "title": "HelloGitHub 第 47 期",
+    "title": "ShenJiGitHub 第 47 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -6036,7 +6036,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.46",
     "date": "2020-01",
     "num": 46,
-    "title": "HelloGitHub 第 46 期",
+    "title": "ShenJiGitHub 第 46 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -6079,7 +6079,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.45",
     "date": "2019-12",
     "num": 45,
-    "title": "HelloGitHub 第 45 期",
+    "title": "ShenJiGitHub 第 45 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -6124,7 +6124,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.44",
     "date": "2019-11",
     "num": 44,
-    "title": "HelloGitHub 第 44 期",
+    "title": "ShenJiGitHub 第 44 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -6170,7 +6170,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.43",
     "date": "2019-10",
     "num": 43,
-    "title": "HelloGitHub 第 43 期",
+    "title": "ShenJiGitHub 第 43 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -6212,7 +6212,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.42",
     "date": "2019-09",
     "num": 42,
-    "title": "HelloGitHub 第 42 期",
+    "title": "ShenJiGitHub 第 42 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -6254,7 +6254,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.41",
     "date": "2019-08",
     "num": 41,
-    "title": "HelloGitHub 第 41 期",
+    "title": "ShenJiGitHub 第 41 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -6294,7 +6294,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.40",
     "date": "2019-07",
     "num": 40,
-    "title": "HelloGitHub 第 40 期",
+    "title": "ShenJiGitHub 第 40 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -6344,7 +6344,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.39",
     "date": "2019-06",
     "num": 39,
-    "title": "HelloGitHub 第 39 期",
+    "title": "ShenJiGitHub 第 39 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -6392,7 +6392,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.38",
     "date": "2019-05",
     "num": 38,
-    "title": "HelloGitHub 第 38 期",
+    "title": "ShenJiGitHub 第 38 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -6440,7 +6440,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.37",
     "date": "2019-04",
     "num": 37,
-    "title": "HelloGitHub 第 37 期",
+    "title": "ShenJiGitHub 第 37 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -6486,7 +6486,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.36",
     "date": "2019-03",
     "num": 36,
-    "title": "HelloGitHub 第 36 期",
+    "title": "ShenJiGitHub 第 36 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -6539,7 +6539,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.35",
     "date": "2019-02",
     "num": 35,
-    "title": "HelloGitHub 第 35 期",
+    "title": "ShenJiGitHub 第 35 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -6581,7 +6581,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.34",
     "date": "2019-01",
     "num": 34,
-    "title": "HelloGitHub 第 34 期",
+    "title": "ShenJiGitHub 第 34 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -6625,7 +6625,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.33",
     "date": "2018-12",
     "num": 33,
-    "title": "HelloGitHub 第 33 期",
+    "title": "ShenJiGitHub 第 33 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -6669,7 +6669,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.32",
     "date": "2018-11",
     "num": 32,
-    "title": "HelloGitHub 第 32 期",
+    "title": "ShenJiGitHub 第 32 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -6710,7 +6710,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.31",
     "date": "2018-10",
     "num": 31,
-    "title": "HelloGitHub 第 31 期",
+    "title": "ShenJiGitHub 第 31 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -6746,7 +6746,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.30",
     "date": "2018-09",
     "num": 30,
-    "title": "HelloGitHub 第 30 期",
+    "title": "ShenJiGitHub 第 30 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -6779,7 +6779,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.29",
     "date": "2018-08",
     "num": 29,
-    "title": "HelloGitHub 第 29 期",
+    "title": "ShenJiGitHub 第 29 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -6819,7 +6819,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.28",
     "date": "2018-07",
     "num": 28,
-    "title": "HelloGitHub 第 28 期",
+    "title": "ShenJiGitHub 第 28 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -6855,7 +6855,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.27",
     "date": "2018-06",
     "num": 27,
-    "title": "HelloGitHub 第 27 期",
+    "title": "ShenJiGitHub 第 27 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -6890,7 +6890,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.26",
     "date": "2018-05",
     "num": 26,
-    "title": "HelloGitHub 第 26 期",
+    "title": "ShenJiGitHub 第 26 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -6928,7 +6928,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.25",
     "date": "2018-04",
     "num": 25,
-    "title": "HelloGitHub 第 25 期",
+    "title": "ShenJiGitHub 第 25 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -6959,7 +6959,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.24",
     "date": "2018-03",
     "num": 24,
-    "title": "HelloGitHub 第 24 期",
+    "title": "ShenJiGitHub 第 24 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -6994,7 +6994,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.23",
     "date": "2018-02",
     "num": 23,
-    "title": "HelloGitHub 第 23 期",
+    "title": "ShenJiGitHub 第 23 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -7026,7 +7026,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.22",
     "date": "2018-01",
     "num": 22,
-    "title": "HelloGitHub 第 22 期",
+    "title": "ShenJiGitHub 第 22 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -7052,7 +7052,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.21",
     "date": "2017-12",
     "num": 21,
-    "title": "HelloGitHub 第 21 期",
+    "title": "ShenJiGitHub 第 21 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -7088,7 +7088,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.20",
     "date": "2017-11",
     "num": 20,
-    "title": "HelloGitHub 第 20 期",
+    "title": "ShenJiGitHub 第 20 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -7123,7 +7123,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.19",
     "date": "2017-10",
     "num": 19,
-    "title": "HelloGitHub 第 19 期",
+    "title": "ShenJiGitHub 第 19 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -7155,7 +7155,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.18",
     "date": "2017-09",
     "num": 18,
-    "title": "HelloGitHub 第 18 期",
+    "title": "ShenJiGitHub 第 18 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -7186,7 +7186,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.17",
     "date": "2017-08",
     "num": 17,
-    "title": "HelloGitHub 第 17 期",
+    "title": "ShenJiGitHub 第 17 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -7226,7 +7226,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.16",
     "date": "2017-07",
     "num": 16,
-    "title": "HelloGitHub 第 16 期",
+    "title": "ShenJiGitHub 第 16 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -7263,7 +7263,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.15",
     "date": "2017-06",
     "num": 15,
-    "title": "HelloGitHub 第 15 期",
+    "title": "ShenJiGitHub 第 15 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -7298,7 +7298,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.14",
     "date": "2017-05",
     "num": 14,
-    "title": "HelloGitHub 第 14 期",
+    "title": "ShenJiGitHub 第 14 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -7333,7 +7333,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.13",
     "date": "2017-04",
     "num": 13,
-    "title": "HelloGitHub 第 13 期",
+    "title": "ShenJiGitHub 第 13 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -7373,7 +7373,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.12",
     "date": "2017-03",
     "num": 12,
-    "title": "HelloGitHub 第 12 期",
+    "title": "ShenJiGitHub 第 12 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -7403,7 +7403,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.11",
     "date": "2017-02",
     "num": 11,
-    "title": "HelloGitHub 第 11 期",
+    "title": "ShenJiGitHub 第 11 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -7436,7 +7436,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.10",
     "date": "2017-01",
     "num": 10,
-    "title": "HelloGitHub 第 10 期",
+    "title": "ShenJiGitHub 第 10 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -7467,7 +7467,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.9",
     "date": "2016-12",
     "num": 9,
-    "title": "HelloGitHub 第 9 期",
+    "title": "ShenJiGitHub 第 9 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -7498,7 +7498,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.8",
     "date": "2016-11",
     "num": 8,
-    "title": "HelloGitHub 第 8 期",
+    "title": "ShenJiGitHub 第 8 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -7527,7 +7527,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.7",
     "date": "2016-10",
     "num": 7,
-    "title": "HelloGitHub 第 7 期",
+    "title": "ShenJiGitHub 第 7 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [
@@ -7556,7 +7556,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.6",
     "date": "2016-09",
     "num": 6,
-    "title": "HelloGitHub 第 6 期",
+    "title": "ShenJiGitHub 第 6 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#f97316",
     "items": [
@@ -7581,7 +7581,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.5",
     "date": "2016-08",
     "num": 5,
-    "title": "HelloGitHub 第 5 期",
+    "title": "ShenJiGitHub 第 5 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#10b981",
     "items": [
@@ -7605,7 +7605,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.4",
     "date": "2016-07",
     "num": 4,
-    "title": "HelloGitHub 第 4 期",
+    "title": "ShenJiGitHub 第 4 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#8b5cf6",
     "items": [
@@ -7630,7 +7630,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.3",
     "date": "2016-06",
     "num": 3,
-    "title": "HelloGitHub 第 3 期",
+    "title": "ShenJiGitHub 第 3 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#ec4899",
     "items": [
@@ -7651,7 +7651,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.2",
     "date": "2016-05",
     "num": 2,
-    "title": "HelloGitHub 第 2 期",
+    "title": "ShenJiGitHub 第 2 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#d4af37",
     "items": [
@@ -7675,7 +7675,7 @@ var LIVE_VOLUMES = [
     "vol": "Vol.1",
     "date": "2016-04",
     "num": 1,
-    "title": "HelloGitHub 第 1 期",
+    "title": "ShenJiGitHub 第 1 期",
     "desc": "本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。",
     "color": "#38bdf8",
     "items": [

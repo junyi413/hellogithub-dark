@@ -75,19 +75,19 @@ var PERIODICALS = [
 
 // 文章
 var ARTICLES = [
-  { title: '如何用 AI 智能体重构你的开发工作流？', author: 'HelloGitHub', date: '2026-12-08', category: 'AI', views: 12800, read: 8, emoji: '🤖' },
+  { title: '如何用 AI 智能体重构你的开发工作流？', author: 'ShenJiGitHub', date: '2026-12-08', category: 'AI', views: 12800, read: 8, emoji: '🤖' },
   { title: 'MCP 协议入门：让大模型连接万事万物', author: 'xueweihan', date: '2026-12-02', category: 'AI', views: 9600, read: 12, emoji: '🔌' },
   { title: 'Rust 语言：为什么越来越多项目选择它？', author: 'rustacean', date: '2026-11-25', category: '教程', views: 8200, read: 10, emoji: '🦀' },
   { title: '从零搭建属于自己的博客系统', author: 'coder-zhang', date: '2026-11-18', category: '实战', views: 7500, read: 15, emoji: '📝' },
   { title: 'GitHub Actions 自动化部署完全指南', author: 'devops-cn', date: '2026-11-10', category: '教程', views: 6800, read: 9, emoji: '⚙️' },
-  { title: '那些让我爱不释手的命令行工具', author: 'HelloGitHub', date: '2026-11-01', category: '分享', views: 11200, read: 6, emoji: '🖥️' },
+  { title: '那些让我爱不释手的命令行工具', author: 'ShenJiGitHub', date: '2026-11-01', category: '分享', views: 11200, read: 6, emoji: '🖥️' },
   { title: '前端性能优化：从 3 秒到 0.5 秒的实践', author: 'fe-expert', date: '2026-10-22', category: '实战', views: 5900, read: 14, emoji: '⚡' },
   { title: '开源许可证科普：MIT、Apache、GPL 怎么选？', author: 'opensource-guide', date: '2026-10-15', category: '科普', views: 4400, read: 7, emoji: '📜' }
 ];
 
 // 通知
 var NOTIFICATIONS = [
-  { id: 1, type: '系统', title: '欢迎加入 HelloGitHub', content: '感谢你的支持！在这里发现有趣、入门级的开源项目。', time: '2 小时前', read: false, emoji: '👋' },
+  { id: 1, type: '系统', title: '欢迎加入 ShenJiGitHub', content: '感谢你的支持！在这里发现有趣、入门级的开源项目。', time: '2 小时前', read: false, emoji: '👋' },
   { id: 2, type: '项目', title: '你收藏的项目有新动态', content: 'LongChat 发布了新版本，新增了多项实用功能。', time: '1 天前', read: false, emoji: '⭐' },
   { id: 3, type: '回复', title: '你的反馈已收到', content: '我们已认真阅读你的建议，会在后续版本中改进。', time: '3 天前', read: true, emoji: '💬' },
   { id: 4, type: '系统', title: '每日签到奖励', content: '恭喜获得 5 贡献值，坚持签到有惊喜！', time: '5 天前', read: true, emoji: '🎁' }
@@ -96,7 +96,7 @@ var NOTIFICATIONS = [
 // 友情链接
 var FRIEND_LINKS = [
   { name: 'GitHub', url: 'https://github.com', desc: '全球最大的代码托管平台' },
-  { name: 'HelloGitHub 公众号', url: '#', desc: '每周分享有趣开源项目' },
+  { name: '小红书 · 神机 SHENJI', url: 'https://www.xiaohongshu.com', desc: '小红书号 JY0000413，扫码关注' },
   { name: '开源中国', url: 'https://www.oschina.net', desc: '国内开源技术社区' },
   { name: '少数派', url: 'https://sspai.com', desc: '高效工作，品质生活' },
   { name: '掘金', url: 'https://juejin.cn', desc: '开发者技术社区' },

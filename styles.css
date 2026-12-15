@@ -1,5 +1,5 @@
 /* ============================================================
- * styles.css — HelloGitHub 暗黑金色主题（Dark Gold）
+ * styles.css — ShenJiGitHub 暗黑金色主题（Dark Gold）
  * 主色：金色 #d4af37 / #f5d76e，底色：深黑 #0a0a0b
  * 覆盖所有频道视图、表单、弹窗、响应式
  * ============================================================ */
@@ -245,9 +245,20 @@ button { cursor: pointer; border: none; background: none; }
 .coffee-emoji { font-size: 28px; }
 .coffee-head strong { font-size: 14px; color: var(--gold-light); }
 .coffee-head p { font-size: 12px; color: var(--text-3); }
-.qr-mock { width: 116px; height: 116px; margin: 14px auto; padding: 6px;
-  border: 1px solid var(--gold-border); border-radius: 9px; background: #fff; }
-.qr-mock svg { width: 100%; height: 100%; }
+.contact-tabs { display: flex; gap: 6px; margin: 12px 0 10px; }
+.contact-tab { flex: 1; padding: 7px 4px; font-size: 12px; font-weight: 600; cursor: pointer;
+  color: var(--text-3); background: var(--surface-2); border: 1px solid var(--border);
+  border-radius: 8px; transition: all .18s ease; }
+.contact-tab:hover { color: var(--gold-light); border-color: var(--gold-border); }
+.contact-tab.active { color: #1a1408; background: var(--gold-grad); border-color: transparent; }
+.qr-real { width: 100%; max-width: 180px; margin: 0 auto; padding: 8px; background: #fff;
+  border: 1px solid var(--gold-border); border-radius: 10px; }
+.qr-real img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.qr-caption { text-align: center; font-size: 11px; color: var(--gold-light); margin: 9px 0 8px; }
+.contact-mail { display: block; text-align: center; font-size: 12px; color: var(--text-2);
+  padding: 7px; border: 1px dashed var(--gold-border); border-radius: 8px; margin-bottom: 10px;
+  text-decoration: none; transition: all .18s ease; }
+.contact-mail:hover { color: var(--gold-light); background: var(--gold-soft); }
 .sponsor-logos { display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; padding-top: 4px; }
 .sp-logo { font-size: 11px; font-weight: 700; color: var(--text-2);
   border: 1px solid var(--border); border-radius: 6px; padding: 3px 8px; background: var(--surface-2); }
@@ -503,6 +514,15 @@ button { cursor: pointer; border: none; background: none; }
 .oauth-icon.gh { background: #24292f; }
 .oauth-icon.wx { background: #07c160; }
 .oauth-icon.gg { background: #4285f4; }
+/* 登录/注册 tab */
+.auth-tabs { display: flex; gap: 6px; margin: 14px 0 20px; padding: 4px;
+  background: var(--surface-2); border: 1px solid var(--border); border-radius: 11px; }
+.auth-tab { flex: 1; padding: 9px; font-size: 14px; font-weight: 700; cursor: pointer;
+  color: var(--text-3); background: transparent; border: none; border-radius: 8px; transition: all .18s ease; }
+.auth-tab.active { color: #1a1408; background: var(--gold-grad); box-shadow: 0 2px 10px rgba(212,175,55,.3); }
+.auth-modal .modal-form .field input { height: 44px; }
+.auth-err { font-size: 12px; color: #e57373; min-height: 16px; text-align: center; }
+.btn-block { width: 100%; }
 .modal-form { display: flex; flex-direction: column; gap: 14px; }
 .modal-form .field label { font-size: 12px; }
 .modal-actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 6px; }

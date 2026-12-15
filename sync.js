@@ -240,7 +240,7 @@ async function fetchVolumes() {
       vol: 'Vol.' + v.num,
       date: ym,
       num: v.num,
-      title: `HelloGitHub 第 ${v.num} 期`,
+      title: `ShenJiGitHub 第 ${v.num} 期`,
       desc: `本期精选入门级、有趣实用的开源项目，涵盖多个编程语言与领域。`,
       color: palette[i % palette.length]
     };

@@ -1,5 +1,5 @@
 /* ============================================================
- * app.js — HelloGitHub 全功能 SPA
+ * app.js — ShenJiGitHub 全功能 SPA
  * 路由：hash 路由；存储：localStorage（含 file:// 降级内存存储）
  * 所有功能纯前端实现，双击 index.html 即可使用。
  * ============================================================ */
@@ -47,6 +47,14 @@
     recommendSeed: 0,
     user: store.get('hg_user', null)
   };
+
+  /* ---------- 站主联系方式（真实码图，替换原站假二维码） ---------- */
+  const CONTACT_EMAIL = '744556604@qq.com';
+  const CONTACT_QS = [
+    { key: 'reward', file: 'reward.jpg', title: '赞赏码', label: '扫码赞赏 · 支持创作' },
+    { key: 'wechat', file: 'wechat.jpg', title: '微信', label: '扫码添加微信好友' },
+    { key: 'xiaohongshu', file: 'xiaohongshu.jpg', title: '小红书', label: '小红书号：JY0000413' }
+  ];
 
   /* ---------- Toast ---------- */
   function toast(msg, ms = 2200) {
@@ -180,7 +188,7 @@
           ${state.user
             ? `<p class="login-tip">欢迎回来，<b style="color:var(--gold-light)">${esc(state.user.name)}</b></p>
                <a href="#/profile" class="btn btn-gold btn-block">我的主页</a>`
-            : `<p class="login-tip">加入 HelloGitHub 社区</p>
+            : `<p class="login-tip">加入 ShenJiGitHub 社区</p>
                <button class="btn btn-gold btn-block" data-act="login">登录 / 注册</button>`}
         </div>
         <div class="side-card">
@@ -195,12 +203,13 @@
         </div>
         <div class="side-card coffee-card">
           <div class="coffee-head"><span class="coffee-emoji">☕</span>
-            <div><strong>Buy me a coffee</strong><p>请作者喝杯咖啡吧</p></div></div>
-          <div class="qr-mock"><svg viewBox="0 0 100 100" shape-rendering="crispEdges">
-            <rect width="100" height="100" fill="#fff"/><g fill="#111">
-            <path d="M8 8h28v28H8zm4 4v20h20V12zM14 14h8v8h-8zM22 26h6v6h-6zM64 8h28v28H64zm4 4v20h20V12zM70 14h8v8h-8zM78 26h10v6H78zM8 64h28v28H8zm4 4v20h20V68zM14 70h8v8h-8zM22 82h6v6h-6z"/>
-            <path d="M44 8h6v6h-6zM44 20h6v12h-6zM50 34h6v6h-6zM56 44h6v6h-6zM64 44h6v6h-6zM76 44h6v6h-6zM88 44h6v6h-6zM44 56h6v6h-6zM56 56h6v6h-6zM68 56h6v6h-6zM80 56h6v6h-6zM44 68h6v6h-6zM50 80h6v6h-6zM62 68h6v6h-6zM74 74h6v6h-6zM86 68h6v6h-6z"/>
-            </g></svg></div>
+            <div><strong>支持作者</strong><p>扫码赞赏 · 关注作者</p></div></div>
+          <div class="contact-tabs" id="contactTabs">
+            ${CONTACT_QS.map((q, i) => `<button class="contact-tab${i === 0 ? ' active' : ''}" data-qr="${q.key}">${esc(q.title)}</button>`).join('')}
+          </div>
+          <div class="qr-real"><img id="contactQrImg" src="./assets/qr/${CONTACT_QS[0].file}" alt="${esc(CONTACT_QS[0].title)}" /></div>
+          <p class="qr-caption" id="contactQrCaption">${esc(CONTACT_QS[0].label)}</p>
+          <a class="contact-mail" href="mailto:${CONTACT_EMAIL}">✉ ${CONTACT_EMAIL}</a>
           <div class="sponsor-logos">${SPONSORS.map((s) => `<span class="sp-logo">${esc(s.name)}</span>`).join('')}</div>
         </div>
         <div class="side-card about-card">
@@ -209,19 +218,17 @@
             <div class="stat"><span class="stat-num">${LIVE_STATS_APPLIED ? LIVE_STATS_APPLIED.repoTotal : '4567'}</span><span class="stat-label">开源项目</span></div>
           </div>
           <h3 class="about-title">关于本站</h3>
-          <p class="about-desc">HelloGitHub 是一个发现和分享有趣、入门级开源项目的平台。希望大家能够在这里找到编程的快乐、轻松搞定问题的技术方案、大呼过瘾的开源神器，顺其自然地开启开源之旅。</p>
+          <p class="about-desc">ShenJiGitHub 是一个发现和分享有趣、入门级开源项目的平台。希望大家能够在这里找到编程的快乐、轻松搞定问题的技术方案、大呼过瘾的开源神器，顺其自然地开启开源之旅。</p>
           ${LIVE_SYNC_APPLIED ? `<div class="sync-badge" title="数据由 sync.js 自动同步">🔄 数据更新于 ${esc(LIVE_SYNC_APPLIED)}</div>` : ''}
         </div>
         <div class="side-card links-card">
           <div class="link-grid">
             <a href="#/feedback">问题反馈</a><a href="#/feedback">商务合作</a>
             <a href="#/links">友情链接</a><a href="#/feedback">用户协议</a>
-            <a href="https://github.com/521xueweihan/HelloGitHub" data-external="社区源码">社区源码</a><a href="#/">站点地图</a>
+            <a href="https://github.com/junyi413/hellogithub-dark" data-external="社区源码">社区源码</a><a href="#/">站点地图</a>
           </div>
-          <div class="sponsor-line">服务器由 <b>ucloud</b> 提供 · 云存储由 <b>rustfs</b> 赞助</div>
-          <div class="sponsor-line">感谢 <b>SerpApi</b> 等赞助支持</div>
         </div>
-        <div class="footer-meta"><p>京ICP备17046648号-1 · 京公网安备11011402013237号</p><p>© 2026 HelloGitHub</p></div>
+        <div class="footer-meta"><p>© 2027 靐神☯机▪SHENJI</p></div>
       </aside>
     </div>`;
   }
@@ -284,7 +291,7 @@
     if (!cats.includes(state.articleCat)) state.articleCat = '全部';
     const list = state.articleCat === '全部' ? ARTICLES : ARTICLES.filter((a) => a.category === state.articleCat);
     const fmtViews = (v) => Number(v) >= 1000 ? (v / 1000).toFixed(1) + 'k' : String(v);
-    return `${pageHeader('📰', '技术文章', '优质技术文章与开源故事，数据实时同步自 HelloGitHub 社区。')}
+    return `${pageHeader('📰', '技术文章', '优质技术文章与开源故事，数据实时同步自开源社区。')}
       <div class="section-bar"><div class="chip-row">
         ${cats.map((c) => `<button class="chip ${state.articleCat === c ? 'active' : ''}" data-act="articleCat" data-cat="${c}">${c}</button>`).join('')}
       </div></div>
@@ -378,7 +385,7 @@
       <div class="profile-hero">
         <div class="profile-avatar">😎</div>
         <div class="profile-info"><h2>${esc(state.user.name)}</h2>
-          <p>通过 ${esc(state.user.platform)} 登录 · HelloGitHub 社区成员</p>
+          <p>通过 ${esc(state.user.platform)} 登录 · ShenJiGitHub 社区成员</p>
           <div class="profile-stats">
             <div class="ps"><b>${collections.length}</b><span>收藏夹</span></div>
             <div class="ps"><b>${saved.length}</b><span>收藏项目</span></div>
@@ -462,7 +469,7 @@
           <div class="counter" id="cFb">0 / 1000</div><div class="err" id="eFb"></div></div>
         <div class="field"><label>联系方式（选填）</label>
           <input type="text" id="fbContact" placeholder="微信 / 手机号 / 邮箱" /></div>
-        <div class="hint">你也可以直接联系作者：xueweihan（微信）</div>
+        <div class="hint">你也可以直接联系作者：邮箱 ${CONTACT_EMAIL} · 微信 / 小红书见首页侧栏「支持作者」</div>
         <div class="form-actions"><button type="submit" class="btn btn-gold">提交反馈</button></div>
       </form></div>`;
   }
@@ -715,8 +722,29 @@
     document.addEventListener('click', (e) => {
       const dd = $('#userDropdown');
       if (dd && !e.target.closest('.user-menu')) dd.remove();
-      const oauth = e.target.closest('.oauth-btn');
-      if (oauth) doLogin(oauth.dataset.platform);
+      // 登录弹窗内：tab 切换 / 切换登录注册 / 提交按钮
+      const authTab = e.target.closest('[data-auth-mode]');
+      if (authTab) { authMode = authTab.dataset.authMode; renderAuthModal(); return; }
+      const authSwitch = e.target.closest('[data-auth-switch]');
+      if (authSwitch) {
+        e.preventDefault();
+        authMode = authMode === 'login' ? 'register' : 'login';
+        renderAuthModal();
+        return;
+      }
+      // 联系方式码图切换
+      const qrTab = e.target.closest('[data-qr]');
+      if (qrTab) {
+        const q = CONTACT_QS.find((x) => x.key === qrTab.dataset.qr);
+        if (q) {
+          $$('#contactTabs .contact-tab').forEach((b) => b.classList.toggle('active', b === qrTab));
+          const img = $('#contactQrImg');
+          if (img) { img.src = './assets/qr/' + q.file; img.alt = q.title; }
+          const cap = $('#contactQrCaption');
+          if (cap) cap.textContent = q.label;
+        }
+        return;
+      }
       const menuItem = e.target.closest('[data-menu]');
       if (menuItem) {
         $('#userDropdown')?.remove();
@@ -724,6 +752,10 @@
         if (m === 'logout') doLogout();
         else location.hash = '#/' + m;
       }
+    });
+    // 登录/注册表单提交（事件委托，覆盖弹窗重渲染后的表单）
+    document.addEventListener('submit', (e) => {
+      if (e.target && e.target.id === 'authForm') handleAuthSubmit(e);
     });
 
     // 外链跳转弹窗按钮
@@ -753,28 +785,84 @@
     $('#userMenu').appendChild(dd);
   }
 
-  /* ---------- 登录 ---------- */
-  function openLogin() {
-    openModal(`<div class="modal">
+  /* ---------- 注册 / 登录（本地真实账号体系） ---------- */
+  // 账号存于 localStorage：hg_accounts = [{ name, email, pass }]
+  // 纯前端演示：密码仅做简单编码，不用于真实敏感场景。
+  const ACCOUNTS_KEY = 'hg_accounts';
+  const encodePass = (p) => { // 轻量编码（非加密，仅避免明文存储）
+    try { return btoa(unescape(encodeURIComponent(p))); } catch (_) { return p; }
+  };
+  const getAccounts = () => store.get(ACCOUNTS_KEY, []);
+
+  let authMode = 'login'; // 'login' | 'register'
+
+  function openLogin(mode = 'login') {
+    authMode = mode;
+    renderAuthModal();
+  }
+
+  function renderAuthModal(errMsg = '') {
+    const isLogin = authMode === 'login';
+    openModal(`<div class="modal auth-modal">
       <button class="modal-close" data-act="closeModal" aria-label="关闭">&times;</button>
       <div class="modal-logo"><img src="./assets/logo.svg" alt=""/></div>
-      <h2>选择登录方式</h2>
-      <p class="modal-sub">登录即表示同意 <a href="#/feedback">用户协议</a></p>
-      <div class="oauth-list">
-        <button class="oauth-btn" data-platform="GitHub"><span class="oauth-icon gh">GH</span>通过 GitHub 登录</button>
-        <button class="oauth-btn" data-platform="微信"><span class="oauth-icon wx">微</span>通过微信登录</button>
-        <button class="oauth-btn" data-platform="Google"><span class="oauth-icon gg">G</span>通过 Google 登录</button>
-      </div></div>`);
+      <h2>${isLogin ? '登录 ShenJiGitHub' : '注册 ShenJiGitHub'}</h2>
+      <div class="auth-tabs">
+        <button class="auth-tab${isLogin ? ' active' : ''}" data-auth-mode="login">登录</button>
+        <button class="auth-tab${!isLogin ? ' active' : ''}" data-auth-mode="register">注册</button>
+      </div>
+      <form id="authForm" class="modal-form" novalidate>
+        ${!isLogin ? `<div class="field"><label>昵称 <span class="req">*</span></label>
+          <input type="text" id="authName" placeholder="怎么称呼你" autocomplete="nickname" /></div>` : ''}
+        <div class="field"><label>邮箱 <span class="req">*</span></label>
+          <input type="email" id="authEmail" placeholder="you@example.com" autocomplete="email" /></div>
+        <div class="field"><label>密码 <span class="req">*</span></label>
+          <input type="password" id="authPass" placeholder="${isLogin ? '请输入密码' : '至少 6 位'}" autocomplete="${isLogin ? 'current-password' : 'new-password'}" /></div>
+        ${!isLogin ? `<div class="field"><label>确认密码 <span class="req">*</span></label>
+          <input type="password" id="authPass2" placeholder="再次输入密码" autocomplete="new-password" /></div>` : ''}
+        <div class="err auth-err" id="authErr">${esc(errMsg)}</div>
+        <button type="submit" class="btn btn-gold btn-block">${isLogin ? '登录' : '注册并登录'}</button>
+      </form>
+      <p class="modal-sub">${isLogin ? '还没有账号？' : '已有账号？'}<a href="#" data-auth-switch>${isLogin ? '立即注册' : '去登录'}</a></p>
+    </div>`);
   }
-  function doLogin(platform) {
-    const names = { GitHub: 'OctoCat', 微信: '开源爱好者', Google: 'GeekUser' };
-    state.user = { name: names[platform] || 'HelloGitHub 用户', platform };
-    store.set('hg_user', state.user);
+
+  function handleAuthSubmit(e) {
+    e.preventDefault();
+    const email = ($('#authEmail')?.value || '').trim().toLowerCase();
+    const pass = $('#authPass')?.value || '';
+    const accounts = getAccounts();
+    const errEl = $('#authErr');
+    const fail = (msg) => { if (errEl) errEl.textContent = msg; };
+    if (!email || !pass) return fail('请填写邮箱和密码');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return fail('邮箱格式不正确');
+
+    if (authMode === 'register') {
+      const name = ($('#authName')?.value || '').trim();
+      const pass2 = $('#authPass2')?.value || '';
+      if (!name) return fail('请填写昵称');
+      if (pass.length < 6) return fail('密码至少 6 位');
+      if (pass !== pass2) return fail('两次密码不一致');
+      if (accounts.some((a) => a.email === email)) return fail('该邮箱已注册，请直接登录');
+      accounts.push({ name, email, pass: encodePass(pass) });
+      store.set(ACCOUNTS_KEY, accounts);
+      finishLogin({ name, email, platform: '邮箱注册' }, `注册成功，欢迎 ${name}！`);
+    } else {
+      const acc = accounts.find((a) => a.email === email && a.pass === encodePass(pass));
+      if (!acc) return fail('邮箱或密码错误，请重试');
+      finishLogin({ name: acc.name, email: acc.email, platform: '邮箱登录' }, `欢迎回来，${acc.name}！`);
+    }
+  }
+
+  function finishLogin(user, msg) {
+    state.user = user;
+    store.set('hg_user', user);
     closeModal();
     updateLoginBtn();
-    toast(`欢迎回来，${state.user.name}！`);
+    toast(msg);
     if (currentPath() === '/profile') render();
   }
+
   function doLogout() {
     state.user = null;
     store.set('hg_user', null);
