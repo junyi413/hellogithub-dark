@@ -1,19 +1,19 @@
 /* ============================================================
  * data-live.js — 由 sync.js 自动生成，请勿手动修改
- * 同步时间：2026/12/15 16:50:37 (2026-12-15T08:50:37.731Z)
+ * 同步时间：2026/12/15 09:46:35 (2026-12-15T09:46:35.616Z)
  * 数据来源：https://api.hellogithub.com/v1
  * 项目：100 | 文章：20 | 月刊：128 期 / 128 期清单
  * ============================================================ */
-var LIVE_SYNC_TIME = "2026/12/15 16:50:37";
-var LIVE_SYNC_ISO = "2026-12-15T08:50:37.731Z";
-var LIVE_STATS = {"repoTotal":4567,"userTotal":71152};
+var LIVE_SYNC_TIME = "2026/12/15 09:46:35";
+var LIVE_SYNC_ISO = "2026-12-15T09:46:35.616Z";
+var LIVE_STATS = {"repoTotal":4567,"userTotal":71155};
 var LIVE_REPOS = [
   {
     "name": "LoongSage",
     "owner": "baidu-baige",
     "desc": "轻量易用的大模型强化学习框架",
     "lang": "Python",
-    "stars": 3141,
+    "stars": 3149,
     "starText": "3.1k",
     "forks": 21,
     "days": 17,
@@ -22,15 +22,14 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/baidu-baige_LoongSage.png"
+    ]
   },
   {
     "name": "motty",
     "owner": "t8y2",
     "desc": "集成 AI 助手的远程连接工具",
     "lang": "Go",
-    "stars": 4219,
+    "stars": 4231,
     "starText": "4.2k",
     "forks": 31,
     "days": 18,
@@ -39,15 +38,14 @@ var LIVE_REPOS = [
     "color": "#00ADD8",
     "tags": [
       "Go"
-    ],
-    "avatarLocal": "assets/avatars/t8y2_motty.jpeg"
+    ]
   },
   {
     "name": "github-chinese",
     "owner": "setube",
     "desc": "GitHub 界面汉化与增强插件",
     "lang": "TypeScript",
-    "stars": 4837,
+    "stars": 4850,
     "starText": "4.8k",
     "forks": 5,
     "days": 18,
@@ -56,15 +54,14 @@ var LIVE_REPOS = [
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/setube_github-chinese.jpeg"
+    ]
   },
   {
     "name": "ArcMD",
     "owner": "Ciao1019",
     "desc": "Arc 风格的 Markdown 编辑器",
     "lang": "Go",
-    "stars": 3588,
+    "stars": 3593,
     "starText": "3.6k",
     "forks": 11,
     "days": 18,
@@ -73,15 +70,14 @@ var LIVE_REPOS = [
     "color": "#00ADD8",
     "tags": [
       "Go"
-    ],
-    "avatarLocal": "assets/avatars/Ciao1019_ArcMD.png"
+    ]
   },
   {
     "name": "jiangshan-map",
     "owner": "DeanChensj",
     "desc": "可拖动时间轴的中国历史地图",
     "lang": "JavaScript",
-    "stars": 9759,
+    "stars": 9774,
     "starText": "9.8k",
     "forks": 7,
     "days": 36,
@@ -90,15 +86,14 @@ var LIVE_REPOS = [
     "color": "#f1e05a",
     "tags": [
       "JavaScript"
-    ],
-    "avatarLocal": "assets/avatars/DeanChensj_jiangshan-map.png"
+    ]
   },
   {
     "name": "Filee",
     "owner": "KnifeLemon",
     "desc": "拖一下就能转换格式的工具",
     "lang": "C#",
-    "stars": 6784,
+    "stars": 6789,
     "starText": "6.8k",
     "forks": 9,
     "days": 48,
@@ -107,15 +102,14 @@ var LIVE_REPOS = [
     "color": "#178600",
     "tags": [
       "C#"
-    ],
-    "avatarLocal": "assets/avatars/KnifeLemon_Filee.png"
+    ]
   },
   {
     "name": "snow-shot",
     "owner": "mg-chao",
     "desc": "免费开源的截图和录屏工具",
     "lang": "C++",
-    "stars": 2591,
+    "stars": 2600,
     "starText": "2.6k",
     "forks": 3,
     "days": 18,
@@ -124,16 +118,15 @@ var LIVE_REPOS = [
     "color": "#f34b7d",
     "tags": [
       "C++"
-    ],
-    "avatarLocal": "assets/avatars/mg-chao_snow-shot.jpeg"
+    ]
   },
   {
     "name": "video-shotcraft",
     "owner": "Vincentwei1021",
     "desc": "让 AI 帮你做产品宣传片",
     "lang": "TypeScript",
-    "stars": 2547,
-    "starText": "2.5k",
+    "stars": 2552,
+    "starText": "2.6k",
     "forks": 1,
     "days": 18,
     "avatar": "🔷",
@@ -141,15 +134,14 @@ var LIVE_REPOS = [
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/Vincentwei1021_video-shotcraft.jpeg"
+    ]
   },
   {
     "name": "HowToLiveBetter",
     "owner": "eternity4719",
     "desc": "《高性价比人生指南》",
     "lang": "HTML",
-    "stars": 9791,
+    "stars": 9798,
     "starText": "9.8k",
     "forks": 6,
     "days": 48,
@@ -158,15 +150,14 @@ var LIVE_REPOS = [
     "color": "#e34c26",
     "tags": [
       "HTML"
-    ],
-    "avatarLocal": "assets/avatars/eternity4719_HowToLiveBetter.png"
+    ]
   },
   {
     "name": "Papermorph",
     "owner": "DozenTwelve",
     "desc": "把课本变成会讲解的互动网页",
     "lang": "JavaScript",
-    "stars": 3676,
+    "stars": 3685,
     "starText": "3.7k",
     "forks": 0,
     "days": 18,
@@ -175,15 +166,14 @@ var LIVE_REPOS = [
     "color": "#f1e05a",
     "tags": [
       "JavaScript"
-    ],
-    "avatarLocal": "assets/avatars/DozenTwelve_Papermorph.jpeg"
+    ]
   },
   {
     "name": "oink",
     "owner": "oinkvm",
     "desc": "一套键鼠操控多台 Mac 和 PC",
     "lang": "Rust",
-    "stars": 2090,
+    "stars": 2094,
     "starText": "2.1k",
     "forks": 1,
     "days": 18,
@@ -192,15 +182,14 @@ var LIVE_REPOS = [
     "color": "#dea584",
     "tags": [
       "Rust"
-    ],
-    "avatarLocal": "assets/avatars/oinkvm_oink.png"
+    ]
   },
   {
     "name": "aerial-tv",
     "owner": "pengchujin",
     "desc": "给电视换上 Apple TV 风格的桌面",
     "lang": "Kotlin",
-    "stars": 7171,
+    "stars": 7174,
     "starText": "7.2k",
     "forks": 6,
     "days": 48,
@@ -209,15 +198,14 @@ var LIVE_REPOS = [
     "color": "#F18E33",
     "tags": [
       "Kotlin"
-    ],
-    "avatarLocal": "assets/avatars/pengchujin_aerial-tv.png"
+    ]
   },
   {
     "name": "word-atlas",
     "owner": "designfuchen",
     "desc": "一词一画的雅思背单词工具",
     "lang": "TypeScript",
-    "stars": 5283,
+    "stars": 5285,
     "starText": "5.3k",
     "forks": 3,
     "days": 48,
@@ -226,15 +214,14 @@ var LIVE_REPOS = [
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/designfuchen_word-atlas.png"
+    ]
   },
   {
     "name": "nectarlink",
     "owner": "thtbee",
     "desc": "安卓手机与电脑的互联工具",
     "lang": "Rust",
-    "stars": 2284,
+    "stars": 2286,
     "starText": "2.3k",
     "forks": 1,
     "days": 18,
@@ -243,15 +230,14 @@ var LIVE_REPOS = [
     "color": "#dea584",
     "tags": [
       "Rust"
-    ],
-    "avatarLocal": "assets/avatars/thtbee_nectarlink.png"
+    ]
   },
   {
     "name": "dsh-image-gen",
     "owner": "shanliuling",
     "desc": "DSH 的 AI 绘图插件",
     "lang": "TypeScript",
-    "stars": 2913,
+    "stars": 2917,
     "starText": "2.9k",
     "forks": 1,
     "days": 23,
@@ -260,15 +246,14 @@ var LIVE_REPOS = [
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/shanliuling_dsh-image-gen.jpeg"
+    ]
   },
   {
     "name": "openGym",
     "owner": "DuarteSantos8",
     "desc": "数据由自己掌控的健身记录应用",
     "lang": "JavaScript",
-    "stars": 3711,
+    "stars": 3712,
     "starText": "3.7k",
     "forks": 1,
     "days": 48,
@@ -277,15 +262,14 @@ var LIVE_REPOS = [
     "color": "#f1e05a",
     "tags": [
       "JavaScript"
-    ],
-    "avatarLocal": "assets/avatars/DuarteSantos8_openGym.png"
+    ]
   },
   {
     "name": "pixelfx",
     "owner": "patch-gg",
     "desc": "用代码生成的像素游戏特效库",
     "lang": "JavaScript",
-    "stars": 1851,
+    "stars": 1852,
     "starText": "1.9k",
     "forks": 0,
     "days": 18,
@@ -294,15 +278,14 @@ var LIVE_REPOS = [
     "color": "#f1e05a",
     "tags": [
       "JavaScript"
-    ],
-    "avatarLocal": "assets/avatars/patch-gg_pixelfx.png"
+    ]
   },
   {
     "name": "everything",
     "owner": "HeyPuter",
     "desc": "从零打造商业软件的开源替代品",
     "lang": "JavaScript",
-    "stars": 5886,
+    "stars": 5890,
     "starText": "5.9k",
     "forks": 1,
     "days": 48,
@@ -311,15 +294,14 @@ var LIVE_REPOS = [
     "color": "#f1e05a",
     "tags": [
       "JavaScript"
-    ],
-    "avatarLocal": "assets/avatars/HeyPuter_everything.png"
+    ]
   },
   {
     "name": "VioletToolBox",
     "owner": "Smart-Paocai",
     "desc": "开源的安卓刷机工具箱",
     "lang": "C#",
-    "stars": 2121,
+    "stars": 2123,
     "starText": "2.1k",
     "forks": 1,
     "days": 20,
@@ -328,15 +310,14 @@ var LIVE_REPOS = [
     "color": "#178600",
     "tags": [
       "C#"
-    ],
-    "avatarLocal": "assets/avatars/Smart-Paocai_VioletToolBox.jpeg"
+    ]
   },
   {
     "name": "mygo",
     "owner": "egoist",
     "desc": "纯 Go 的跨平台桌面开发框架",
     "lang": "Go",
-    "stars": 1730,
+    "stars": 1731,
     "starText": "1.7k",
     "forks": 1,
     "days": 18,
@@ -345,15 +326,14 @@ var LIVE_REPOS = [
     "color": "#00ADD8",
     "tags": [
       "Go"
-    ],
-    "avatarLocal": "assets/avatars/egoist_mygo.jpeg"
+    ]
   },
   {
     "name": "EditHere",
     "owner": "Inginnng",
     "desc": "用截图告诉 AI 界面该怎么改",
     "lang": "C++",
-    "stars": 2808,
+    "stars": 2809,
     "starText": "2.8k",
     "forks": 1,
     "days": 48,
@@ -362,15 +342,14 @@ var LIVE_REPOS = [
     "color": "#f34b7d",
     "tags": [
       "C++"
-    ],
-    "avatarLocal": "assets/avatars/Inginnng_EditHere.png"
+    ]
   },
   {
     "name": "colibri",
     "owner": "JustVugg",
     "desc": "无需显卡运行千亿参数模型",
     "lang": "C",
-    "stars": 3679,
+    "stars": 3680,
     "starText": "3.7k",
     "forks": 2,
     "days": 48,
@@ -379,15 +358,14 @@ var LIVE_REPOS = [
     "color": "#555555",
     "tags": [
       "C"
-    ],
-    "avatarLocal": "assets/avatars/JustVugg_colibri.jpeg"
+    ]
   },
   {
     "name": "cups-web",
     "owner": "hanxi",
     "desc": "把家用打印机变成网络打印服务",
     "lang": "Go",
-    "stars": 1425,
+    "stars": 1428,
     "starText": "1.4k",
     "forks": 0,
     "days": 18,
@@ -396,8 +374,7 @@ var LIVE_REPOS = [
     "color": "#00ADD8",
     "tags": [
       "Go"
-    ],
-    "avatarLocal": "assets/avatars/hanxi_cups-web.png"
+    ]
   },
   {
     "name": "kubai-icons",
@@ -413,15 +390,14 @@ var LIVE_REPOS = [
     "color": "#f1e05a",
     "tags": [
       "JavaScript"
-    ],
-    "avatarLocal": "assets/avatars/kubai087_kubai-icons.png"
+    ]
   },
   {
     "name": "geo-sleuth",
     "owner": "Oldcircle",
     "desc": "让 AI 看照片推断拍摄地点",
     "lang": "Python",
-    "stars": 1878,
+    "stars": 1884,
     "starText": "1.9k",
     "forks": 0,
     "days": 18,
@@ -430,32 +406,30 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/Oldcircle_geo-sleuth.jpeg"
+    ]
   },
   {
     "name": "cleanyourtv",
     "owner": "Gathin23",
     "desc": "让安卓电视清爽如 Apple TV",
     "lang": "Python",
-    "stars": 4584,
+    "stars": 4591,
     "starText": "4.6k",
     "forks": 2,
-    "days": 50,
+    "days": 49,
     "avatar": "🐍",
     "avatarUrl": "https://img.hellogithub.com/github_avatar/94786511.jpeg",
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/Gathin23_cleanyourtv.jpeg"
+    ]
   },
   {
     "name": "chimera-vocal-synth",
     "owner": "jamesondh",
     "desc": "模拟人体发声的人声合成器",
     "lang": "Rust",
-    "stars": 1286,
+    "stars": 1289,
     "starText": "1.3k",
     "forks": 0,
     "days": 18,
@@ -464,15 +438,14 @@ var LIVE_REPOS = [
     "color": "#dea584",
     "tags": [
       "Rust"
-    ],
-    "avatarLocal": "assets/avatars/jamesondh_chimera-vocal-synth.jpeg"
+    ]
   },
   {
     "name": "harness2",
     "owner": "google-research",
     "desc": "谷歌开源的智能体自我进化框架",
     "lang": "Python",
-    "stars": 3066,
+    "stars": 3068,
     "starText": "3.1k",
     "forks": 1,
     "days": 48,
@@ -481,16 +454,15 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/google-research_harness2.png"
+    ]
   },
   {
     "name": "hop",
     "owner": "Arjun-Ingole",
     "desc": "无需 U 盘安装双系统",
     "lang": "PowerShell",
-    "stars": 2249,
-    "starText": "2.2k",
+    "stars": 2252,
+    "starText": "2.3k",
     "forks": 0,
     "days": 18,
     "avatar": "📦",
@@ -498,15 +470,14 @@ var LIVE_REPOS = [
     "color": "#012456",
     "tags": [
       "PowerShell"
-    ],
-    "avatarLocal": "assets/avatars/Arjun-Ingole_hop.jpeg"
+    ]
   },
   {
     "name": "modern-web-guidance",
     "owner": "GoogleChrome",
     "desc": "让 AI 写出现代 Web 代码的技能包",
     "lang": "Other",
-    "stars": 1707,
+    "stars": 1708,
     "starText": "1.7k",
     "forks": 0,
     "days": 18,
@@ -515,15 +486,14 @@ var LIVE_REPOS = [
     "color": "#24292e",
     "tags": [
       "Other"
-    ],
-    "avatarLocal": "assets/avatars/GoogleChrome_modern-web-guidance.png"
+    ]
   },
   {
     "name": "agent-desktop",
     "owner": "vercel-labs",
     "desc": "让 AI 智能体操作桌面应用",
     "lang": "Rust",
-    "stars": 1752,
+    "stars": 1754,
     "starText": "1.8k",
     "forks": 0,
     "days": 18,
@@ -532,8 +502,7 @@ var LIVE_REPOS = [
     "color": "#dea584",
     "tags": [
       "Rust"
-    ],
-    "avatarLocal": "assets/avatars/vercel-labs_agent-desktop.png"
+    ]
   },
   {
     "name": "PicLite",
@@ -549,8 +518,7 @@ var LIVE_REPOS = [
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/amiaoapp_PicLite.png"
+    ]
   },
   {
     "name": "magpie",
@@ -566,15 +534,14 @@ var LIVE_REPOS = [
     "color": "#00ADD8",
     "tags": [
       "Go"
-    ],
-    "avatarLocal": "assets/avatars/yetone_magpie.jpeg"
+    ]
   },
   {
     "name": "DS-Bot",
     "owner": "Fei-Craft",
     "desc": "专为 DSH 设计的 AI 机器人团队",
     "lang": "JavaScript",
-    "stars": 1970,
+    "stars": 1974,
     "starText": "2.0k",
     "forks": 0,
     "days": 18,
@@ -583,15 +550,14 @@ var LIVE_REPOS = [
     "color": "#f1e05a",
     "tags": [
       "JavaScript"
-    ],
-    "avatarLocal": "assets/avatars/Fei-Craft_DS-Bot.jpeg"
+    ]
   },
   {
     "name": "swarm-cursors",
     "owner": "DhvanilPatel",
     "desc": "看一群光标重新绘制网页",
     "lang": "JavaScript",
-    "stars": 1250,
+    "stars": 1251,
     "starText": "1.3k",
     "forks": 0,
     "days": 18,
@@ -600,8 +566,7 @@ var LIVE_REPOS = [
     "color": "#f1e05a",
     "tags": [
       "JavaScript"
-    ],
-    "avatarLocal": "assets/avatars/DhvanilPatel_swarm-cursors.png"
+    ]
   },
   {
     "name": "velxio",
@@ -617,15 +582,14 @@ var LIVE_REPOS = [
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/davidmonterocrespo24_velxio.jpeg"
+    ]
   },
   {
     "name": "manimgx",
     "owner": "academa-labs",
     "desc": "更快的数学动画引擎",
     "lang": "Python",
-    "stars": 1838,
+    "stars": 1842,
     "starText": "1.8k",
     "forks": 1,
     "days": 48,
@@ -634,15 +598,14 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/academa-labs_manimgx.png"
+    ]
   },
   {
     "name": "DroidDeck",
     "owner": "Droid-Deck",
     "desc": "在安卓手机上玩 Steam 游戏",
     "lang": "Kotlin",
-    "stars": 2681,
+    "stars": 2683,
     "starText": "2.7k",
     "forks": 1,
     "days": 48,
@@ -651,15 +614,14 @@ var LIVE_REPOS = [
     "color": "#F18E33",
     "tags": [
       "Kotlin"
-    ],
-    "avatarLocal": "assets/avatars/Droid-Deck_DroidDeck.png"
+    ]
   },
   {
     "name": "window-sweaters",
     "owner": "saragordic",
     "desc": "给 Mac 窗口穿上毛衣",
     "lang": "C",
-    "stars": 2203,
+    "stars": 2205,
     "starText": "2.2k",
     "forks": 4,
     "days": 32,
@@ -668,15 +630,14 @@ var LIVE_REPOS = [
     "color": "#555555",
     "tags": [
       "C"
-    ],
-    "avatarLocal": "assets/avatars/saragordic_window-sweaters.jpeg"
+    ]
   },
   {
     "name": "handraw-style",
     "owner": "yang0",
     "desc": "手绘风格 AI 生图技能包",
     "lang": "HTML",
-    "stars": 8003,
+    "stars": 8004,
     "starText": "8.0k",
     "forks": 1,
     "days": 78,
@@ -685,8 +646,7 @@ var LIVE_REPOS = [
     "color": "#e34c26",
     "tags": [
       "HTML"
-    ],
-    "avatarLocal": "assets/avatars/yang0_handraw-style.png"
+    ]
   },
   {
     "name": "Lithe-IDEA",
@@ -696,21 +656,20 @@ var LIVE_REPOS = [
     "stars": 9715,
     "starText": "9.7k",
     "forks": 10,
-    "days": 63,
+    "days": 62,
     "avatar": "🐹",
     "avatarUrl": "https://img.hellogithub.com/github_avatar/159525154.jpeg",
     "color": "#00ADD8",
     "tags": [
       "Go"
-    ],
-    "avatarLocal": "assets/avatars/1lck_Lithe-IDEA.jpeg"
+    ]
   },
   {
     "name": "impeccable",
     "owner": "pbakaus",
     "desc": "让 AI 设计的界面更有品味",
     "lang": "Rust",
-    "stars": 2289,
+    "stars": 2291,
     "starText": "2.3k",
     "forks": 1,
     "days": 48,
@@ -719,15 +678,14 @@ var LIVE_REPOS = [
     "color": "#dea584",
     "tags": [
       "Rust"
-    ],
-    "avatarLocal": "assets/avatars/pbakaus_impeccable.jpeg"
+    ]
   },
   {
     "name": "Claude-Code-Game-Studios",
     "owner": "Donchitos",
     "desc": "用 Claude Code 组建游戏开发团队",
     "lang": "Shell",
-    "stars": 1190,
+    "stars": 1192,
     "starText": "1.2k",
     "forks": 0,
     "days": 18,
@@ -736,15 +694,14 @@ var LIVE_REPOS = [
     "color": "#89e051",
     "tags": [
       "Shell"
-    ],
-    "avatarLocal": "assets/avatars/Donchitos_Claude-Code-Game-Studios.png"
+    ]
   },
   {
     "name": "BrimDeck",
     "owner": "MoFeng2223",
     "desc": "查看 AI 编程额度的灵动岛",
     "lang": "C#",
-    "stars": 1052,
+    "stars": 1053,
     "starText": "1.1k",
     "forks": 0,
     "days": 18,
@@ -753,8 +710,7 @@ var LIVE_REPOS = [
     "color": "#178600",
     "tags": [
       "C#"
-    ],
-    "avatarLocal": "assets/avatars/MoFeng2223_BrimDeck.png"
+    ]
   },
   {
     "name": "NX2Apple",
@@ -770,15 +726,14 @@ var LIVE_REPOS = [
     "color": "#ffac45",
     "tags": [
       "Swift"
-    ],
-    "avatarLocal": "assets/avatars/LNPANDY_NX2Apple.jpeg"
+    ]
   },
   {
     "name": "DiPlay",
     "owner": "shihabal3amri",
     "desc": "在安卓设备上用 CarPlay",
     "lang": "Kotlin",
-    "stars": 1466,
+    "stars": 1468,
     "starText": "1.5k",
     "forks": 2,
     "days": 48,
@@ -787,16 +742,15 @@ var LIVE_REPOS = [
     "color": "#F18E33",
     "tags": [
       "Kotlin"
-    ],
-    "avatarLocal": "assets/avatars/shihabal3amri_DiPlay.jpeg"
+    ]
   },
   {
     "name": "phone-harness",
     "owner": "phone-harness",
     "desc": "让 AI 助手帮你操作手机的命令行工具",
     "lang": "Python",
-    "stars": 935,
-    "starText": "935",
+    "stars": 937,
+    "starText": "937",
     "forks": 0,
     "days": 18,
     "avatar": "🐍",
@@ -804,15 +758,14 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/phone-harness_phone-harness.png"
+    ]
   },
   {
     "name": "diagram-design",
     "owner": "cathrynlavery",
     "desc": "让 AI 画出有设计感的图",
     "lang": "HTML",
-    "stars": 3194,
+    "stars": 3196,
     "starText": "3.2k",
     "forks": 0,
     "days": 48,
@@ -821,8 +774,7 @@ var LIVE_REPOS = [
     "color": "#e34c26",
     "tags": [
       "HTML"
-    ],
-    "avatarLocal": "assets/avatars/cathrynlavery_diagram-design.jpeg"
+    ]
   },
   {
     "name": "UniMate",
@@ -838,15 +790,14 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/Friedrich-M_UniMate.jpeg"
+    ]
   },
   {
     "name": "omni-tools",
     "owner": "iib0011",
     "desc": "可自托管的全能在线工具箱",
     "lang": "TypeScript",
-    "stars": 1786,
+    "stars": 1787,
     "starText": "1.8k",
     "forks": 1,
     "days": 48,
@@ -855,15 +806,14 @@ var LIVE_REPOS = [
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/iib0011_omni-tools.jpeg"
+    ]
   },
   {
     "name": "wireshark",
     "owner": "wireshark",
     "desc": "跨平台的网络抓包分析工具",
     "lang": "C",
-    "stars": 1075,
+    "stars": 1077,
     "starText": "1.1k",
     "forks": 0,
     "days": 18,
@@ -872,8 +822,7 @@ var LIVE_REPOS = [
     "color": "#555555",
     "tags": [
       "C"
-    ],
-    "avatarLocal": "assets/avatars/wireshark_wireshark.png"
+    ]
   },
   {
     "name": "DeepInfer",
@@ -889,16 +838,15 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/deepseek-ai_DeepInfer.png"
+    ]
   },
   {
     "name": "canvas-ui",
     "owner": "DavidHDev",
     "desc": "为网页添加交互特效的组件库",
     "lang": "TypeScript",
-    "stars": 934,
-    "starText": "934",
+    "stars": 935,
+    "starText": "935",
     "forks": 0,
     "days": 18,
     "avatar": "🔷",
@@ -906,15 +854,14 @@ var LIVE_REPOS = [
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/DavidHDev_canvas-ui.png"
+    ]
   },
   {
     "name": "OpenBot",
     "owner": "ob-f",
     "desc": "用安卓手机打造低成本机器人",
     "lang": "Swift",
-    "stars": 1432,
+    "stars": 1435,
     "starText": "1.4k",
     "forks": 0,
     "days": 18,
@@ -923,15 +870,14 @@ var LIVE_REPOS = [
     "color": "#ffac45",
     "tags": [
       "Swift"
-    ],
-    "avatarLocal": "assets/avatars/ob-f_OpenBot.png"
+    ]
   },
   {
     "name": "web-ocean",
     "owner": "Noniv",
     "desc": "浏览器里的实时海面模拟器",
     "lang": "HTML",
-    "stars": 1441,
+    "stars": 1442,
     "starText": "1.4k",
     "forks": 0,
     "days": 18,
@@ -940,8 +886,7 @@ var LIVE_REPOS = [
     "color": "#e34c26",
     "tags": [
       "HTML"
-    ],
-    "avatarLocal": "assets/avatars/Noniv_web-ocean.jpeg"
+    ]
   },
   {
     "name": "esp32sim",
@@ -957,15 +902,14 @@ var LIVE_REPOS = [
     "color": "#dea584",
     "tags": [
       "Rust"
-    ],
-    "avatarLocal": "assets/avatars/mikroverk_esp32sim.png"
+    ]
   },
   {
     "name": "skills-manager",
     "owner": "xingkongliang",
     "desc": "统一管理 AI 技能包的工具",
     "lang": "Rust",
-    "stars": 5479,
+    "stars": 5481,
     "starText": "5.5k",
     "forks": 1,
     "days": 78,
@@ -974,8 +918,7 @@ var LIVE_REPOS = [
     "color": "#dea584",
     "tags": [
       "Rust"
-    ],
-    "avatarLocal": "assets/avatars/xingkongliang_skills-manager.png"
+    ]
   },
   {
     "name": "obscura",
@@ -991,15 +934,14 @@ var LIVE_REPOS = [
     "color": "#dea584",
     "tags": [
       "Rust"
-    ],
-    "avatarLocal": "assets/avatars/h4ckf0r0day_obscura.png"
+    ]
   },
   {
     "name": "srt-whiteboard-animation",
     "owner": "geeklee",
     "desc": "把字幕变成手绘动画",
     "lang": "Python",
-    "stars": 4159,
+    "stars": 4160,
     "starText": "4.2k",
     "forks": 0,
     "days": 78,
@@ -1008,15 +950,14 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/geeklee_srt-whiteboard-animation.png"
+    ]
   },
   {
     "name": "anatomy",
     "owner": "wheresryan22",
     "desc": "把技术概念画成会动的机械图",
     "lang": "JavaScript",
-    "stars": 1547,
+    "stars": 1548,
     "starText": "1.5k",
     "forks": 0,
     "days": 48,
@@ -1025,8 +966,7 @@ var LIVE_REPOS = [
     "color": "#f1e05a",
     "tags": [
       "JavaScript"
-    ],
-    "avatarLocal": "assets/avatars/wheresryan22_anatomy.jpeg"
+    ]
   },
   {
     "name": "pikvm",
@@ -1042,16 +982,15 @@ var LIVE_REPOS = [
     "color": "#24292e",
     "tags": [
       "Other"
-    ],
-    "avatarLocal": "assets/avatars/pikvm_pikvm.png"
+    ]
   },
   {
     "name": "esp32-iphone-agent",
     "owner": "onehumanbeing",
     "desc": "让 AI 自己操作苹果手机",
     "lang": "Swift",
-    "stars": 576,
-    "starText": "576",
+    "stars": 577,
+    "starText": "577",
     "forks": 0,
     "days": 18,
     "avatar": "🕊️",
@@ -1059,15 +998,14 @@ var LIVE_REPOS = [
     "color": "#ffac45",
     "tags": [
       "Swift"
-    ],
-    "avatarLocal": "assets/avatars/onehumanbeing_esp32-iphone-agent.png"
+    ]
   },
   {
     "name": "powercontext",
     "owner": "oceanbase",
     "desc": "让 AI 助手共享项目记忆",
     "lang": "Python",
-    "stars": 1074,
+    "stars": 1075,
     "starText": "1.1k",
     "forks": 0,
     "days": 18,
@@ -1076,8 +1014,7 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/oceanbase_powercontext.png"
+    ]
   },
   {
     "name": "LoongForge",
@@ -1093,15 +1030,14 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/baidu-baige_LoongForge.png"
+    ]
   },
   {
     "name": "edgeever",
     "owner": "tianma-if",
     "desc": "AI 原生的个人笔记应用",
     "lang": "TypeScript",
-    "stars": 4731,
+    "stars": 4733,
     "starText": "4.7k",
     "forks": 1,
     "days": 78,
@@ -1110,15 +1046,14 @@ var LIVE_REPOS = [
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/tianma-if_edgeever.jpeg"
+    ]
   },
   {
     "name": "Future-Style-Periodic-Table",
     "owner": "SeanWong17",
     "desc": "赛博朋克风格的元素周期表",
     "lang": "TypeScript",
-    "stars": 1145,
+    "stars": 1146,
     "starText": "1.1k",
     "forks": 1,
     "days": 48,
@@ -1127,15 +1062,14 @@ var LIVE_REPOS = [
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/SeanWong17_Future-Style-Periodic-Table.jpeg"
+    ]
   },
   {
     "name": "dashi-ppt-skill",
     "owner": "chuspeeism",
     "desc": "让 AI Agent 帮你做 PPT",
     "lang": "JavaScript",
-    "stars": 10243,
+    "stars": 10245,
     "starText": "10.2k",
     "forks": 5,
     "days": 109,
@@ -1144,15 +1078,14 @@ var LIVE_REPOS = [
     "color": "#f1e05a",
     "tags": [
       "JavaScript"
-    ],
-    "avatarLocal": "assets/avatars/chuspeeism_dashi-ppt-skill.jpeg"
+    ]
   },
   {
     "name": "astroterm",
     "owner": "da-luce",
     "desc": "终端里的天文馆",
     "lang": "C",
-    "stars": 1026,
+    "stars": 1028,
     "starText": "1.0k",
     "forks": 0,
     "days": 18,
@@ -1161,15 +1094,14 @@ var LIVE_REPOS = [
     "color": "#555555",
     "tags": [
       "C"
-    ],
-    "avatarLocal": "assets/avatars/da-luce_astroterm.jpeg"
+    ]
   },
   {
     "name": "artemis",
     "owner": "google",
     "desc": "谷歌开源的 AI 手机自动化工具",
     "lang": "Python",
-    "stars": 1656,
+    "stars": 1657,
     "starText": "1.7k",
     "forks": 0,
     "days": 48,
@@ -1178,8 +1110,7 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/google_artemis.png"
+    ]
   },
   {
     "name": "lexe",
@@ -1195,8 +1126,7 @@ var LIVE_REPOS = [
     "color": "#dea584",
     "tags": [
       "Rust"
-    ],
-    "avatarLocal": "assets/avatars/Ray-D-Song_lexe.png"
+    ]
   },
   {
     "name": "DEsk",
@@ -1212,8 +1142,7 @@ var LIVE_REPOS = [
     "color": "#555555",
     "tags": [
       "C"
-    ],
-    "avatarLocal": "assets/avatars/fyzugx_DEsk.png"
+    ]
   },
   {
     "name": "GeoLibre",
@@ -1229,8 +1158,7 @@ var LIVE_REPOS = [
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/opengeos_GeoLibre.png"
+    ]
   },
   {
     "name": "gpu-unlock",
@@ -1246,15 +1174,14 @@ var LIVE_REPOS = [
     "color": "#555555",
     "tags": [
       "C"
-    ],
-    "avatarLocal": "assets/avatars/Zagitta_gpu-unlock.png"
+    ]
   },
   {
     "name": "DeskBox",
     "owner": "Tianyu199509",
     "desc": "让 Windows 桌面井然有序",
     "lang": "C#",
-    "stars": 15133,
+    "stars": 15139,
     "starText": "15.1k",
     "forks": 14,
     "days": 109,
@@ -1263,16 +1190,15 @@ var LIVE_REPOS = [
     "color": "#178600",
     "tags": [
       "C#"
-    ],
-    "avatarLocal": "assets/avatars/Tianyu199509_DeskBox.png"
+    ]
   },
   {
     "name": "DiscImageStudio",
     "owner": "JiaFeiMiao-K-Cat",
     "desc": "在光盘上刻出图案的工具",
     "lang": "C#",
-    "stars": 836,
-    "starText": "836",
+    "stars": 838,
+    "starText": "838",
     "forks": 0,
     "days": 18,
     "avatar": "📦",
@@ -1280,8 +1206,7 @@ var LIVE_REPOS = [
     "color": "#178600",
     "tags": [
       "C#"
-    ],
-    "avatarLocal": "assets/avatars/JiaFeiMiao-K-Cat_DiscImageStudio.png"
+    ]
   },
   {
     "name": "openshell",
@@ -1297,8 +1222,7 @@ var LIVE_REPOS = [
     "color": "#dea584",
     "tags": [
       "Rust"
-    ],
-    "avatarLocal": "assets/avatars/ai-openshell_openshell.png"
+    ]
   },
   {
     "name": "tendedero",
@@ -1314,15 +1238,14 @@ var LIVE_REPOS = [
     "color": "#ffac45",
     "tags": [
       "Swift"
-    ],
-    "avatarLocal": "assets/avatars/alejandrobujan_tendedero.png"
+    ]
   },
   {
     "name": "pywinauto",
     "owner": "pywinauto",
     "desc": "用 Python 自动操作 Windows 桌面应用",
     "lang": "Python",
-    "stars": 1753,
+    "stars": 1754,
     "starText": "1.8k",
     "forks": 0,
     "days": 48,
@@ -1331,15 +1254,14 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/pywinauto_pywinauto.png"
+    ]
   },
   {
     "name": "book-to-skill",
     "owner": "virgiliojr94",
     "desc": "把技术书变成智能体技能",
     "lang": "Python",
-    "stars": 9504,
+    "stars": 9507,
     "starText": "9.5k",
     "forks": 4,
     "days": 109,
@@ -1348,16 +1270,15 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/virgiliojr94_book-to-skill.jpeg"
+    ]
   },
   {
     "name": "gatus",
     "owner": "TwiN",
     "desc": "可自托管的服务状态监控工具",
     "lang": "Go",
-    "stars": 961,
-    "starText": "961",
+    "stars": 962,
+    "starText": "962",
     "forks": 0,
     "days": 18,
     "avatar": "🐹",
@@ -1365,8 +1286,7 @@ var LIVE_REPOS = [
     "color": "#00ADD8",
     "tags": [
       "Go"
-    ],
-    "avatarLocal": "assets/avatars/TwiN_gatus.png"
+    ]
   },
   {
     "name": "kornia",
@@ -1382,15 +1302,14 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/kornia_kornia.png"
+    ]
   },
   {
     "name": "auto-ontology",
     "owner": "NVIDIA",
     "desc": "帮 AI 看懂业务数据的框架",
     "lang": "Python",
-    "stars": 1028,
+    "stars": 1030,
     "starText": "1.0k",
     "forks": 0,
     "days": 18,
@@ -1399,16 +1318,15 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/NVIDIA_auto-ontology.png"
+    ]
   },
   {
     "name": "ForesightJS",
     "owner": "spaansba",
     "desc": "预测用户意图的网页预加载库",
     "lang": "TypeScript",
-    "stars": 725,
-    "starText": "725",
+    "stars": 728,
+    "starText": "728",
     "forks": 0,
     "days": 18,
     "avatar": "🔷",
@@ -1416,8 +1334,7 @@ var LIVE_REPOS = [
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/spaansba_ForesightJS.jpeg"
+    ]
   },
   {
     "name": "trash-cli",
@@ -1433,16 +1350,15 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/andreafrancia_trash-cli.jpeg"
+    ]
   },
   {
     "name": "asd-ste100-skill",
     "owner": "danyuchn",
     "desc": "用简化英语改写 AI 指令",
     "lang": "Python",
-    "stars": 731,
-    "starText": "731",
+    "stars": 732,
+    "starText": "732",
     "forks": 1,
     "days": 48,
     "avatar": "🐍",
@@ -1450,15 +1366,14 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/danyuchn_asd-ste100-skill.png"
+    ]
   },
   {
     "name": "iPhoneMirror",
     "owner": "RayrenSX",
     "desc": "Windows 上的 iPhone 投屏工具",
     "lang": "C#",
-    "stars": 2429,
+    "stars": 2431,
     "starText": "2.4k",
     "forks": 0,
     "days": 78,
@@ -1467,8 +1382,7 @@ var LIVE_REPOS = [
     "color": "#178600",
     "tags": [
       "C#"
-    ],
-    "avatarLocal": "assets/avatars/RayrenSX_iPhoneMirror.jpeg"
+    ]
   },
   {
     "name": "figures4papers",
@@ -1484,16 +1398,15 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/ChenLiu-1996_figures4papers.jpeg"
+    ]
   },
   {
     "name": "navigation2",
     "owner": "ros-navigation",
     "desc": "开源的移动机器人导航框架",
     "lang": "C++",
-    "stars": 724,
-    "starText": "724",
+    "stars": 725,
+    "starText": "725",
     "forks": 0,
     "days": 48,
     "avatar": "⚙️",
@@ -1501,8 +1414,7 @@ var LIVE_REPOS = [
     "color": "#f34b7d",
     "tags": [
       "C++"
-    ],
-    "avatarLocal": "assets/avatars/ros-navigation_navigation2.png"
+    ]
   },
   {
     "name": "PMail",
@@ -1518,15 +1430,14 @@ var LIVE_REPOS = [
     "color": "#00ADD8",
     "tags": [
       "Go"
-    ],
-    "avatarLocal": "assets/avatars/Jinnrry_PMail.jpeg"
+    ]
   },
   {
     "name": "watermarks-remover",
     "owner": "guillaumemeyer",
     "desc": "清除 AI 水印的工具",
     "lang": "Python",
-    "stars": 4537,
+    "stars": 4539,
     "starText": "4.5k",
     "forks": 1,
     "days": 109,
@@ -1535,15 +1446,14 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/guillaumemeyer_watermarks-remover.jpeg"
+    ]
   },
   {
     "name": "openmouse",
     "owner": "OpenMouse-Project",
     "desc": "免装驱动的网页版游戏鼠标设置工具",
     "lang": "TypeScript",
-    "stars": 2987,
+    "stars": 2988,
     "starText": "3.0k",
     "forks": 0,
     "days": 78,
@@ -1552,8 +1462,7 @@ var LIVE_REPOS = [
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/OpenMouse-Project_openmouse.png"
+    ]
   },
   {
     "name": "miniserve",
@@ -1569,15 +1478,14 @@ var LIVE_REPOS = [
     "color": "#dea584",
     "tags": [
       "Rust"
-    ],
-    "avatarLocal": "assets/avatars/svenstaro_miniserve.jpeg"
+    ]
   },
   {
     "name": "ego-lite",
     "owner": "citrolabs",
     "desc": "与 AI 智能体共用且互不干扰的浏览器",
     "lang": "JavaScript",
-    "stars": 1702,
+    "stars": 1703,
     "starText": "1.7k",
     "forks": 1,
     "days": 78,
@@ -1586,8 +1494,7 @@ var LIVE_REPOS = [
     "color": "#f1e05a",
     "tags": [
       "JavaScript"
-    ],
-    "avatarLocal": "assets/avatars/citrolabs_ego-lite.png"
+    ]
   },
   {
     "name": "microduck",
@@ -1603,8 +1510,7 @@ var LIVE_REPOS = [
     "color": "#dea584",
     "tags": [
       "Rust"
-    ],
-    "avatarLocal": "assets/avatars/pollen-robotics_microduck.png"
+    ]
   },
   {
     "name": "deepseek-harness",
@@ -1620,15 +1526,14 @@ var LIVE_REPOS = [
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/deepseek-ai_deepseek-harness.png"
+    ]
   },
   {
     "name": "prehistoric-animal-museum",
     "owner": "s010s",
     "desc": "陪孩子在线逛史前动物博物馆",
     "lang": "TypeScript",
-    "stars": 6541,
+    "stars": 6543,
     "starText": "6.5k",
     "forks": 2,
     "days": 109,
@@ -1637,15 +1542,14 @@ var LIVE_REPOS = [
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/s010s_prehistoric-animal-museum.png"
+    ]
   },
   {
     "name": "WindInput",
     "owner": "huanfeng",
     "desc": "Rust 写的开源中文输入法",
     "lang": "Rust",
-    "stars": 7196,
+    "stars": 7198,
     "starText": "7.2k",
     "forks": 15,
     "days": 109,
@@ -1654,8 +1558,7 @@ var LIVE_REPOS = [
     "color": "#dea584",
     "tags": [
       "Rust"
-    ],
-    "avatarLocal": "assets/avatars/huanfeng_WindInput.png"
+    ]
   },
   {
     "name": "YuE",
@@ -1671,15 +1574,14 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/multimodal-art-projection_YuE.png"
+    ]
   },
   {
     "name": "orca",
     "owner": "stablyai",
     "desc": "让多个 AI 编程智能体并行开发的 IDE",
     "lang": "TypeScript",
-    "stars": 1869,
+    "stars": 1871,
     "starText": "1.9k",
     "forks": 0,
     "days": 78,
@@ -1688,8 +1590,7 @@ var LIVE_REPOS = [
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/stablyai_orca.png"
+    ]
   },
   {
     "name": "linux-basics-for-hackers-notes",
@@ -1705,8 +1606,7 @@ var LIVE_REPOS = [
     "color": "#24292e",
     "tags": [
       "Other"
-    ],
-    "avatarLocal": "assets/avatars/ahegazy0_linux-basics-for-hackers-notes.jpeg"
+    ]
   }
 ];
 var LIVE_TAGS = [
@@ -1772,7 +1672,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2026-01-06",
     "category": "原创",
-    "views": 5241,
+    "views": 5243,
     "read": 6,
     "emoji": "📰",
     "aid": "6df8440e2da1436da00544d334151768"
@@ -1782,7 +1682,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-12-10",
     "category": "原创",
-    "views": 4001,
+    "views": 4002,
     "read": 5,
     "emoji": "📰",
     "aid": "a4841c1c43784112b4d540e05062bdf5"
@@ -1802,7 +1702,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-11-05",
     "category": "原创",
-    "views": 2065,
+    "views": 2066,
     "read": 4,
     "emoji": "📰",
     "aid": "6b00e420133549ecbf1e791dbfb08db1"
@@ -1842,7 +1742,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-08-12",
     "category": "原创",
-    "views": 2853,
+    "views": 2854,
     "read": 4,
     "emoji": "📰",
     "aid": "9d65ad5abed9409fb2d82fa2666dd54f"
