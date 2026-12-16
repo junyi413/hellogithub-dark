@@ -1,22 +1,22 @@
 /* ============================================================
  * data-live.js — 由 sync.js 自动生成，请勿手动修改
- * 同步时间：2026/12/16 15:45:24 (2026-12-16T15:45:24.828Z)
+ * 同步时间：2026/12/16 22:51:54 (2026-12-16T22:51:54.319Z)
  * 数据来源：https://api.hellogithub.com/v1
  * 项目：100 | 文章：20 | 月刊：128 期 / 128 期清单
  * ============================================================ */
-var LIVE_SYNC_TIME = "2026/12/16 15:45:24";
-var LIVE_SYNC_ISO = "2026-12-16T15:45:24.828Z";
-var LIVE_STATS = {"repoTotal":4567,"userTotal":71304};
+var LIVE_SYNC_TIME = "2026/12/16 22:51:54";
+var LIVE_SYNC_ISO = "2026-12-16T22:51:54.319Z";
+var LIVE_STATS = {"repoTotal":4567,"userTotal":71316};
 var LIVE_REPOS = [
   {
     "name": "LoongSage",
     "owner": "baidu-baige",
     "desc": "轻量易用的大模型强化学习框架",
     "lang": "Python",
-    "stars": 3369,
+    "stars": 3378,
     "starText": "3.4k",
     "forks": 21,
-    "days": 18,
+    "days": 19,
     "avatar": "🐍",
     "avatarUrl": "https://img.hellogithub.com/github_avatar/251454410.png",
     "color": "#3572A5",
@@ -29,7 +29,7 @@ var LIVE_REPOS = [
     "owner": "setube",
     "desc": "GitHub 界面汉化与增强插件",
     "lang": "TypeScript",
-    "stars": 5178,
+    "stars": 5213,
     "starText": "5.2k",
     "forks": 5,
     "days": 19,
@@ -45,7 +45,7 @@ var LIVE_REPOS = [
     "owner": "t8y2",
     "desc": "集成 AI 助手的远程连接工具",
     "lang": "Go",
-    "stars": 4482,
+    "stars": 4497,
     "starText": "4.5k",
     "forks": 32,
     "days": 19,
@@ -61,7 +61,7 @@ var LIVE_REPOS = [
     "owner": "Ciao1019",
     "desc": "Arc 风格的 Markdown 编辑器",
     "lang": "Go",
-    "stars": 3768,
+    "stars": 3776,
     "starText": "3.8k",
     "forks": 11,
     "days": 19,
@@ -77,10 +77,10 @@ var LIVE_REPOS = [
     "owner": "DeanChensj",
     "desc": "可拖动时间轴的中国历史地图",
     "lang": "JavaScript",
-    "stars": 10050,
+    "stars": 10071,
     "starText": "10.1k",
     "forks": 7,
-    "days": 37,
+    "days": 38,
     "avatar": "🟨",
     "avatarUrl": "https://img.hellogithub.com/github_avatar/9414763.png",
     "color": "#f1e05a",
@@ -93,7 +93,7 @@ var LIVE_REPOS = [
     "owner": "KnifeLemon",
     "desc": "拖一下就能转换格式的工具",
     "lang": "C#",
-    "stars": 6903,
+    "stars": 6912,
     "starText": "6.9k",
     "forks": 9,
     "days": 49,
@@ -109,7 +109,7 @@ var LIVE_REPOS = [
     "owner": "mg-chao",
     "desc": "免费开源的截图和录屏工具",
     "lang": "C++",
-    "stars": 2768,
+    "stars": 2784,
     "starText": "2.8k",
     "forks": 3,
     "days": 19,
@@ -125,7 +125,7 @@ var LIVE_REPOS = [
     "owner": "Vincentwei1021",
     "desc": "让 AI 帮你做产品宣传片",
     "lang": "TypeScript",
-    "stars": 2686,
+    "stars": 2693,
     "starText": "2.7k",
     "forks": 1,
     "days": 19,
@@ -141,7 +141,7 @@ var LIVE_REPOS = [
     "owner": "eternity4719",
     "desc": "《高性价比人生指南》",
     "lang": "HTML",
-    "stars": 9986,
+    "stars": 9993,
     "starText": "10.0k",
     "forks": 6,
     "days": 49,
@@ -157,7 +157,7 @@ var LIVE_REPOS = [
     "owner": "DozenTwelve",
     "desc": "把课本变成会讲解的互动网页",
     "lang": "JavaScript",
-    "stars": 3873,
+    "stars": 3892,
     "starText": "3.9k",
     "forks": 0,
     "days": 19,
@@ -173,7 +173,7 @@ var LIVE_REPOS = [
     "owner": "oinkvm",
     "desc": "一套键鼠操控多台 Mac 和 PC",
     "lang": "Rust",
-    "stars": 2220,
+    "stars": 2233,
     "starText": "2.2k",
     "forks": 1,
     "days": 19,
@@ -189,7 +189,7 @@ var LIVE_REPOS = [
     "owner": "pengchujin",
     "desc": "给电视换上 Apple TV 风格的桌面",
     "lang": "Kotlin",
-    "stars": 7285,
+    "stars": 7297,
     "starText": "7.3k",
     "forks": 6,
     "days": 49,
@@ -205,7 +205,7 @@ var LIVE_REPOS = [
     "owner": "thtbee",
     "desc": "安卓手机与电脑的互联工具",
     "lang": "Rust",
-    "stars": 2433,
+    "stars": 2447,
     "starText": "2.4k",
     "forks": 1,
     "days": 19,
@@ -221,7 +221,7 @@ var LIVE_REPOS = [
     "owner": "designfuchen",
     "desc": "一词一画的雅思背单词工具",
     "lang": "TypeScript",
-    "stars": 5381,
+    "stars": 5392,
     "starText": "5.4k",
     "forks": 3,
     "days": 49,
@@ -237,7 +237,7 @@ var LIVE_REPOS = [
     "owner": "shanliuling",
     "desc": "DSH 的 AI 绘图插件",
     "lang": "TypeScript",
-    "stars": 3034,
+    "stars": 3040,
     "starText": "3.0k",
     "forks": 1,
     "days": 24,
@@ -253,7 +253,7 @@ var LIVE_REPOS = [
     "owner": "DuarteSantos8",
     "desc": "数据由自己掌控的健身记录应用",
     "lang": "JavaScript",
-    "stars": 3789,
+    "stars": 3795,
     "starText": "3.8k",
     "forks": 1,
     "days": 49,
@@ -269,10 +269,10 @@ var LIVE_REPOS = [
     "owner": "Smart-Paocai",
     "desc": "开源的安卓刷机工具箱",
     "lang": "C#",
-    "stars": 2222,
+    "stars": 2230,
     "starText": "2.2k",
     "forks": 1,
-    "days": 21,
+    "days": 22,
     "avatar": "📦",
     "avatarUrl": "https://img.hellogithub.com/github_avatar/208893381.jpeg",
     "color": "#178600",
@@ -285,7 +285,7 @@ var LIVE_REPOS = [
     "owner": "HeyPuter",
     "desc": "从零打造商业软件的开源替代品",
     "lang": "JavaScript",
-    "stars": 5992,
+    "stars": 5998,
     "starText": "6.0k",
     "forks": 1,
     "days": 49,
@@ -301,7 +301,7 @@ var LIVE_REPOS = [
     "owner": "patch-gg",
     "desc": "用代码生成的像素游戏特效库",
     "lang": "JavaScript",
-    "stars": 1928,
+    "stars": 1939,
     "starText": "1.9k",
     "forks": 0,
     "days": 19,
@@ -317,7 +317,7 @@ var LIVE_REPOS = [
     "owner": "egoist",
     "desc": "纯 Go 的跨平台桌面开发框架",
     "lang": "Go",
-    "stars": 1814,
+    "stars": 1825,
     "starText": "1.8k",
     "forks": 1,
     "days": 19,
@@ -333,7 +333,7 @@ var LIVE_REPOS = [
     "owner": "Inginnng",
     "desc": "用截图告诉 AI 界面该怎么改",
     "lang": "C++",
-    "stars": 2861,
+    "stars": 2865,
     "starText": "2.9k",
     "forks": 1,
     "days": 49,
@@ -349,7 +349,7 @@ var LIVE_REPOS = [
     "owner": "JustVugg",
     "desc": "无需显卡运行千亿参数模型",
     "lang": "C",
-    "stars": 3730,
+    "stars": 3733,
     "starText": "3.7k",
     "forks": 2,
     "days": 49,
@@ -365,7 +365,7 @@ var LIVE_REPOS = [
     "owner": "hanxi",
     "desc": "把家用打印机变成网络打印服务",
     "lang": "Go",
-    "stars": 1505,
+    "stars": 1517,
     "starText": "1.5k",
     "forks": 0,
     "days": 19,
@@ -381,7 +381,7 @@ var LIVE_REPOS = [
     "owner": "kubai087",
     "desc": "用 AI 绘制整套的动态图标",
     "lang": "JavaScript",
-    "stars": 1381,
+    "stars": 1387,
     "starText": "1.4k",
     "forks": 0,
     "days": 19,
@@ -397,7 +397,7 @@ var LIVE_REPOS = [
     "owner": "Gathin23",
     "desc": "让安卓电视清爽如 Apple TV",
     "lang": "Python",
-    "stars": 4672,
+    "stars": 4675,
     "starText": "4.7k",
     "forks": 2,
     "days": 51,
@@ -413,7 +413,7 @@ var LIVE_REPOS = [
     "owner": "Oldcircle",
     "desc": "让 AI 看照片推断拍摄地点",
     "lang": "Python",
-    "stars": 1998,
+    "stars": 2012,
     "starText": "2.0k",
     "forks": 0,
     "days": 19,
@@ -429,7 +429,7 @@ var LIVE_REPOS = [
     "owner": "GoogleChrome",
     "desc": "让 AI 写出现代 Web 代码的技能包",
     "lang": "Other",
-    "stars": 1783,
+    "stars": 1796,
     "starText": "1.8k",
     "forks": 0,
     "days": 19,
@@ -445,7 +445,7 @@ var LIVE_REPOS = [
     "owner": "jamesondh",
     "desc": "模拟人体发声的人声合成器",
     "lang": "Rust",
-    "stars": 1355,
+    "stars": 1365,
     "starText": "1.4k",
     "forks": 0,
     "days": 19,
@@ -461,7 +461,7 @@ var LIVE_REPOS = [
     "owner": "google-research",
     "desc": "谷歌开源的智能体自我进化框架",
     "lang": "Python",
-    "stars": 3111,
+    "stars": 3116,
     "starText": "3.1k",
     "forks": 1,
     "days": 49,
@@ -477,7 +477,7 @@ var LIVE_REPOS = [
     "owner": "Arjun-Ingole",
     "desc": "无需 U 盘安装双系统",
     "lang": "PowerShell",
-    "stars": 2335,
+    "stars": 2346,
     "starText": "2.3k",
     "forks": 0,
     "days": 19,
@@ -493,7 +493,7 @@ var LIVE_REPOS = [
     "owner": "vercel-labs",
     "desc": "让 AI 智能体操作桌面应用",
     "lang": "Rust",
-    "stars": 1850,
+    "stars": 1861,
     "starText": "1.9k",
     "forks": 0,
     "days": 19,
@@ -509,7 +509,7 @@ var LIVE_REPOS = [
     "owner": "amiaoapp",
     "desc": "极简的本地图片压缩工具",
     "lang": "TypeScript",
-    "stars": 2441,
+    "stars": 2443,
     "starText": "2.4k",
     "forks": 2,
     "days": 49,
@@ -525,7 +525,7 @@ var LIVE_REPOS = [
     "owner": "Fei-Craft",
     "desc": "专为 DSH 设计的 AI 机器人团队",
     "lang": "JavaScript",
-    "stars": 2072,
+    "stars": 2085,
     "starText": "2.1k",
     "forks": 0,
     "days": 19,
@@ -541,7 +541,7 @@ var LIVE_REPOS = [
     "owner": "yetone",
     "desc": "一键切换 AI 编程助手的模型",
     "lang": "Go",
-    "stars": 2745,
+    "stars": 2749,
     "starText": "2.7k",
     "forks": 4,
     "days": 49,
@@ -557,7 +557,7 @@ var LIVE_REPOS = [
     "owner": "DhvanilPatel",
     "desc": "看一群光标重新绘制网页",
     "lang": "JavaScript",
-    "stars": 1322,
+    "stars": 1332,
     "starText": "1.3k",
     "forks": 0,
     "days": 19,
@@ -573,8 +573,8 @@ var LIVE_REPOS = [
     "owner": "davidmonterocrespo24",
     "desc": "浏览器里的开发板与电路模拟器",
     "lang": "TypeScript",
-    "stars": 759,
-    "starText": "759",
+    "stars": 763,
+    "starText": "763",
     "forks": 0,
     "days": 19,
     "avatar": "🔷",
@@ -589,7 +589,7 @@ var LIVE_REPOS = [
     "owner": "academa-labs",
     "desc": "更快的数学动画引擎",
     "lang": "Python",
-    "stars": 1882,
+    "stars": 1887,
     "starText": "1.9k",
     "forks": 1,
     "days": 49,
@@ -605,7 +605,7 @@ var LIVE_REPOS = [
     "owner": "Donchitos",
     "desc": "用 Claude Code 组建游戏开发团队",
     "lang": "Shell",
-    "stars": 1257,
+    "stars": 1267,
     "starText": "1.3k",
     "forks": 0,
     "days": 19,
@@ -621,7 +621,7 @@ var LIVE_REPOS = [
     "owner": "Droid-Deck",
     "desc": "在安卓手机上玩 Steam 游戏",
     "lang": "Kotlin",
-    "stars": 2717,
+    "stars": 2721,
     "starText": "2.7k",
     "forks": 1,
     "days": 49,
@@ -637,10 +637,10 @@ var LIVE_REPOS = [
     "owner": "saragordic",
     "desc": "给 Mac 窗口穿上毛衣",
     "lang": "C",
-    "stars": 2248,
-    "starText": "2.2k",
+    "stars": 2250,
+    "starText": "2.3k",
     "forks": 4,
-    "days": 33,
+    "days": 34,
     "avatar": "🔧",
     "avatarUrl": "https://img.hellogithub.com/github_avatar/329245707.jpeg",
     "color": "#555555",
@@ -653,7 +653,7 @@ var LIVE_REPOS = [
     "owner": "yang0",
     "desc": "手绘风格 AI 生图技能包",
     "lang": "HTML",
-    "stars": 8053,
+    "stars": 8057,
     "starText": "8.1k",
     "forks": 1,
     "days": 79,
@@ -669,8 +669,8 @@ var LIVE_REPOS = [
     "owner": "phone-harness",
     "desc": "让 AI 助手帮你操作手机的命令行工具",
     "lang": "Python",
-    "stars": 979,
-    "starText": "979",
+    "stars": 984,
+    "starText": "984",
     "forks": 0,
     "days": 19,
     "avatar": "🐍",
@@ -685,7 +685,7 @@ var LIVE_REPOS = [
     "owner": "pbakaus",
     "desc": "让 AI 设计的界面更有品味",
     "lang": "Rust",
-    "stars": 2327,
+    "stars": 2328,
     "starText": "2.3k",
     "forks": 1,
     "days": 49,
@@ -701,7 +701,7 @@ var LIVE_REPOS = [
     "owner": "1lck",
     "desc": "轻量级的 Java IDE 编程工具",
     "lang": "Go",
-    "stars": 9766,
+    "stars": 9772,
     "starText": "9.8k",
     "forks": 10,
     "days": 64,
@@ -717,7 +717,7 @@ var LIVE_REPOS = [
     "owner": "MoFeng2223",
     "desc": "查看 AI 编程额度的灵动岛",
     "lang": "C#",
-    "stars": 1089,
+    "stars": 1094,
     "starText": "1.1k",
     "forks": 0,
     "days": 19,
@@ -733,10 +733,10 @@ var LIVE_REPOS = [
     "owner": "LNPANDY",
     "desc": "把 Switch 游戏装进 iPhone 的工具",
     "lang": "Swift",
-    "stars": 3161,
+    "stars": 3169,
     "starText": "3.2k",
     "forks": 0,
-    "days": 34,
+    "days": 35,
     "avatar": "🕊️",
     "avatarUrl": "https://img.hellogithub.com/github_avatar/90243050.jpeg",
     "color": "#ffac45",
@@ -749,7 +749,7 @@ var LIVE_REPOS = [
     "owner": "shihabal3amri",
     "desc": "在安卓设备上用 CarPlay",
     "lang": "Kotlin",
-    "stars": 1486,
+    "stars": 1488,
     "starText": "1.5k",
     "forks": 2,
     "days": 49,
@@ -765,7 +765,7 @@ var LIVE_REPOS = [
     "owner": "cathrynlavery",
     "desc": "让 AI 画出有设计感的图",
     "lang": "HTML",
-    "stars": 3232,
+    "stars": 3233,
     "starText": "3.2k",
     "forks": 0,
     "days": 49,
@@ -781,7 +781,7 @@ var LIVE_REPOS = [
     "owner": "Friedrich-M",
     "desc": "一句话让任意 3D 角色动起来",
     "lang": "Python",
-    "stars": 2351,
+    "stars": 2353,
     "starText": "2.4k",
     "forks": 1,
     "days": 49,
@@ -797,8 +797,8 @@ var LIVE_REPOS = [
     "owner": "DavidHDev",
     "desc": "为网页添加交互特效的组件库",
     "lang": "TypeScript",
-    "stars": 986,
-    "starText": "986",
+    "stars": 996,
+    "starText": "996",
     "forks": 0,
     "days": 19,
     "avatar": "🔷",
@@ -813,7 +813,7 @@ var LIVE_REPOS = [
     "owner": "iib0011",
     "desc": "可自托管的全能在线工具箱",
     "lang": "TypeScript",
-    "stars": 1812,
+    "stars": 1813,
     "starText": "1.8k",
     "forks": 1,
     "days": 49,
@@ -829,7 +829,7 @@ var LIVE_REPOS = [
     "owner": "wireshark",
     "desc": "跨平台的网络抓包分析工具",
     "lang": "C",
-    "stars": 1120,
+    "stars": 1122,
     "starText": "1.1k",
     "forks": 0,
     "days": 19,
@@ -845,7 +845,7 @@ var LIVE_REPOS = [
     "owner": "deepseek-ai",
     "desc": "DeepSeek 开源的大模型推理框架",
     "lang": "Python",
-    "stars": 2468,
+    "stars": 2470,
     "starText": "2.5k",
     "forks": 1,
     "days": 49,
@@ -861,7 +861,7 @@ var LIVE_REPOS = [
     "owner": "ob-f",
     "desc": "用安卓手机打造低成本机器人",
     "lang": "Swift",
-    "stars": 1500,
+    "stars": 1512,
     "starText": "1.5k",
     "forks": 0,
     "days": 19,
@@ -877,7 +877,7 @@ var LIVE_REPOS = [
     "owner": "Noniv",
     "desc": "浏览器里的实时海面模拟器",
     "lang": "HTML",
-    "stars": 1506,
+    "stars": 1517,
     "starText": "1.5k",
     "forks": 0,
     "days": 19,
@@ -893,7 +893,7 @@ var LIVE_REPOS = [
     "owner": "mikroverk",
     "desc": "开源的 ESP32 模拟器",
     "lang": "Rust",
-    "stars": 2862,
+    "stars": 2865,
     "starText": "2.9k",
     "forks": 0,
     "days": 49,
@@ -909,7 +909,7 @@ var LIVE_REPOS = [
     "owner": "xingkongliang",
     "desc": "统一管理 AI 技能包的工具",
     "lang": "Rust",
-    "stars": 5513,
+    "stars": 5515,
     "starText": "5.5k",
     "forks": 1,
     "days": 79,
@@ -925,8 +925,8 @@ var LIVE_REPOS = [
     "owner": "h4ckf0r0day",
     "desc": "面向 AI 智能体的轻量级无头浏览器",
     "lang": "Rust",
-    "stars": 621,
-    "starText": "621",
+    "stars": 625,
+    "starText": "625",
     "forks": 0,
     "days": 19,
     "avatar": "🦀",
@@ -941,7 +941,7 @@ var LIVE_REPOS = [
     "owner": "da-luce",
     "desc": "终端里的天文馆",
     "lang": "C",
-    "stars": 1079,
+    "stars": 1087,
     "starText": "1.1k",
     "forks": 0,
     "days": 19,
@@ -957,7 +957,7 @@ var LIVE_REPOS = [
     "owner": "geeklee",
     "desc": "把字幕变成手绘动画",
     "lang": "Python",
-    "stars": 4175,
+    "stars": 4176,
     "starText": "4.2k",
     "forks": 0,
     "days": 79,
@@ -973,7 +973,7 @@ var LIVE_REPOS = [
     "owner": "wheresryan22",
     "desc": "把技术概念画成会动的机械图",
     "lang": "JavaScript",
-    "stars": 1564,
+    "stars": 1565,
     "starText": "1.6k",
     "forks": 0,
     "days": 49,
@@ -989,8 +989,8 @@ var LIVE_REPOS = [
     "owner": "pikvm",
     "desc": "基于树莓派的远程电脑控制方案",
     "lang": "Other",
-    "stars": 694,
-    "starText": "694",
+    "stars": 698,
+    "starText": "698",
     "forks": 0,
     "days": 19,
     "avatar": "📦",
@@ -1005,8 +1005,8 @@ var LIVE_REPOS = [
     "owner": "onehumanbeing",
     "desc": "让 AI 自己操作苹果手机",
     "lang": "Swift",
-    "stars": 611,
-    "starText": "611",
+    "stars": 613,
+    "starText": "613",
     "forks": 0,
     "days": 19,
     "avatar": "🕊️",
@@ -1021,7 +1021,7 @@ var LIVE_REPOS = [
     "owner": "oceanbase",
     "desc": "让 AI 助手共享项目记忆",
     "lang": "Python",
-    "stars": 1127,
+    "stars": 1138,
     "starText": "1.1k",
     "forks": 0,
     "days": 19,
@@ -1037,7 +1037,7 @@ var LIVE_REPOS = [
     "owner": "baidu-baige",
     "desc": "更快地训练大模型和具身模型",
     "lang": "Python",
-    "stars": 7215,
+    "stars": 7216,
     "starText": "7.2k",
     "forks": 8,
     "days": 79,
@@ -1053,7 +1053,7 @@ var LIVE_REPOS = [
     "owner": "tianma-if",
     "desc": "AI 原生的个人笔记应用",
     "lang": "TypeScript",
-    "stars": 4757,
+    "stars": 4760,
     "starText": "4.8k",
     "forks": 1,
     "days": 79,
@@ -1069,7 +1069,7 @@ var LIVE_REPOS = [
     "owner": "SeanWong17",
     "desc": "赛博朋克风格的元素周期表",
     "lang": "TypeScript",
-    "stars": 1158,
+    "stars": 1159,
     "starText": "1.2k",
     "forks": 1,
     "days": 49,
@@ -1085,7 +1085,7 @@ var LIVE_REPOS = [
     "owner": "chuspeeism",
     "desc": "让 AI Agent 帮你做 PPT",
     "lang": "JavaScript",
-    "stars": 10281,
+    "stars": 10286,
     "starText": "10.3k",
     "forks": 5,
     "days": 110,
@@ -1101,7 +1101,7 @@ var LIVE_REPOS = [
     "owner": "google",
     "desc": "谷歌开源的 AI 手机自动化工具",
     "lang": "Python",
-    "stars": 1669,
+    "stars": 1671,
     "starText": "1.7k",
     "forks": 0,
     "days": 49,
@@ -1117,10 +1117,10 @@ var LIVE_REPOS = [
     "owner": "Ray-D-Song",
     "desc": "基于 QuickJS 的轻量级 Node.js 运行时",
     "lang": "Rust",
-    "stars": 650,
-    "starText": "650",
+    "stars": 653,
+    "starText": "653",
     "forks": 0,
-    "days": 18,
+    "days": 19,
     "avatar": "🦀",
     "avatarUrl": "https://img.hellogithub.com/github_avatar/71577024.png",
     "color": "#dea584",
@@ -1133,7 +1133,7 @@ var LIVE_REPOS = [
     "owner": "fyzugx",
     "desc": "把 Linux 桌面变成一张书桌",
     "lang": "C",
-    "stars": 1410,
+    "stars": 1411,
     "starText": "1.4k",
     "forks": 2,
     "days": 49,
@@ -1149,7 +1149,7 @@ var LIVE_REPOS = [
     "owner": "opengeos",
     "desc": "在浏览器里就能用的开源 GIS 平台",
     "lang": "TypeScript",
-    "stars": 1280,
+    "stars": 1281,
     "starText": "1.3k",
     "forks": 0,
     "days": 49,
@@ -1165,7 +1165,7 @@ var LIVE_REPOS = [
     "owner": "ai-openshell",
     "desc": "英伟达开源的 AI 智能体安全沙箱",
     "lang": "Rust",
-    "stars": 1087,
+    "stars": 1088,
     "starText": "1.1k",
     "forks": 0,
     "days": 49,
@@ -1181,7 +1181,7 @@ var LIVE_REPOS = [
     "owner": "TwiN",
     "desc": "可自托管的服务状态监控工具",
     "lang": "Go",
-    "stars": 1005,
+    "stars": 1014,
     "starText": "1.0k",
     "forks": 0,
     "days": 19,
@@ -1197,7 +1197,7 @@ var LIVE_REPOS = [
     "owner": "Zagitta",
     "desc": "解锁 RTX 30 系显卡的算力",
     "lang": "C",
-    "stars": 1529,
+    "stars": 1530,
     "starText": "1.5k",
     "forks": 0,
     "days": 49,
@@ -1213,7 +1213,7 @@ var LIVE_REPOS = [
     "owner": "Tianyu199509",
     "desc": "让 Windows 桌面井然有序",
     "lang": "C#",
-    "stars": 15204,
+    "stars": 15215,
     "starText": "15.2k",
     "forks": 14,
     "days": 110,
@@ -1229,7 +1229,7 @@ var LIVE_REPOS = [
     "owner": "NVIDIA",
     "desc": "帮 AI 看懂业务数据的框架",
     "lang": "Python",
-    "stars": 1073,
+    "stars": 1080,
     "starText": "1.1k",
     "forks": 0,
     "days": 19,
@@ -1245,8 +1245,8 @@ var LIVE_REPOS = [
     "owner": "JiaFeiMiao-K-Cat",
     "desc": "在光盘上刻出图案的工具",
     "lang": "C#",
-    "stars": 886,
-    "starText": "886",
+    "stars": 896,
+    "starText": "896",
     "forks": 0,
     "days": 19,
     "avatar": "📦",
@@ -1261,8 +1261,8 @@ var LIVE_REPOS = [
     "owner": "alejandrobujan",
     "desc": "把截图晾在屏幕顶部的 macOS 工具",
     "lang": "Swift",
-    "stars": 957,
-    "starText": "957",
+    "stars": 958,
+    "starText": "958",
     "forks": 0,
     "days": 49,
     "avatar": "🕊️",
@@ -1277,7 +1277,7 @@ var LIVE_REPOS = [
     "owner": "pywinauto",
     "desc": "用 Python 自动操作 Windows 桌面应用",
     "lang": "Python",
-    "stars": 1773,
+    "stars": 1774,
     "starText": "1.8k",
     "forks": 0,
     "days": 49,
@@ -1293,7 +1293,7 @@ var LIVE_REPOS = [
     "owner": "virgiliojr94",
     "desc": "把技术书变成智能体技能",
     "lang": "Python",
-    "stars": 9538,
+    "stars": 9549,
     "starText": "9.5k",
     "forks": 4,
     "days": 110,
@@ -1309,8 +1309,8 @@ var LIVE_REPOS = [
     "owner": "kornia",
     "desc": "可微分的计算机视觉库",
     "lang": "Python",
-    "stars": 508,
-    "starText": "508",
+    "stars": 509,
+    "starText": "509",
     "forks": 0,
     "days": 19,
     "avatar": "🐍",
@@ -1325,8 +1325,8 @@ var LIVE_REPOS = [
     "owner": "spaansba",
     "desc": "预测用户意图的网页预加载库",
     "lang": "TypeScript",
-    "stars": 766,
-    "starText": "766",
+    "stars": 774,
+    "starText": "774",
     "forks": 0,
     "days": 19,
     "avatar": "🔷",
@@ -1341,8 +1341,8 @@ var LIVE_REPOS = [
     "owner": "andreafrancia",
     "desc": "命令行里的回收站工具",
     "lang": "Python",
-    "stars": 738,
-    "starText": "738",
+    "stars": 748,
+    "starText": "748",
     "forks": 0,
     "days": 19,
     "avatar": "🐍",
@@ -1357,7 +1357,7 @@ var LIVE_REPOS = [
     "owner": "ChenLiu-1996",
     "desc": "绘制论文配图的 Python 脚本集合",
     "lang": "Python",
-    "stars": 2314,
+    "stars": 2316,
     "starText": "2.3k",
     "forks": 0,
     "days": 79,
@@ -1373,8 +1373,8 @@ var LIVE_REPOS = [
     "owner": "danyuchn",
     "desc": "用简化英语改写 AI 指令",
     "lang": "Python",
-    "stars": 742,
-    "starText": "742",
+    "stars": 744,
+    "starText": "744",
     "forks": 1,
     "days": 49,
     "avatar": "🐍",
@@ -1389,7 +1389,7 @@ var LIVE_REPOS = [
     "owner": "RayrenSX",
     "desc": "Windows 上的 iPhone 投屏工具",
     "lang": "C#",
-    "stars": 2448,
+    "stars": 2449,
     "starText": "2.4k",
     "forks": 0,
     "days": 79,
@@ -1405,8 +1405,8 @@ var LIVE_REPOS = [
     "owner": "ros-navigation",
     "desc": "开源的移动机器人导航框架",
     "lang": "C++",
-    "stars": 735,
-    "starText": "735",
+    "stars": 736,
+    "starText": "736",
     "forks": 0,
     "days": 49,
     "avatar": "⚙️",
@@ -1421,7 +1421,7 @@ var LIVE_REPOS = [
     "owner": "Jinnrry",
     "desc": "一分钟搭建个人域名邮箱",
     "lang": "Go",
-    "stars": 2500,
+    "stars": 2502,
     "starText": "2.5k",
     "forks": 0,
     "days": 79,
@@ -1437,7 +1437,7 @@ var LIVE_REPOS = [
     "owner": "guillaumemeyer",
     "desc": "清除 AI 水印的工具",
     "lang": "Python",
-    "stars": 4564,
+    "stars": 4566,
     "starText": "4.6k",
     "forks": 1,
     "days": 110,
@@ -1453,7 +1453,7 @@ var LIVE_REPOS = [
     "owner": "OpenMouse-Project",
     "desc": "免装驱动的网页版游戏鼠标设置工具",
     "lang": "TypeScript",
-    "stars": 3019,
+    "stars": 3021,
     "starText": "3.0k",
     "forks": 0,
     "days": 79,
@@ -1469,7 +1469,7 @@ var LIVE_REPOS = [
     "owner": "svenstaro",
     "desc": "极简的共享文件 HTTP 服务器",
     "lang": "Rust",
-    "stars": 1087,
+    "stars": 1088,
     "starText": "1.1k",
     "forks": 0,
     "days": 49,
@@ -1485,7 +1485,7 @@ var LIVE_REPOS = [
     "owner": "citrolabs",
     "desc": "与 AI 智能体共用且互不干扰的浏览器",
     "lang": "JavaScript",
-    "stars": 1715,
+    "stars": 1716,
     "starText": "1.7k",
     "forks": 1,
     "days": 79,
@@ -1501,7 +1501,7 @@ var LIVE_REPOS = [
     "owner": "pollen-robotics",
     "desc": "迷你鸭子机器人",
     "lang": "Rust",
-    "stars": 2638,
+    "stars": 2639,
     "starText": "2.6k",
     "forks": 1,
     "days": 79,
@@ -1517,7 +1517,7 @@ var LIVE_REPOS = [
     "owner": "deepseek-ai",
     "desc": "DeepSeek 开源的智能体框架",
     "lang": "TypeScript",
-    "stars": 8025,
+    "stars": 8029,
     "starText": "8.0k",
     "forks": 6,
     "days": 110,
@@ -1533,7 +1533,7 @@ var LIVE_REPOS = [
     "owner": "s010s",
     "desc": "陪孩子在线逛史前动物博物馆",
     "lang": "TypeScript",
-    "stars": 6572,
+    "stars": 6573,
     "starText": "6.6k",
     "forks": 2,
     "days": 110,
@@ -1549,7 +1549,7 @@ var LIVE_REPOS = [
     "owner": "multimodal-art-projection",
     "desc": "先写曲谱再生成歌曲的音乐模型",
     "lang": "Python",
-    "stars": 2165,
+    "stars": 2166,
     "starText": "2.2k",
     "forks": 0,
     "days": 79,
@@ -1565,7 +1565,7 @@ var LIVE_REPOS = [
     "owner": "huanfeng",
     "desc": "Rust 写的开源中文输入法",
     "lang": "Rust",
-    "stars": 7231,
+    "stars": 7235,
     "starText": "7.2k",
     "forks": 15,
     "days": 110,
@@ -1581,7 +1581,7 @@ var LIVE_REPOS = [
     "owner": "stablyai",
     "desc": "让多个 AI 编程智能体并行开发的 IDE",
     "lang": "TypeScript",
-    "stars": 1891,
+    "stars": 1893,
     "starText": "1.9k",
     "forks": 0,
     "days": 79,
@@ -1597,10 +1597,10 @@ var LIVE_REPOS = [
     "owner": "ahegazy0",
     "desc": "《Linux Basics for Hackers》学习笔记",
     "lang": "Other",
-    "stars": 819,
-    "starText": "819",
+    "stars": 820,
+    "starText": "820",
     "forks": 0,
-    "days": 51,
+    "days": 52,
     "avatar": "📦",
     "avatarUrl": "https://img.hellogithub.com/github_avatar/224766807.jpeg",
     "color": "#24292e",
@@ -1662,7 +1662,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2024-11-15",
     "category": "原创",
-    "views": 16529,
+    "views": 16530,
     "read": 18,
     "emoji": "🔥",
     "aid": "0ca2b2d2153548898b4bbab9e4c68a7c"
@@ -1672,7 +1672,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2026-01-06",
     "category": "原创",
-    "views": 5261,
+    "views": 5263,
     "read": 6,
     "emoji": "📰",
     "aid": "6df8440e2da1436da00544d334151768"
@@ -1682,7 +1682,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-12-10",
     "category": "原创",
-    "views": 4011,
+    "views": 4012,
     "read": 5,
     "emoji": "📰",
     "aid": "a4841c1c43784112b4d540e05062bdf5"
@@ -1692,7 +1692,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-11-18",
     "category": "原创",
-    "views": 2812,
+    "views": 2813,
     "read": 4,
     "emoji": "📰",
     "aid": "e23cfc38b7b94e22b6236e533158759b"
@@ -1702,7 +1702,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-11-05",
     "category": "原创",
-    "views": 2071,
+    "views": 2072,
     "read": 4,
     "emoji": "📰",
     "aid": "6b00e420133549ecbf1e791dbfb08db1"
@@ -1712,7 +1712,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-10-21",
     "category": "原创",
-    "views": 2793,
+    "views": 2794,
     "read": 4,
     "emoji": "📰",
     "aid": "ccd53189c29b45fb9eae34dbf072a5ca"
@@ -1722,7 +1722,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-09-16",
     "category": "原创",
-    "views": 3700,
+    "views": 3701,
     "read": 5,
     "emoji": "📰",
     "aid": "76778d8740284649871c9c976df301db"
@@ -1732,7 +1732,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-08-19",
     "category": "原创",
-    "views": 4848,
+    "views": 4849,
     "read": 5,
     "emoji": "📰",
     "aid": "d73e20d995af4008adc5133c0ec1b41a"
@@ -1742,7 +1742,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-08-12",
     "category": "原创",
-    "views": 2860,
+    "views": 2862,
     "read": 4,
     "emoji": "📰",
     "aid": "9d65ad5abed9409fb2d82fa2666dd54f"
@@ -1752,7 +1752,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-08-05",
     "category": "原创",
-    "views": 4352,
+    "views": 4353,
     "read": 7,
     "emoji": "📰",
     "aid": "97585a1ae2c742c289aa567602760506"
@@ -1762,7 +1762,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-07-15",
     "category": "原创",
-    "views": 3271,
+    "views": 3273,
     "read": 6,
     "emoji": "📰",
     "aid": "6441557012484ef7b9d9570387a2765d"
@@ -1772,7 +1772,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-07-08",
     "category": "原创",
-    "views": 2436,
+    "views": 2437,
     "read": 4,
     "emoji": "📰",
     "aid": "2c9ee7db0da14ecba39ba80eabaaf3f1"
@@ -1782,7 +1782,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-07-01",
     "category": "原创",
-    "views": 3885,
+    "views": 3886,
     "read": 4,
     "emoji": "📰",
     "aid": "1dfa61126e754bfeb11ef4b755c2bbba"
@@ -1792,7 +1792,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-06-17",
     "category": "原创",
-    "views": 13570,
+    "views": 13571,
     "read": 11,
     "emoji": "📰",
     "aid": "2d5a2581974e417a947a62940c1defe5"
@@ -1802,7 +1802,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-06-10",
     "category": "原创",
-    "views": 4073,
+    "views": 4074,
     "read": 3,
     "emoji": "📰",
     "aid": "f2229c549aa940318303461478798df2"
@@ -1812,7 +1812,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-05-20",
     "category": "原创",
-    "views": 5322,
+    "views": 5327,
     "read": 5,
     "emoji": "📰",
     "aid": "5522c2ed06f34ed28820f9db68313c95"
@@ -1832,7 +1832,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-04-22",
     "category": "原创",
-    "views": 4643,
+    "views": 4645,
     "read": 4,
     "emoji": "📰",
     "aid": "4bd7507e55164821bf7bb6ae2b112158"
@@ -1842,7 +1842,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-04-15",
     "category": "原创",
-    "views": 5151,
+    "views": 5153,
     "read": 5,
     "emoji": "📰",
     "aid": "17b7d705fcdd49029572c5de0fbfdee5"
@@ -1852,7 +1852,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-04-01",
     "category": "原创",
-    "views": 3525,
+    "views": 3526,
     "read": 4,
     "emoji": "📰",
     "aid": "0dda860d192e487fa75b1a1a8c69a758"
@@ -21857,7 +21857,7 @@ var LIVE_VOLUME_ITEMS = {
       "owner": "LSPosed",
       "name": "LSPosed",
       "title": "运行于 Android 操作系统的钩子框架",
-      "langColor": "#b07219"
+      "langColor": "#24292e"
     },
     {
       "full_name": "supertokens/supertokens-core",
@@ -30840,8 +30840,8 @@ var LIVE_VOLUME_ITEMS = {
       "langColor": "#2b7489"
     },
     {
-      "full_name": "antfu-collective/icones",
-      "owner": "antfu-collective",
+      "full_name": "made-in-common/icones",
+      "owner": "made-in-common",
       "name": "icones",
       "title": "极简的图标搜索网站",
       "langColor": "#2b7489"
@@ -34135,7 +34135,7 @@ var LIVE_VOLUME_ITEMS = {
       "owner": "autoscrape-labs",
       "name": "pydoll",
       "title": "无需 WebDriver 的浏览器自动化 Python 库",
-      "langColor": "#e34c26"
+      "langColor": "#3572A5"
     },
     {
       "full_name": "binwiederhier/ntfy",
@@ -38102,9 +38102,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "fluent-bit",
           "full_name": "fluent/fluent-bit",
-          "stars": 8243,
+          "stars": 8247,
           "starText": "8.2k",
-          "forks": 2076,
+          "forks": 2078,
           "desc": "高效轻量的日志收集与处理工具。这是一个轻量级、高效的日志收集、处理和转发工具，支持实时收集和处理来自不同来源的日志数据，具有低内存和 CPU 占用的特性。",
           "image": "https://img.hellogithub.com/i/hmE1jr5YTkb6Zp4_1735255522.png"
         },
@@ -38150,16 +38150,16 @@ var LIVE_VOLUME_FULL = {
           "full_name": "love2d/love",
           "stars": 9080,
           "starText": "9.1k",
-          "forks": 695,
+          "forks": 697,
           "desc": "完全免费的 2D 游戏引擎。这是一款免费、开源、可商用的 2D 游戏开发框架，支持使用 Lua 语言开发跨平台的 2D 游戏，兼容 Windows、macOS、Linux、Andr",
           "image": "https://img.hellogithub.com/i/QdUoRh6YjJiF9Au_1735245643.png"
         },
         {
           "name": "WLED",
           "full_name": "wled/WLED",
-          "stars": 19242,
-          "starText": "19.2k",
-          "forks": 4574,
+          "stars": 19253,
+          "starText": "19.3k",
+          "forks": 4576,
           "desc": "无线控制 LED 灯带。该项目是一个运行在 ESP32 和 ESP8266 上的 Web 服务器，可实现通过 WiFi 控制 LED 灯带的颜色和效果，支持 100 种特效、50 ",
           "image": "https://img.hellogithub.com/i/AVs541W2L9h7bOP_1735247404.png"
         }
@@ -38187,7 +38187,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "brianvoe/gofakeit",
           "stars": 5413,
           "starText": "5.4k",
-          "forks": 303,
+          "forks": 304,
           "desc": "快速生成假数据的 Go 库。该项目是用于生成各种假数据的 Go 语言库，支持随机生成名字、地址、电话和日期等格式的数据。它默认不支持生成中文假数据，但可以通过自定义方式扩展或调整生",
           "image": ""
         },
@@ -38203,9 +38203,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "lima",
           "full_name": "lima-vm/lima",
-          "stars": 22671,
+          "stars": 22677,
           "starText": "22.7k",
-          "forks": 1050,
+          "forks": 1052,
           "desc": "在 macOS 上轻松运行 Linux 虚拟机。这是一款在 macOS 上创建和管理 Linux 虚拟机的工具，它通过 QEMU 和 macOS 原生虚拟化技术，提供一个开箱即用、",
           "image": "https://img.hellogithub.com/i/gzFWm2MRN0vy4HA_1735193587.gif"
         },
@@ -38235,7 +38235,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "async-profiler",
           "full_name": "async-profiler/async-profiler",
-          "stars": 9211,
+          "stars": 9212,
           "starText": "9.2k",
           "forks": 996,
           "desc": "Java 性能分析工具。这是一个低开销的 Java 采样分析器，可用于对 Java 应用进行性能分析。它能够帮助开发者追踪 CPU 消耗的热点代码路径、定位内存泄漏，以及分析线程锁",
@@ -38253,7 +38253,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "kestra",
           "full_name": "kestra-io/kestra",
-          "stars": 30532,
+          "stars": 30535,
           "starText": "30.5k",
           "forks": 3565,
           "desc": "事件驱动的声明式编排平台。这是一个基于 Java 开发的事件驱动编排平台，旨在简化计划性和事件驱动工作流。它提供直观的 Web 界面，内置代码编辑器和数百个插件，用户可以通过 YA",
@@ -38267,7 +38267,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Dexie.js",
           "full_name": "dexie/Dexie.js",
-          "stars": 14711,
+          "stars": 14716,
           "starText": "14.7k",
           "forks": 728,
           "desc": "轻量级的 IndexedDB 库。这一个轻量级的 JavaScript 库，封装了浏览器原生的 IndexedDB API，使得在客户端浏览器中进行数据存储和查询变得更加容易，支持",
@@ -38285,18 +38285,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "jitsi-meet",
           "full_name": "jitsi/jitsi-meet",
-          "stars": 30425,
+          "stars": 30438,
           "starText": "30.4k",
-          "forks": 8201,
+          "forks": 8202,
           "desc": "开源的视频会议平台。这是一个基于 WebRTC 构建的视频会议平台，提供高清音视频质量，支持私聊、举手、投票和虚拟背景等多种功能，兼容所有主流浏览器和移动平台。",
           "image": "https://img.hellogithub.com/i/Wsnk34VaQgTfmDe_1735250223.png"
         },
         {
           "name": "mermaid",
           "full_name": "mermaid-js/mermaid",
-          "stars": 91465,
+          "stars": 91538,
           "starText": "91.5k",
-          "forks": 9610,
+          "forks": 9625,
           "desc": "用类似 Markdown 的语法绘制图表。这是一个开源的图表绘制工具，支持通过类似 Markdown 的语法生成多种类型的图表，如流程图、序列图和甘特图等。",
           "image": "https://img.hellogithub.com/i/cRk7XeaYCgpdfvu_1735250821.png"
         },
@@ -38305,7 +38305,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "semantic-release/semantic-release",
           "stars": 24236,
           "starText": "24.2k",
-          "forks": 1811,
+          "forks": 1812,
           "desc": "自动化的版本管理和发布工具。这是一个基于 Node.js 开发的自动化版本管理和发布工具，旨在通过语义化版本控制（Semantic Versioning）简化项目发布流程。它通过分",
           "image": ""
         }
@@ -38340,7 +38340,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ha_xiaomi_home",
           "full_name": "XiaoMi/ha_xiaomi_home",
-          "stars": 22440,
+          "stars": 22449,
           "starText": "22.4k",
           "forks": 1224,
           "desc": "小米开源的 HA 插件。该项目是由小米开源的 Home Assistant 集成插件，可实现小米 IoT 智能设备与 Home Assistant 的无缝集成，支持设备发现、状态同",
@@ -38358,7 +38358,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "runlike",
           "full_name": "lavie/runlike",
-          "stars": 2960,
+          "stars": 2961,
           "starText": "3.0k",
           "forks": 168,
           "desc": "快速获取 Docker 容器启动命令的工具。这是一个用于解析运行中容器的工具，可自动生成对应的 docker run 启动命令。它能够提取容器的配置信息，包括端口绑定、映射卷、环境",
@@ -38367,9 +38367,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "viztracer",
           "full_name": "gaogaotiantian/viztracer",
-          "stars": 7809,
+          "stars": 7811,
           "starText": "7.8k",
-          "forks": 484,
+          "forks": 483,
           "desc": "开箱即用的 Python 性能分析工具。这是一款高效、易用的 Python 程序性能分析工具，帮助开发者调试代码和分析性能瓶颈。它针对性能追踪做了优化，尽可能减少对被分析程序的性能",
           "image": "https://img.hellogithub.com/i/USEm3t2hdbO4ZK0_1735134786.png"
         }
@@ -38381,18 +38381,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "himalaya",
           "full_name": "pimalaya/himalaya",
-          "stars": 7860,
+          "stars": 7867,
           "starText": "7.9k",
-          "forks": 283,
+          "forks": 282,
           "desc": "管理邮件的命令行工具。这是一个用 Rust 开发的命令行电子邮件客户端，支持多账户、邮件收发、多种邮件协议（如 IMAP 和 SMTP）和 PGP 加密等功能。",
           "image": "https://img.hellogithub.com/i/PfB9ntq6R4F1Sws_1735232321.jpg"
         },
         {
           "name": "zoxide",
           "full_name": "ajeetdsouza/zoxide",
-          "stars": 41063,
+          "stars": 41081,
           "starText": "41.1k",
-          "forks": 1059,
+          "forks": 1060,
           "desc": "更智能的 cd 命令。这是一个用 Rust 编写的高效 cd 命令工具，灵感来自 z 和 autojump。它能够根据用户访问频率自动排序目录，快速定位最可能的目标目录，并支持模糊",
           "image": "https://img.hellogithub.com/i/6Lawvrc2UDVyMnh_1735232095.gif"
         }
@@ -38413,7 +38413,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "MarkEdit",
           "full_name": "MarkEdit-app/MarkEdit",
-          "stars": 6117,
+          "stars": 6123,
           "starText": "6.1k",
           "forks": 267,
           "desc": "专为 macOS 设计的极简 Markdown 编辑器。这是一款适用于 macOS 的免费开源 Markdown 编辑器，体积小巧（仅 3 MB）。它提供干净清爽的界面和专注于写作",
@@ -38427,17 +38427,17 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "garak",
           "full_name": "NVIDIA/garak",
-          "stars": 10450,
-          "starText": "10.4k",
-          "forks": 1621,
+          "stars": 10465,
+          "starText": "10.5k",
+          "forks": 1628,
           "desc": "开源的 LLMs 漏洞扫描工具。该项目是 NVIDIA 开源的用于扫描 LLMs 漏洞的工具，支持检测 LLM 可能存在的安全问题和不良行为，包括幻觉、数据泄漏、提示注入、错误信息",
           "image": "https://img.hellogithub.com/i/qTN3EytI2rZw9XA_1735210375.png"
         },
         {
           "name": "letta",
           "full_name": "letta-ai/letta",
-          "stars": 25743,
-          "starText": "25.7k",
+          "stars": 25751,
+          "starText": "25.8k",
           "forks": 2707,
           "desc": "为 LLM 应用注入记忆能力的开发框架。该项目是用于构建具有记忆功能的 LLM 应用的 Python 框架，支持创建拥有长期记忆和持久状态的智能体（Agent），并能够集成多种 L",
           "image": "https://img.hellogithub.com/i/iOP2fUvGmtyF3VA_1735213106.png"
@@ -38447,23 +38447,23 @@ var LIVE_VOLUME_FULL = {
           "full_name": "idootop/MagicMirror",
           "stars": 2958,
           "starText": "3.0k",
-          "forks": 224,
+          "forks": 225,
           "desc": "零门槛 AI 换脸应用。这是一款轻量级、开箱即用的 AI 换脸工具，无需 GPU、可离线使用，一键轻松尝试新形象（发型、穿搭等）。",
           "image": "https://img.hellogithub.com/i/3BLGhs7FpEkRqmt_1735230864.gif"
         },
         {
           "name": "vllm",
           "full_name": "vllm-project/vllm",
-          "stars": 98897,
-          "starText": "98.9k",
-          "forks": 26277,
+          "stars": 98962,
+          "starText": "99.0k",
+          "forks": 26336,
           "desc": "更高效的 LLMs 推理和服务引擎。这是一个高效易用的大型语言模型推理引擎，专为解决推理速度慢、资源利用率低等问题而设计。它基于 PyTorch 和 CUDA，并结合内存优化算法（",
           "image": "https://img.hellogithub.com/i/zRBSOvJUco1nLDe_1735206950.png"
         },
         {
           "name": "zerox",
           "full_name": "getomni-ai/zerox",
-          "stars": 12246,
+          "stars": 12245,
           "starText": "12.2k",
           "forks": 840,
           "desc": "使用视觉模型将 PDF 转换为 Markdown。该项目基于视觉模型 API 服务，提供了将 PDF 文档转化为 Markdown 的功能。其原理是先将原文件（如 pdf、docx",
@@ -38477,16 +38477,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "awesome-low-level-design",
           "full_name": "ashishps1/awesome-low-level-design",
-          "stars": 28518,
+          "stars": 28532,
           "starText": "28.5k",
-          "forks": 6782,
+          "forks": 6783,
           "desc": "系统详细设计的学习资源合集。这是一份帮助开发者学习和掌握 LLD（Low-Level Design）的资源集合，包含各种系统的实现细节、示例代码和接口定义等，非常适合准备面试和提升",
           "image": "https://img.hellogithub.com/i/MSTsLUiQE4Je39b_1735254828.png"
         },
         {
           "name": "bocker",
           "full_name": "p8952/bocker",
-          "stars": 12723,
+          "stars": 12722,
           "starText": "12.7k",
           "forks": 747,
           "desc": "仅用百行 shell 实现的 Docker。该项目通过大约 100 行 Bash 代码实现了 Docker 的基本功能，适合用于学习如何使用简单的脚本语言实现容器的核心功能。",
@@ -38495,7 +38495,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "docker-xiaoya",
           "full_name": "monlor/docker-xiaoya",
-          "stars": 3181,
+          "stars": 3179,
           "starText": "3.2k",
           "forks": 382,
           "desc": "一键部署 Alist+Emby+Jellyfin 服务。该项目提供了一键部署 Alist、Emby 和 Jellyfin 服务的解决方案，帮你轻松构建完整的家庭多媒体中心，支持 L",
@@ -38506,14 +38506,14 @@ var LIVE_VOLUME_FULL = {
           "full_name": "Sairyss/domain-driven-hexagon",
           "stars": 15071,
           "starText": "15.1k",
-          "forks": 1568,
+          "forks": 1567,
           "desc": "学习领域驱动设计与六边形架构的最佳实践。这是一个结合领域驱动设计（DDD）与六边形架构（Hexagonal Architecture）的示例项目，旨在帮助开发者理解如何设计高质量、",
           "image": "https://img.hellogithub.com/i/W8waGS9bFt4sAiK_1735256575.png"
         },
         {
           "name": "Racer",
           "full_name": "StuckAtPrototype/Racer",
-          "stars": 3810,
+          "stars": 3811,
           "starText": "3.8k",
           "forks": 555,
           "desc": "自制开源小赛车。该项目是基于 ESP32-H2 构建的小型赛车，仅有五六厘米大小。它能够识别颜色并作出反应（神经网络），同时支持键盘控制。",
@@ -38529,7 +38529,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "sshfs",
           "full_name": "libfuse/sshfs",
-          "stars": 7789,
+          "stars": 7792,
           "starText": "7.8k",
           "forks": 557,
           "desc": "通过 SSH 挂载远程文件系统的工具。这是一个基于 SFTP 协议的文件系统工具，可通过 SSH 协议将远程文件系统挂载到本地。它操作简单，仅需一条命令，即可像访问本地文件系统一样",
@@ -38543,7 +38543,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "mRemoteNG",
           "full_name": "mRemoteNG/mRemoteNG",
-          "stars": 11270,
+          "stars": 11271,
           "starText": "11.3k",
           "forks": 1652,
           "desc": "集成多协议的远程连接管理工具。这是一款功能强大的远程连接管理工具，支持 RDP、VNC、SSH 等多种主流协议。它提供了标签式界面，用户可同时管理和切换多个远程连接，支持 Wind",
@@ -38566,7 +38566,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Memento",
           "full_name": "ripose-jp/Memento",
-          "stars": 1525,
+          "stars": 1526,
           "starText": "1.5k",
           "forks": 67,
           "desc": "边看视频边学日语的视频播放器。这是一款基于 mpv 的开源视频播放器，专为学习日语而设计。它能够帮助用户在观看视频时学习日语，支持弹出式词典、字幕浏览、生成和同步生词卡等功能。",
@@ -38575,16 +38575,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "mixxx",
           "full_name": "mixxxdj/mixxx",
-          "stars": 7533,
+          "stars": 7534,
           "starText": "7.5k",
-          "forks": 2182,
+          "forks": 2185,
           "desc": "免费开源的 DJ 混音软件。该项目是一款用 C++ 开发的专业级 DJ 软件，完全免费。它提供了丰富的功能和硬件兼容性，支持自动 BPM 检测、实时效果处理、录音和直播等功能，适用",
           "image": "https://img.hellogithub.com/i/P2gvrFZ9SCNhyOB_1737616382.png"
         },
         {
           "name": "parallel-hashmap",
           "full_name": "greg7mdp/parallel-hashmap",
-          "stars": 3235,
+          "stars": 3236,
           "starText": "3.2k",
           "forks": 317,
           "desc": "高性能的 HashMap 库。该项目提供了多种高性能、内存友好、线程安全的哈希表和 B 树容器实现。它基于 Google 的 Abseil 库进行开发和优化，支持 C++11 标准",
@@ -38593,9 +38593,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "upx",
           "full_name": "upx/upx",
-          "stars": 18071,
+          "stars": 18073,
           "starText": "18.1k",
-          "forks": 1554,
+          "forks": 1553,
           "desc": "压缩可执行文件的工具。这是一款开源的可执行文件压缩工具，支持多种可执行文件格式（Windows、Linux、macOS）。它拥有出色的压缩比（50-70%），压缩后的文件可直接运行",
           "image": "https://img.hellogithub.com/i/GSap0o2lgLE4vbN_1737535945.png"
         }
@@ -38607,7 +38607,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "bunster",
           "full_name": "yassinebenaid/bunster",
-          "stars": 2678,
+          "stars": 2679,
           "starText": "2.7k",
           "forks": 71,
           "desc": "一键“编译” shell 脚本的工具。该项目是一个 Shell-to-Go 转译器（Transpiler），原理是先把 shell 脚本转换为 Go 代码，然后利用 Go 工具链将",
@@ -38616,27 +38616,27 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "daytona",
           "full_name": "daytonaio/daytona",
-          "stars": 71121,
+          "stars": 71114,
           "starText": "71.1k",
-          "forks": 5633,
+          "forks": 5632,
           "desc": "简化开发环境搭建的工具。该项目可以通过一条命令，快速创建一个配置好的开发环境，支持与主流 IDE 无缝集成，以及本地机器、远程服务器、云平台等多种基础设施。",
           "image": "https://img.hellogithub.com/i/3amWI25i1pNhUvM_1737859989.gif"
         },
         {
           "name": "gopher-lua",
           "full_name": "yuin/gopher-lua",
-          "stars": 7017,
+          "stars": 7018,
           "starText": "7.0k",
-          "forks": 721,
+          "forks": 720,
           "desc": "将 Lua 脚本嵌入 Go 程序。这是一个 Go 语言实现的 Lua 虚拟机和编译器，完全兼容 Lua5.1 语法。开发者可以通过简单的代码，将 Lua 脚本嵌入到 Go 应用中，",
           "image": ""
         },
         {
           "name": "SamWaf",
           "full_name": "samwafgo/SamWaf",
-          "stars": 1707,
+          "stars": 1711,
           "starText": "1.7k",
-          "forks": 219,
+          "forks": 220,
           "desc": "开源的轻量级 Web 应用防火墙。这是一款完全开源的轻量级 Web 应用防火墙，支持私有化部署，提供 Bot 检测、URL 白名单、CC 防护、自定义防护规则等功能，适用于小型企业",
           "image": "https://img.hellogithub.com/i/Ro6l9zpKYJS7cWy_1737865458.jpg"
         }
@@ -38657,7 +38657,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "poi-tl",
           "full_name": "Sayi/poi-tl",
-          "stars": 5184,
+          "stars": 5183,
           "starText": "5.2k",
           "forks": 1129,
           "desc": "Java 的 Word 模板引擎。该项目是基于 Apache POI 的 Word 模板引擎，可以动态生成 Word 文档。它提供了友好的 API，支持文本、图片、表格、条件渲染、",
@@ -38671,34 +38671,34 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "openmtp",
           "full_name": "ganeshrvel/openmtp",
-          "stars": 7886,
+          "stars": 7891,
           "starText": "7.9k",
-          "forks": 348,
+          "forks": 350,
           "desc": "Mac 上的 Android 文件传输工具。这是一个专为 macOS 设计的开源 Android 文件传输工具。通过 USB 连接，实现 macOS 与 Android 设备之间快",
           "image": "https://img.hellogithub.com/i/9tJh3mGwXLQj51r_1737879886.png"
         },
         {
           "name": "readest",
           "full_name": "readest/readest",
-          "stars": 27373,
+          "stars": 27403,
           "starText": "27.4k",
-          "forks": 2044,
+          "forks": 2053,
           "desc": "沉浸式的电子书阅读器。这是一款为热爱阅读的用户量身打造的阅读软件，将极简设计与强大功能融合，为你带来专注、沉浸的阅读体验。它基于 Next.js 和 Tauri 开发，支持跨平台运",
           "image": "https://img.hellogithub.com/i/3oH9yWtK1qjdQ6X_1737868200.png"
         },
         {
           "name": "sharp",
           "full_name": "lovell/sharp",
-          "stars": 32922,
+          "stars": 32926,
           "starText": "32.9k",
-          "forks": 1467,
+          "forks": 1468,
           "desc": "高性能的 Node.js 图像处理库。这是一个基于 libvips 的高性能 Node.js 图像处理库，支持对 JPEG、PNG、WebP、GIF 和 SVG 等格式的图像进行调",
           "image": ""
         },
         {
           "name": "stretchly",
           "full_name": "hovancik/stretchly",
-          "stars": 6698,
+          "stars": 6699,
           "starText": "6.7k",
           "forks": 602,
           "desc": "跨平台的休息提醒助手。这是一款跨平台的 Electron 应用，旨在通过定时休息提醒，帮助用户养成健康的工作习惯，支持包括中文在内的多种语言，并提供自定义休息间隔、时长、提示音效等",
@@ -38707,9 +38707,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "svgl",
           "full_name": "pheralb/svgl",
-          "stars": 6445,
+          "stars": 6446,
           "starText": "6.4k",
-          "forks": 904,
+          "forks": 906,
           "desc": "精美的 Logo 资源库。该项目是基于 SvelteKit 和 Tailwind CSS 构建的在线 Logo 库，收录了 400 多种标志和文字商标，覆盖技术、编程语言、框架、公",
           "image": "https://img.hellogithub.com/i/VqS8HAUKMcoE3jf_1737878770.png"
         }
@@ -38721,7 +38721,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "AndroidEasterEggs",
           "full_name": "hushenghao/AndroidEasterEggs",
-          "stars": 1366,
+          "stars": 1368,
           "starText": "1.4k",
           "forks": 89,
           "desc": "Android 系统彩蛋大全。该项目收集了各种 Android 系统彩蛋，包含完整的代码和体验等功能。",
@@ -38730,7 +38730,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Maestro",
           "full_name": "mobile-dev-inc/Maestro",
-          "stars": 16741,
+          "stars": 16749,
           "starText": "16.7k",
           "forks": 1061,
           "desc": "移动端 UI 自动化测试框架。这是一款开源的移动端和 Web 应用 UI 自动化测试工具，它采用简单易懂的 YAML 语法编写测试脚本，内置容错机制和操作延迟容忍功能，支持 And",
@@ -38755,7 +38755,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "fonttools/fonttools",
           "stars": 5366,
           "starText": "5.4k",
-          "forks": 618,
+          "forks": 620,
           "desc": "操作字体文件的 Python 库。这是一个用于编辑和转换字体文件的 Python 库，支持 TrueType 和 OpenType 字体与 XML 格式（TTX）之间的相互转换，兼",
           "image": ""
         },
@@ -38771,18 +38771,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "pwndbg",
           "full_name": "pwndbg/pwndbg",
-          "stars": 11297,
+          "stars": 11302,
           "starText": "11.3k",
-          "forks": 1349,
+          "forks": 1350,
           "desc": "专为逆向工程设计的 GDB/LLDB 插件。这是一个专为 GDB 和 LLDB 调试器设计的插件，支持寄存器状态显示、内存搜索、内存泄漏查找等功能，适用于底层软件开发、硬件调试和逆",
           "image": "https://img.hellogithub.com/i/zyWSiU9Jf7cmHBI_1737706778.png"
         },
         {
           "name": "PyPSA",
           "full_name": "PyPSA/PyPSA",
-          "stars": 2287,
+          "stars": 2289,
           "starText": "2.3k",
-          "forks": 756,
+          "forks": 757,
           "desc": "电力系统分析 Python 库。这是一个用于电力系统分析的 Python 库，专注于电力和多能源系统的建模与优化。它基于 Pandas、NumPy、GLPK、Cbc 等库，能够高效",
           "image": "https://img.hellogithub.com/i/F3RbLCsOgGIo9JP_1737709056.png"
         }
@@ -38794,7 +38794,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "aquascope",
           "full_name": "cognitive-engineering-lab/aquascope",
-          "stars": 3230,
+          "stars": 3231,
           "starText": "3.2k",
           "forks": 82,
           "desc": "可视化 Rust 代码执行过程的工具。这是一个 Rust 代码可视化的工具，直观展示代码的编译和运行细节，帮助开发者理解 Rust 语言的运行机制。",
@@ -38803,7 +38803,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "code2prompt",
           "full_name": "mufeedvh/code2prompt",
-          "stars": 7788,
+          "stars": 7787,
           "starText": "7.8k",
           "forks": 461,
           "desc": "将代码库转换为 LLM 提示的工具。这是一个 Rust 写的命令行工具，能够将代码库快速转换为适用于 LLM 的提示词（Markdown 文件）。它会自动遍历目录，生成代码结构树并",
@@ -38826,9 +38826,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "boring.notch",
           "full_name": "TheBoredTeam/boring.notch",
-          "stars": 11603,
+          "stars": 11609,
           "starText": "11.6k",
-          "forks": 1317,
+          "forks": 1318,
           "desc": "将 MacBook 的刘海变成音乐控制中心。这是一款专为 macOS 设计的应用，可将原本单调的刘海区域变成一个炫酷的音乐控制中心，支持日历、AirDrop 和音乐控制等功能。",
           "image": "https://img.hellogithub.com/i/vZctF4mDNfLbOaQ_1737867125.gif"
         },
@@ -38849,9 +38849,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "AI-on-the-edge-device",
           "full_name": "jomjol/AI-on-the-edge-device",
-          "stars": 9078,
+          "stars": 9082,
           "starText": "9.1k",
-          "forks": 977,
+          "forks": 978,
           "desc": "将“旧”设备接入数字世界。该项目基于 ESP32 等便宜的硬件（不到 10 欧）和 TensorFlow Lite 框架，实现对仪表数字的自动识别和数据传输，轻松将传统设备（水表、",
           "image": "https://img.hellogithub.com/i/U0YQJSEybDdtwoO_1737723698.jpg"
         },
@@ -38860,7 +38860,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "567-labs/instructor",
           "stars": 14194,
           "starText": "14.2k",
-          "forks": 1470,
+          "forks": 1471,
           "desc": "让 LLM 输出结构化数据的 Python 库。该项目是用于处理大语言模型（LLMs）结构化输出的 Python 库。它基于 Pydantic 实现了数据验证和类型注释，能够将 L",
           "image": ""
         },
@@ -38876,9 +38876,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "minimind",
           "full_name": "jingyaogong/minimind",
-          "stars": 77091,
-          "starText": "77.1k",
-          "forks": 10052,
+          "stars": 77219,
+          "starText": "77.2k",
+          "forks": 10069,
           "desc": "从零开始训练小型语言模型。这不仅是一个微型语言模型的实现，更是一份入门 LLM 的教程，旨在降低学习和上手 LLM 的门槛。它提供了从数据预处理到模型训练、微调和推理的全流程代码和",
           "image": "https://img.hellogithub.com/i/udwexS4rJUCGpRg_1737721400.png"
         }
@@ -38910,14 +38910,14 @@ var LIVE_VOLUME_FULL = {
           "full_name": "nginx-proxy/nginx-proxy",
           "stars": 19959,
           "starText": "20.0k",
-          "forks": 3056,
+          "forks": 3054,
           "desc": "为 Docker 容器自动配置 Nginx 反向代理。该项目可以自动为 Docker 容器提供 Nginx 反向代理服务。它能够实时监听 Docker 容器的启动和停止事件，自动为",
           "image": ""
         },
         {
           "name": "reference",
           "full_name": "Fechin/reference",
-          "stars": 11040,
+          "stars": 11041,
           "starText": "11.0k",
           "forks": 1341,
           "desc": "为开发者准备的速查表。这是一份专为开发者准备的快速参考手册（cheat sheet）集合，旨在为开发者提供简洁、直观的速查表，内容涵盖多种编程语言、框架、Linux 命令和数据库等",
@@ -38926,7 +38926,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "VoxelSpace",
           "full_name": "s-macke/VoxelSpace",
-          "stars": 6857,
+          "stars": 6859,
           "starText": "6.9k",
           "forks": 302,
           "desc": "不到 20 行的地形渲染算法。这是一个用于地形渲染的算法，核心代码不到 20 行。它复现了经典游戏 Comanche 所采用的渲染技术（Voxel Space），为开发者提供了一个",
@@ -38949,16 +38949,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Foundations-of-LLMs",
           "full_name": "ZJU-LLMs/Foundations-of-LLMs",
-          "stars": 18790,
+          "stars": 18792,
           "starText": "18.8k",
-          "forks": 1783,
+          "forks": 1784,
           "desc": "《大模型基础》。该书是由浙江大学 DAILY 实验室开源的大语言模型教材，内容涵盖传统语言模型、大语言模型架构演化、Prompt 工程、参数高效微调、模型编辑、检索增强生成等方面。",
           "image": "https://img.hellogithub.com/i/md8yzBxSZrslfaE_1737879246.png"
         },
         {
           "name": "pytorch-deep-learning",
           "full_name": "mrdbourke/pytorch-deep-learning",
-          "stars": 19558,
+          "stars": 19566,
           "starText": "19.6k",
           "forks": 5254,
           "desc": "《学习 PyTorch 进行深度学习：从零到精通》。该项目提供了丰富的图文教程、代码示例、视频讲解和实战项目，旨在通过实践的方式帮助初学者掌握 PyTorch 框架和深度学习技术。",
@@ -38974,18 +38974,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "earlyoom",
           "full_name": "rfjakob/earlyoom",
-          "stars": 4445,
+          "stars": 4448,
           "starText": "4.4k",
-          "forks": 218,
+          "forks": 219,
           "desc": "防止 OOM 的 Linux 守护进程。这是一款专为 Linux 设计的 OOM 守护进程，旨在弥补内核自带的 OOM Killer 仅在内存耗尽时才触发的不足。它能够提早干预（默",
           "image": "https://img.hellogithub.com/i/JOeibDwkmvc6rH3_1740482422.png"
         },
         {
           "name": "sqlite-vec",
           "full_name": "asg017/sqlite-vec",
-          "stars": 8303,
+          "stars": 8302,
           "starText": "8.3k",
-          "forks": 376,
+          "forks": 377,
           "desc": "SQLite 的向量搜索扩展。这是一个体积小、零依赖的向量搜索 SQLite 扩展，为 SQLite 数据库添加了插入和查询浮点、整数和二进制向量的能力。它可以运行在任何支持 SQ",
           "image": "https://img.hellogithub.com/i/RuQI2B5wkbpYJ69_1740485975.png"
         }
@@ -38997,7 +38997,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Flyoobe",
           "full_name": "builtbybel/Flyoobe",
-          "stars": 7385,
+          "stars": 7386,
           "starText": "7.4k",
           "forks": 390,
           "desc": "Windows 11 升级助手。这是一款开源的 Windows 11 升级辅助工具。它能够帮助用户绕过硬件限制，将 Windows 11 最新版本，安装到官方不支持的旧设备上。",
@@ -39006,9 +39006,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ImageGlass",
           "full_name": "d2phap/ImageGlass",
-          "stars": 15296,
+          "stars": 15308,
           "starText": "15.3k",
-          "forks": 784,
+          "forks": 783,
           "desc": "干净的 Windows 图像查看器。这是一款功能丰富的图像查看工具，专注于为 Windows 用户提供流畅的图像浏览体验。它拥有简洁直观的界面，支持 80 多种图像格式和多语言，以",
           "image": "https://img.hellogithub.com/i/svxmOR2y85BCkun_1740476661.png"
         },
@@ -39017,7 +39017,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "MahApps/MahApps.Metro",
           "stars": 9845,
           "starText": "9.8k",
-          "forks": 2408,
+          "forks": 2409,
           "desc": "优雅的 WPF UI 框架。该项目是专为 WPF 应用程序设计的 UI 框架，旨在帮助开发者快速构建具有现代感、优雅的桌面用户界面。它内置丰富的控件、图标、主题，以及便捷的 Vis",
           "image": "https://img.hellogithub.com/i/1DhXY6Ui7qPvnlO_1740501249.gif"
         }
@@ -39029,7 +39029,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "champ",
           "full_name": "chvmp/champ",
-          "stars": 2350,
+          "stars": 2351,
           "starText": "2.4k",
           "forks": 448,
           "desc": "开源的四足机器人控制开发框架。这是一个开源的四足机器人开发框架，可用于构建四足机器人和开发控制算法。它提供轻量级的头文件库和丰富的 ROS 工具包，支持完全自主导航、Gazebo ",
@@ -39038,7 +39038,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "cling",
           "full_name": "root-project/cling",
-          "stars": 4218,
+          "stars": 4220,
           "starText": "4.2k",
           "forks": 316,
           "desc": "交互式的 C++ 开发环境。这是一个基于 LLVM 和 Clang 构建的交互式 C++ 解释器。它提供了直观的交互式命令行界面，支持即时编写、执行和调试 C++ 代码，并可以与 ",
@@ -39049,7 +39049,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "zhongyang219/MusicPlayer2",
           "stars": 6838,
           "starText": "6.8k",
-          "forks": 533,
+          "forks": 534,
           "desc": "多功能的 Windows 音乐播放器。该项目是一款由 C++ 编写的简约、小巧、多功能的 Windows 本地音乐播放器，支持常见音频格式，并提供歌词显示、卡拉 OK 模式、歌词编",
           "image": "https://img.hellogithub.com/i/ofSMCjpYalmEtWT_1740496445.gif"
         }
@@ -39061,7 +39061,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "codeforces-go",
           "full_name": "EndlessCheng/codeforces-go",
-          "stars": 8841,
+          "stars": 8842,
           "starText": "8.8k",
           "forks": 827,
           "desc": "Go 语言的算法竞赛模版。该项目是由灵茶山艾府创建的一个算法竞赛模板。它以 Go 语言为基础，提供了全面且系统的算法模板集合，涵盖从基础数据结构到高级算法的多个领域。",
@@ -39070,17 +39070,17 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "goja",
           "full_name": "dop251/goja",
-          "stars": 7227,
+          "stars": 7230,
           "starText": "7.2k",
-          "forks": 533,
+          "forks": 534,
           "desc": "Go 语言实现的 JavaScript 引擎。该项目是用纯 Go 语言实现的高性能 JavaScript 引擎，让开发者能够在 Go 环境下轻松执行 JavaScript 代码。它",
           "image": ""
         },
         {
           "name": "ipatool",
           "full_name": "majd/ipatool",
-          "stars": 12743,
-          "starText": "12.7k",
+          "stars": 12755,
+          "starText": "12.8k",
           "forks": 1135,
           "desc": "轻松下载 IPA 文件的工具。这是一款能够帮助用户在 iOS App Store 中搜索并下载 .ipa 文件的命令行工具，支持 Windows、Linux 和 macOS 平台。",
           "image": "https://img.hellogithub.com/i/RkHDzlNfQ20mMF1_1740570626.gif"
@@ -39088,7 +39088,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "pspy",
           "full_name": "DominicBreuker/pspy",
-          "stars": 6284,
+          "stars": 6286,
           "starText": "6.3k",
           "forks": 581,
           "desc": "无需 Root 权限实时监控 Linux 进程的工具。这是一款无需 root 权限即可实时监控 Linux 系统中所有用户运行的命令、计划任务等进程活动。它通过遍历 /proc 收",
@@ -39097,7 +39097,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "wego",
           "full_name": "schachmat/wego",
-          "stars": 8582,
+          "stars": 8583,
           "starText": "8.6k",
           "forks": 505,
           "desc": "快速查看天气预报的命令行工具。这是一款用 Go 语言开发的命令行查看天气的工具，可以帮助用户快速获取未来几天的天气信息，包括温度、风速、风向、降水量等。",
@@ -39111,16 +39111,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "logisim-evolution",
           "full_name": "logisim-evolution/logisim-evolution",
-          "stars": 8039,
-          "starText": "8.0k",
-          "forks": 1100,
+          "stars": 8050,
+          "starText": "8.1k",
+          "forks": 1099,
           "desc": "开源的数字电路设计与模拟软件。这是一款 Java 开发的数字逻辑电路设计与模拟工具，适用于教育和开发场景。它提供直观的界面，支持实时模拟电路行为、信号时序图、硬件集成、VHDL、常",
           "image": "https://img.hellogithub.com/i/AkwSUqDbutazQ3I_1740631357.png"
         },
         {
           "name": "synthea",
           "full_name": "synthetichealth/synthea",
-          "stars": 3521,
+          "stars": 3523,
           "starText": "3.5k",
           "forks": 990,
           "desc": "模拟患者人群的开源工具。这是一款开源的合成患者数据和健康记录的模拟器，支持生成病历、症状、诊断、药物、疫苗接种记录等多种医疗信息数据，适用于临床研究、流行病学研究等场景。",
@@ -39134,7 +39134,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "canvas-confetti",
           "full_name": "catdad/canvas-confetti",
-          "stars": 12880,
+          "stars": 12881,
           "starText": "12.9k",
           "forks": 475,
           "desc": "五彩纸屑动画效果的 JavaScript 库。这是一个轻量级、高性能的五彩纸屑动画库，让你轻松地在网页中添加炫酷的动态特效。它基于 HTML5 Canvas 技术实现动画渲染，支持",
@@ -39143,7 +39143,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "color-thief",
           "full_name": "lokesh/color-thief",
-          "stars": 13679,
+          "stars": 13677,
           "starText": "13.7k",
           "forks": 1308,
           "desc": "从图片中提取调色板的 JavaScript 库。这是一个轻松获取图片主要颜色或颜色组合的 JavaScript 库，适用于需要动态提取图片颜色的场景。",
@@ -39152,16 +39152,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "newsnow",
           "full_name": "newsnext/newsnow",
-          "stars": 22738,
+          "stars": 22747,
           "starText": "22.7k",
-          "forks": 6223,
+          "forks": 6222,
           "desc": "全开源的实时资讯平台。这是一款高颜值的实时新闻与热榜网站，相比传统热榜产品更加注重实时新闻。它前后端完全开源、部署简单，可轻松托管到 Cloudflare Pages 或 Verc",
           "image": "https://img.hellogithub.com/i/QrIOg0kT7DAPUFG_1740652875.png"
         },
         {
           "name": "soybean-admin",
           "full_name": "soybeanjs/soybean-admin",
-          "stars": 15442,
+          "stars": 15439,
           "starText": "15.4k",
           "forks": 2556,
           "desc": "清新优雅的 Vue3 管理后台模板。该项目是采用 Vue3、Vite5、Pinia 和 UnoCSS 等技术栈构建的管理后台模板，它不仅拥有漂亮的界面，还有清晰的项目结构、严格的类",
@@ -39170,9 +39170,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "web-check",
           "full_name": "lissy93/web-check",
-          "stars": 35818,
+          "stars": 35834,
           "starText": "35.8k",
-          "forks": 2992,
+          "forks": 2993,
           "desc": "全面的网站检查工具。这是一款网站检查工具，可以显示指定网站更多的信息。比如：DNS 记录、服务器位置、站点性能、SSL 证书、性能、SEO 等信息，可用于分析网站的服务器架构、查看",
           "image": "https://img.hellogithub.com/i/N2O6vX7kYuCiBZF_1709609612.png"
         }
@@ -39184,7 +39184,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Pluvia",
           "full_name": "oxters168/Pluvia",
-          "stars": 1721,
+          "stars": 1722,
           "starText": "1.7k",
           "forks": 49,
           "desc": "Android 上的非官方 Steam 客户端。这是一款专为 Android 设计的轻量级、非官方 Steam 客户端，可以在移动设备上浏览、下载并运行无 DRM（数字版权管理）的",
@@ -39198,7 +39198,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "input-remapper",
           "full_name": "sezanzeb/input-remapper",
-          "stars": 6094,
+          "stars": 6093,
           "starText": "6.1k",
           "forks": 241,
           "desc": "让 Linux 用户轻松改变按键行为的工具。该项目是专为 Linux 系统设计的工具，能够轻松改变输入设备的行为。它支持多种输入设备，包括键盘、鼠标、游戏手柄和操作杆。",
@@ -39207,7 +39207,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "kitty",
           "full_name": "kovidgoyal/kitty",
-          "stars": 36102,
+          "stars": 36106,
           "starText": "36.1k",
           "forks": 1666,
           "desc": "GPU 加速的终端模拟器。这是一款基于 GPU 加速的跨平台终端模拟器，专为开发者提供流畅的命令行操作体验。它通过 OpenGL 渲染技术，显著提升渲染速度，相较传统终端更快，同时",
@@ -39216,7 +39216,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "manga-image-translator",
           "full_name": "zyddnys/manga-image-translator",
-          "stars": 10775,
+          "stars": 10779,
           "starText": "10.8k",
           "forks": 1101,
           "desc": "一键翻译图片内文字的工具。这是一个用于识别并翻译图片内文字的 Python 项目，支持日语、中文、英语和韩语等多种语言，适用于翻译漫画、插图中的文字内容。",
@@ -39234,7 +39234,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "posting",
           "full_name": "darrenburns/posting",
-          "stars": 12687,
+          "stars": 12692,
           "starText": "12.7k",
           "forks": 297,
           "desc": "炫酷的终端 API 调试工具。这是一款现代化的终端 HTTP 客户端，堪称 Postman 和 Insomnia 的命令行版。它为开发者提供了便捷的 TUI 使用体验，并优化了键盘",
@@ -39248,7 +39248,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "NBping",
           "full_name": "hanshuaikang/NBping",
-          "stars": 2259,
+          "stars": 2258,
           "starText": "2.3k",
           "forks": 97,
           "desc": "Rust 的多地址并发 Ping 工具。这是一个用 Rust 开发的可视化 Ping 工具，支持同时对多个目标地址并发 Ping 操作。它提供了分区折线图和表格视图等可视化展示，支",
@@ -39257,9 +39257,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "neovide",
           "full_name": "neovide/neovide",
-          "stars": 15343,
+          "stars": 15347,
           "starText": "15.3k",
-          "forks": 653,
+          "forks": 654,
           "desc": "用 Rust 打造的 Neovim 客户端。这是一款为 Neovim 编辑器（Vim 的重构版本）设计的跨平台桌面客户端。它在保留 Nvim 核心功能的基础上，提供了现代化的图形界",
           "image": "https://img.hellogithub.com/i/N9SYjcJuEVHt42X_1740638078.png"
         },
@@ -39303,7 +39303,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ai-by-hand-excel",
           "full_name": "ImagineAILab/ai-by-hand-excel",
-          "stars": 6311,
+          "stars": 6310,
           "starText": "6.3k",
           "forks": 779,
           "desc": "用 Excel 手搓各种 AI 算法和模型。该项目是通过 Excel 的形式实现并演示人工智能与深度学习的核心算法和概念，让初学者可以动手操作并理解 AI 的运行原理，包括矩阵乘法",
@@ -39312,9 +39312,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "AstrBot",
           "full_name": "AstrBotDevs/AstrBot",
-          "stars": 48463,
+          "stars": 48496,
           "starText": "48.5k",
-          "forks": 3825,
+          "forks": 3830,
           "desc": "易上手的多平台 LLM 聊天机器人。该项目是基于 Python 构建的 LLM 聊天机器人及开发框架，支持集成多种消息平台和大语言模型。它提供了可视化管理面板和灵活的插件扩展机制，",
           "image": "https://img.hellogithub.com/i/u6hwm7ZOak5vArG_1740587698.png"
         },
@@ -39330,18 +39330,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "lm-evaluation-harness",
           "full_name": "EleutherAI/lm-evaluation-harness",
-          "stars": 14677,
+          "stars": 14686,
           "starText": "14.7k",
-          "forks": 3940,
+          "forks": 3946,
           "desc": "开源的 LLM 评测框架。这是一个是用于评估大型语言模型的框架，能够测试模型在多种任务中的表现。它提供了超过 60 个学术基准测试，支持多种模型框架、本地模型、云服务（如 Open",
           "image": "https://img.hellogithub.com/i/gKzdMseS3JD7Bfk_1740585459.png"
         },
         {
           "name": "watermark-removal",
           "full_name": "zuruoke/watermark-removal",
-          "stars": 5240,
+          "stars": 5238,
           "starText": "5.2k",
-          "forks": 598,
+          "forks": 597,
           "desc": "去除图片水印的 AI 工具。这是一款基于 TensorFlow 的开源图像修复工具，仅需一条命令即可去除图片中的水印。",
           "image": "https://img.hellogithub.com/i/NPtET5fLsIHWeXR_1740582401.jpg"
         }
@@ -39380,7 +39380,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "linuxpdf",
           "full_name": "ading2210/linuxpdf",
-          "stars": 5254,
+          "stars": 5253,
           "starText": "5.3k",
           "forks": 274,
           "desc": "运行在 PDF 文件里的 Linux 系统。该项目基于 RISC-V 模拟器 TinyEMU 将 Linux 系统嵌入到一个 PDF 文件中运行。用户可以在浏览器中打开这个 PDF",
@@ -39389,7 +39389,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "moodiary",
           "full_name": "ZhuJHua/moodiary",
-          "stars": 2148,
+          "stars": 2150,
           "starText": "2.1k",
           "forks": 194,
           "desc": "一款 Flutter 构建的开源跨平台日记应用。这是一款完全开源、颜值在线的日记软件。它支持多种形式的文本编辑和多媒体附件，同时提供密码保护、生物识别解锁、足迹地图、智能助手、同步",
@@ -39398,7 +39398,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Xiaomi-BootLoader-Questionnaire",
           "full_name": "MlgmXyysd/Xiaomi-BootLoader-Questionnaire",
-          "stars": 4169,
+          "stars": 4167,
           "starText": "4.2k",
           "forks": 126,
           "desc": "小米手机解锁刷机资格的答题测试。该项目是小米 BootLoader 解锁的答题库，起因是小米手机在获取 BootLoader 解锁资格前，需要先通过答题才能申请。",
@@ -39428,7 +39428,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Catime",
           "full_name": "vladelaina/Catime",
-          "stars": 5052,
+          "stars": 5053,
           "starText": "5.1k",
           "forks": 213,
           "desc": "简洁小巧的 Windows 计时器。这是一款轻巧易用的 Windows 计时器，集显示时间、倒计时和番茄时钟功能于一体。它采用 C 语言编写，体积小、占用少，支持透明界面。用户可以",
@@ -39446,7 +39446,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "xash3d-fwgs",
           "full_name": "FWGS/xash3d-fwgs",
-          "stars": 3016,
+          "stars": 3019,
           "starText": "3.0k",
           "forks": 590,
           "desc": "带你重温《半条命》的游戏引擎。这是一款开源的游戏引擎，主要用于运行和修改 GoldSrc 引擎的游戏。GoldSrc 是 Valve 公司用于开发《半条命》等经典游戏的引擎。Xas",
@@ -39460,9 +39460,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "OpenUtau",
           "full_name": "openutau/OpenUtau",
-          "stars": 4749,
-          "starText": "4.7k",
-          "forks": 633,
+          "stars": 4751,
+          "starText": "4.8k",
+          "forks": 634,
           "desc": "开源的歌声合成工具。这是一款用于创作和编辑歌声合成作品的工具，兼容 UTAU 的音色库和重采样器。它拥有简洁直观的界面，支持鼠标与键盘协同操作，并提供 MIDI 编辑、歌词调整、音",
           "image": "https://img.hellogithub.com/i/rBQ3WKkOVwiX6PL_1743013660.gif"
         }
@@ -39483,17 +39483,17 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ggwave",
           "full_name": "ggerganov/ggwave",
-          "stars": 7977,
+          "stars": 7983,
           "starText": "8.0k",
-          "forks": 490,
+          "forks": 491,
           "desc": "通过声音传输数据的工具。这是一款创新的数据传输工具，通过声音在设备间传输少量数据。它采用频移键控（FSK）传输协议，并结合错码（ECC）提升数据传输的可靠性，传输速度在每秒 8-1",
           "image": "https://img.hellogithub.com/i/PNRpHkYjl6t0Q4C_1743006063.gif"
         },
         {
           "name": "wukong-minimap",
           "full_name": "jaskang/wukong-minimap",
-          "stars": 826,
-          "starText": "826",
+          "stars": 828,
+          "starText": "828",
           "forks": 24,
           "desc": "《黑神话：悟空》小地图插件。这是一款专为《黑神话：悟空》设计的实时地图插件。它完全免费且安装简单，支持实时位置追踪、导航、关键点位，以及地图放大、缩小和隐藏等功能。",
           "image": "https://img.hellogithub.com/i/SkCZ4gchzKi6NfI_1742952756.png"
@@ -39506,7 +39506,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "nord",
           "full_name": "nordtheme/nord",
-          "stars": 6928,
+          "stars": 6927,
           "starText": "6.9k",
           "forks": 188,
           "desc": "好看的北极蓝配色方案。这是一个开源的北极蓝主题配色方案，包含 16 种柔和的色调，适用于代码编辑器、终端和网页设计等应用场景。无法亲临北极，也能用这抹宁静的蓝，给视觉一次沉浸式旅行",
@@ -39520,9 +39520,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "gqlgen",
           "full_name": "99designs/gqlgen",
-          "stars": 10773,
+          "stars": 10774,
           "starText": "10.8k",
-          "forks": 1276,
+          "forks": 1275,
           "desc": "Go 语言的 GraphQL 服务器生成库。该项目是用于快速构建 GraphQL 服务的 Go 语言库，可解析 GraphQL 模式文件（.graphql）并生成对应的 Go 代码",
           "image": "https://img.hellogithub.com/i/FI9LWCjfcyKdDqk_1743007551.png"
         },
@@ -39543,7 +39543,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ysoserial",
           "full_name": "frohoff/ysoserial",
-          "stars": 9127,
+          "stars": 9129,
           "starText": "9.1k",
           "forks": 1850,
           "desc": "Java 反序列化漏洞的攻击工具。这是一个专门生成利用 Java 反序列化漏洞载荷（payload）的工具，用于测试和验证 Java 应用程序中的反序列化漏洞。它通过将用户指定的命",
@@ -39557,25 +39557,25 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "CloudSaver",
           "full_name": "jiangrui1994/CloudSaver",
-          "stars": 9520,
+          "stars": 9521,
           "starText": "9.5k",
-          "forks": 791,
+          "forks": 793,
           "desc": "开箱即用的网盘资源转存平台。该项目是基于 Vue 3 和 Express 构建的网盘资源搜索与转存平台，支持多资源搜索、豆瓣热门榜单、网盘资源一键转存、多用户等功能，完美适配移动端",
           "image": "https://img.hellogithub.com/i/kwuC57B1Uh4gibP_1743050166.png"
         },
         {
           "name": "gitify",
           "full_name": "gitify-app/gitify",
-          "stars": 5430,
+          "stars": 5429,
           "starText": "5.4k",
-          "forks": 302,
+          "forks": 303,
           "desc": "将 GitHub 通知带入你的系统菜单栏。这是一款开源免费的 GitHub 通知管理工具，可以将 GitHub 通知集成到用户的菜单栏，支持 Windows、Linux 和 mac",
           "image": "https://img.hellogithub.com/i/vTybm37SAkBNxCo_1743053205.png"
         },
         {
           "name": "hedgedoc",
           "full_name": "hedgedoc/hedgedoc",
-          "stars": 7625,
+          "stars": 7626,
           "starText": "7.6k",
           "forks": 632,
           "desc": "极简的 Markdown 协作平台。这是一款基于 Markdown 的实时协作平台，界面清爽、功能实用，支持多人同时编辑同一份文档，实时同步内容，非常适合小型团队共享和管理文档。",
@@ -39593,9 +39593,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "react-bits",
           "full_name": "DavidHDev/react-bits",
-          "stars": 54322,
-          "starText": "54.3k",
-          "forks": 2779,
+          "stars": 54388,
+          "starText": "54.4k",
+          "forks": 2782,
           "desc": "让人惊艳的 React 动画库。该项是集动画与交互于一体的 React 组件库，包含文本动画和背景效果等多种类型。每个组件均提供了 JavaScript 和 TypeScript ",
           "image": "https://img.hellogithub.com/i/nHy2eXOVTYqj4Q1_1743040469.gif"
         }
@@ -39607,7 +39607,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Alibi",
           "full_name": "Myzel394/Alibi",
-          "stars": 1765,
+          "stars": 1766,
           "starText": "1.8k",
           "forks": 136,
           "desc": "将安卓手机变成行车记录仪。这是一款开源的手机行车记录仪应用，可将手机变成行车记录仪。它会在后台持续录制音视频，并可在需要时保存最近 30 分钟的内容。所有操作均在本地处理，无需联网",
@@ -39621,18 +39621,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "audiblez",
           "full_name": "santinic/audiblez",
-          "stars": 9115,
-          "starText": "9.1k",
-          "forks": 800,
+          "stars": 9153,
+          "starText": "9.2k",
+          "forks": 808,
           "desc": "一键将电子书转换为有声书。这是一款能够将 EPUB 格式的电子书转换为 M4B 格式有声书的桌面工具。它采用 Kokoro-82M 语音合成模型，生成效果流畅自然，支持 CUDA ",
           "image": "https://img.hellogithub.com/i/tVlf9K5nkc1piHh_1742963468.png"
         },
         {
           "name": "beaverhabits",
           "full_name": "daya0576/beaverhabits",
-          "stars": 1874,
+          "stars": 1876,
           "starText": "1.9k",
-          "forks": 91,
+          "forks": 93,
           "desc": "无需设定目标的习惯追踪工具。这是一款基于 Python 开发的自托管习惯追踪 Web 应用，帮助用户轻松记录和管理日常习惯。它提供适配移动端的直观界面，专注于习惯的持续养成，而非单",
           "image": "https://img.hellogithub.com/i/aq1iGt09FXCuwJR_1742972159.png"
         },
@@ -39641,7 +39641,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "qlustered/deepdiff",
           "stars": 2542,
           "starText": "2.5k",
-          "forks": 321,
+          "forks": 322,
           "desc": "深入比较 Python 对象的库。这是一个用于深度比较、搜索和操作 Python 对象数据的 Python 库。它提供了多种模块，支持处理字典、可迭代对象、字符串等 Python ",
           "image": "https://img.hellogithub.com/i/oSt4Vd9UblsN7x3_1742965950.png"
         },
@@ -39659,7 +39659,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "beeware/toga",
           "stars": 5433,
           "starText": "5.4k",
-          "forks": 848,
+          "forks": 847,
           "desc": "轻松打造原生桌面应用的 Python 框架。这是一个简单易用的 Python GUI 框架，专为构建跨平台原生桌面应用而设计。它结合了 Python 的简洁易懂和操作系统的原生体验",
           "image": "https://img.hellogithub.com/i/Lhtlq3ygR1xOSrs_1742967165.png"
         }
@@ -39671,7 +39671,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "bili-shadowreplay",
           "full_name": "powerlive-io/bili-shadowreplay",
-          "stars": 1175,
+          "stars": 1177,
           "starText": "1.2k",
           "forks": 85,
           "desc": "B 站直播切片助手。这是一款专为 bilibili 直播设计的切片工具，帮助用户在直播过程中实时生成和管理切片，支持实时切片、直播缓存、编辑切片、记录时间点、投稿以及多账户等功能。",
@@ -39680,7 +39680,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "evcxr",
           "full_name": "evcxr/evcxr",
-          "stars": 6547,
+          "stars": 6548,
           "starText": "6.5k",
           "forks": 245,
           "desc": "没错 Rust 也有解释器。这是一个交互式的 Rust 编程工具，类似于 Jupyter Notebook 和 IPython。它提供一个交互式的 Rust 编程环境，用户可以实时",
@@ -39696,7 +39696,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "RevenueCat/purchases-ios",
           "stars": 3104,
           "starText": "3.1k",
-          "forks": 468,
+          "forks": 469,
           "desc": "一站式应用内购买解决方案。该项目是用于简化应用内购买和订阅实现的 Swift 库，支持 iOS、watchOS、tvOS、macOS 和 visionOS 平台。",
           "image": "https://img.hellogithub.com/i/Mnltc2BywSdNXRO_1743057560.png"
         }
@@ -39708,34 +39708,34 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ai-agents-for-beginners",
           "full_name": "microsoft/ai-agents-for-beginners",
-          "stars": 83275,
+          "stars": 83345,
           "starText": "83.3k",
-          "forks": 27258,
+          "forks": 27299,
           "desc": "微软开源的 AI Agent 初学者教程。该项目是微软专为初学者打造的 AI 智能代理（AI Agents）教程，内容分为 10 个课程，包含详细的教程、视频和示例代码。",
           "image": "https://img.hellogithub.com/i/N1C8TQ2tbf67dGD_1743010824.png"
         },
         {
           "name": "ivy",
           "full_name": "djl11/ivy",
-          "stars": 14153,
+          "stars": 14152,
           "starText": "14.2k",
-          "forks": 5422,
+          "forks": 5423,
           "desc": "机器学习代码跨框架转换利器。该项目可以将机器学习模型、工具和库从一个框架转换到另一个框架。开发者通过简单的函数即可完成代码的转换，支持 TensorFlow、PyTorch、JAX",
           "image": ""
         },
         {
           "name": "meetily",
           "full_name": "Zackriya-Solutions/meetily",
-          "stars": 33522,
+          "stars": 33535,
           "starText": "33.5k",
-          "forks": 3730,
+          "forks": 3731,
           "desc": "开源的 AI 会议助手。这是一款 AI 驱动的实时会议记录和摘要生成工具，可离线使用。它完全免费且开源，支持自托管、语义搜索、内容导出等功能，适用于 Windows 和 macOS",
           "image": "https://img.hellogithub.com/i/PD7YGJ3h4uUWQSk_1743012752.gif"
         },
         {
           "name": "minimind-v",
           "full_name": "jingyaogong/minimind-v",
-          "stars": 8975,
+          "stars": 8976,
           "starText": "9.0k",
           "forks": 1017,
           "desc": "从零开始训练视觉多模态模型。该项目是手把手教你从零开始训练一个 26M 参数的视觉多模态模型，包括完整的训练流程和全套的工具集，成本 1.3 元、耗时仅 1 小时。",
@@ -39776,8 +39776,8 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "NetQuality",
           "full_name": "xykt/NetQuality",
-          "stars": 6246,
-          "starText": "6.2k",
+          "stars": 6255,
+          "starText": "6.3k",
           "forks": 444,
           "desc": "一键检测网络质量的开源脚本。这是一个方便的网络质量测试脚本，能够快速评估网络质量和性能，支持中英双语、三网 TCP 大包延迟、回程路由、网速测试、国际互联等功能。",
           "image": "https://img.hellogithub.com/i/ft0lEUqbdmeYMTo_1743052100.png"
@@ -39794,9 +39794,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "saber",
           "full_name": "saber-notes/saber",
-          "stars": 5172,
+          "stars": 5177,
           "starText": "5.2k",
-          "forks": 457,
+          "forks": 460,
           "desc": "更懂你的手写笔记应用。这是一款开源的手写笔记应用，支持 Android、iOS、Windows、macOS、Linux 等平台。它提供夜间模式、多行公式高亮、密码保护等功能，适用于",
           "image": "https://img.hellogithub.com/i/dQT649yVMJpIzSX_1743046868.png"
         }
@@ -39817,7 +39817,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "self-consistent-coder",
           "full_name": "zhangchenchen/self-consistent-coder",
-          "stars": 3086,
+          "stars": 3085,
           "starText": "3.1k",
           "forks": 141,
           "desc": "《自洽的程序员》。这是一本关于程序员如何管理自己的情绪和职业心态的书籍，帮助程序员从负面情绪中解脱出来，更加坦然地面对自己的内心，从而实现“自洽“。",
@@ -39842,7 +39842,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "clay",
           "full_name": "nicbarker/clay",
-          "stars": 18555,
+          "stars": 18558,
           "starText": "18.6k",
           "forks": 753,
           "desc": "零依赖 C 语言 UI 布局库。这是一个基于 C 语言实现的高性能 2D UI 布局库，能够提供微秒级的布局性能和灵活的响应式布局能力。它采用类似 flexbox 的布局模型，支持",
@@ -39851,9 +39851,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "shairport-sync",
           "full_name": "mikebrady/shairport-sync",
-          "stars": 9080,
+          "stars": 9081,
           "starText": "9.1k",
-          "forks": 707,
+          "forks": 709,
           "desc": "开源的 AirPlay 音频无缝接入方案。这是一款支持 AirPlay/AirPlay 2 协议的音频播放器，能够接收并播放来自苹果设备的 AirPlay 音频流。只需树莓派等低成",
           "image": "https://img.hellogithub.com/i/0ciHKBOGpEW2813_1745562890.png"
         }
@@ -39865,7 +39865,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "duplicati",
           "full_name": "duplicati/duplicati",
-          "stars": 15348,
+          "stars": 15349,
           "starText": "15.3k",
           "forks": 1109,
           "desc": "跨平台的多云安全备份工具。这是一款跨平台的备份客户端，支持多种主流云存储服务（如 S3、Dropbox、Google Drive 等）。它可将加密、增量、压缩的备份文件安全地存储到",
@@ -39874,18 +39874,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "HunterPie",
           "full_name": "HunterPie/HunterPie",
-          "stars": 1345,
+          "stars": 1348,
           "starText": "1.3k",
-          "forks": 132,
+          "forks": 133,
           "desc": "《怪物猎人》游戏内数据展示工具。这是一款专为《怪物猎人》系列打造的游戏叠加层工具，适用于《怪物猎人：世界》和《怪物猎人：崛起》。它界面简洁，完全免费且开源，可为玩家实时展示怪物信息",
           "image": "https://img.hellogithub.com/i/MgNazvio9x2L68c_1745637327.png"
         },
         {
           "name": "Pinta",
           "full_name": "PintaProject/Pinta",
-          "stars": 4190,
+          "stars": 4192,
           "starText": "4.2k",
-          "forks": 422,
+          "forks": 423,
           "desc": "简单易用的轻量级绘画工具。这是一款基于 C# 和 GTK 框架开发的免费绘图软件，兼容 Windows、Linux 和 macOS 系统。它不仅提供类似 Microsoft Pai",
           "image": "https://img.hellogithub.com/i/myCUzEFZYIWeop7_1745637142.jpg"
         }
@@ -39897,9 +39897,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "perfetto",
           "full_name": "google/perfetto",
-          "stars": 6941,
+          "stars": 6946,
           "starText": "6.9k",
-          "forks": 980,
+          "forks": 982,
           "desc": "Google 开源的性能分析工具。该项目是谷歌开源的面向生产环境的性能分析与追踪工具，适用于 Android、Linux 和 Chrome。它提供可视化追踪数据的 Web 界面，支",
           "image": "https://img.hellogithub.com/i/yR9ogYJ8iV7rKhP_1745579006.png"
         },
@@ -39920,9 +39920,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "anubis",
           "full_name": "TecharoHQ/anubis",
-          "stars": 24930,
-          "starText": "24.9k",
-          "forks": 859,
+          "stars": 24953,
+          "starText": "25.0k",
+          "forks": 861,
           "desc": "保护你的网站免受 AI 爬虫攻击。这是一个用于保护网站免受 AI 爬虫和恶意抓取的工具。它通过 SHA256 工作量证明（Proof-of-Work, PoW）挑战来验证每个连接的",
           "image": "https://img.hellogithub.com/i/0k83czFWDUaXIHA_1745671159.png"
         },
@@ -39940,16 +39940,16 @@ var LIVE_VOLUME_FULL = {
           "full_name": "Zouuup/landrun",
           "stars": 2366,
           "starText": "2.4k",
-          "forks": 59,
+          "forks": 60,
           "desc": "安全执行 Linux 命令的工具。这是一个轻量级、安全的 Linux 沙箱工具，基于 Linux 内核自带的 Landlock 模块实现。它为用户提供无需 root 权限和容器，即",
           "image": "https://img.hellogithub.com/i/xlpuzeNa6HkRFyj_1745667348.gif"
         },
         {
           "name": "litestream",
           "full_name": "benbjohnson/litestream",
-          "stars": 14809,
+          "stars": 14813,
           "starText": "14.8k",
-          "forks": 473,
+          "forks": 475,
           "desc": "零侵入 SQLite 数据库灾备工具。该项目是专为 SQLite 数据库设计的实时增量同步和备份工具。它作为后台进程运行，通过监控数据库变更，自动将数据同步至本地文件或云端存储。只",
           "image": ""
         }
@@ -39961,18 +39961,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "datafaker",
           "full_name": "datafaker-net/datafaker",
-          "stars": 1828,
+          "stars": 1829,
           "starText": "1.8k",
-          "forks": 265,
+          "forks": 267,
           "desc": "快速生成假数据的 Java 库。这是一个专为 JVM 生态（Java、Kotlin、Groovy）设计的假数据生成库，是 java-faker 的开源分支。它内置近 50 种语言和",
           "image": ""
         },
         {
           "name": "GhidraMCP",
           "full_name": "LaurieWired/GhidraMCP",
-          "stars": 12272,
+          "stars": 12286,
           "starText": "12.3k",
-          "forks": 1356,
+          "forks": 1358,
           "desc": "让 AI 自动操作 Ghidra 进行逆向。该项目是为 Ghidra（知名逆向工具）提供 MCP 支持，实现 AI 自动调用 Ghidra 进行逆向分析。它将 Ghidra 的核心",
           "image": "https://img.hellogithub.com/i/Vc8ydEpOCSr2muD_1745673048.png"
         }
@@ -39984,7 +39984,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "AlgerMusicPlayer",
           "full_name": "algerkong/AlgerMusicPlayer",
-          "stars": 18363,
+          "stars": 18373,
           "starText": "18.4k",
           "forks": 1518,
           "desc": "简约美观的音乐播放器。这是一款基于 Electron 开发的第三方音乐播放器，拥有高颜值的界面和丰富的功能，支持本地化服务、桌面歌词显示、音乐下载等，适用于多平台使用。",
@@ -39993,9 +39993,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "it-tools",
           "full_name": "CorentinTh/it-tools",
-          "stars": 41500,
+          "stars": 41503,
           "starText": "41.5k",
-          "forks": 5646,
+          "forks": 5648,
           "desc": "程序员的在线工具箱。该项目基于 Vue.js 和 Naive UI 组件库开发，汇集了多种实用的在线工具。它界面清爽、完全免费且功能丰富，提供了加密、转化器、网络、文本等常用开发工",
           "image": "https://img.hellogithub.com/i/PdxfhJNDuqY49cl_1713747650.png"
         },
@@ -40004,7 +40004,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "civilblur/mazanoke",
           "stars": 2749,
           "starText": "2.7k",
-          "forks": 144,
+          "forks": 145,
           "desc": "本地优先的图片压缩工具。这是一款注重隐私保护的浏览器端图片优化工具，无需联网可离线使用。它部署简单、功能丰富，提供图片压缩、格式转换和批量上传等功能，兼容 JPG、PNG、WebP",
           "image": "https://img.hellogithub.com/i/2KlEdOj0HviumXP_1745717509.jpg"
         },
@@ -40013,16 +40013,16 @@ var LIVE_VOLUME_FULL = {
           "full_name": "pagefaultgames/pokerogue",
           "stars": 5972,
           "starText": "6.0k",
-          "forks": 2450,
+          "forks": 2451,
           "desc": "Roguelike 风格的宝可梦游戏。这是一个融合了宠物小精灵（宝可梦）和 Roguelike 游戏元素的在线小游戏。它无需安装、玩法新颖，玩家在游戏中扮演训练师的角色，无需走地图",
           "image": "https://img.hellogithub.com/i/t8qwZ7CEd1JHIkP_1715648920.png"
         },
         {
           "name": "wekan",
           "full_name": "wekan/wekan",
-          "stars": 21190,
+          "stars": 21191,
           "starText": "21.2k",
-          "forks": 3002,
+          "forks": 3004,
           "desc": "完全免费开源的看板应用。这是一款基于 Meteor 框架和 MongoDB 构建的开源看板（Kanban），支持实时多用户协作、任务拖拽、标签分组、成员分配等功能。通过卡片和列表的",
           "image": "https://img.hellogithub.com/i/tCTbjoWpkPi61Y4_1745716025.png"
         }
@@ -40034,9 +40034,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "LibreTube",
           "full_name": "libre-tube/LibreTube",
-          "stars": 13182,
+          "stars": 13192,
           "starText": "13.2k",
-          "forks": 746,
+          "forks": 749,
           "desc": "开源的油管 Android 客户端。这是一款开源的第三方 YouTube 安卓客户端，提供纯净的视频观看体验。它无需登录 Google 账号、无广告干扰，支持订阅、播放列表、观看历",
           "image": "https://img.hellogithub.com/i/OYgKVn2TF7mxsPl_1745678107.png"
         }
@@ -40048,7 +40048,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "adminer",
           "full_name": "vrana/adminer",
-          "stars": 7988,
+          "stars": 7990,
           "starText": "8.0k",
           "forks": 1187,
           "desc": "单文件即用的数据库管理工具。这是一款用 PHP 编写的数据库管理工具，仅需单一文件即可部署。它拥有极低的上手门槛和丰富的插件，支持 MySQL、MariaDB、PostgreSQL",
@@ -40071,9 +40071,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "fail2ban",
           "full_name": "fail2ban/fail2ban",
-          "stars": 19261,
+          "stars": 19270,
           "starText": "19.3k",
-          "forks": 1539,
+          "forks": 1542,
           "desc": "抵御暴力破解攻击的防护工具。这是一款用 Python 编写的入侵检测与防御系统（IDS/IPS），保护服务器免受暴力破解攻击。它能够实时监控日志文件，一旦检测到多次认证失败，便会自",
           "image": ""
         },
@@ -40082,7 +40082,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "PyCQA/isort",
           "stars": 6966,
           "starText": "7.0k",
-          "forks": 840,
+          "forks": 843,
           "desc": "自动整理 Python 导入语句的工具。该项目能够自动识别并规范 Python 项目中的 import 语句，支持多行格式、智能缩进和灵活的排序规则，轻松统一代码风格和导入规范。",
           "image": "https://img.hellogithub.com/i/XKRWE6G4FbCxtaV_1745654383.gif"
         },
@@ -40098,9 +40098,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "stock",
           "full_name": "myhhub/stock",
-          "stars": 15667,
+          "stars": 15674,
           "starText": "15.7k",
-          "forks": 3182,
+          "forks": 3183,
           "desc": "基于 Python 的股票分析系统。该项目是专为股票市场数据设计的 Web 平台，支持 Docker 一键部署。它采用 Python、Tornado 和 pandas 开发，能够自",
           "image": "https://img.hellogithub.com/i/8UX7fPqueNRslSh_1733185773.jpg"
         }
@@ -40112,27 +40112,27 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "hurl",
           "full_name": "Orange-OpenSource/hurl",
-          "stars": 19452,
+          "stars": 19454,
           "starText": "19.5k",
-          "forks": 766,
+          "forks": 767,
           "desc": "纯文本定义 HTTP 请求的工具。这是一个 Rust 写的命令行工具，可以用纯文本定义 HTTP 请求。它开箱即用、易于集成，可以轻松发起 HTTP 请求，支持多个链接、Graph",
           "image": "https://img.hellogithub.com/i/IGxDLK7opwirOTu_1715044261.gif"
         },
         {
           "name": "vector",
           "full_name": "vectordotdev/vector",
-          "stars": 23115,
+          "stars": 23119,
           "starText": "23.1k",
-          "forks": 2465,
+          "forks": 2467,
           "desc": "开源高性能可观测性数据管道。该项目是 Datadog 开源的高性能、端到端可观测性数据管道，全面掌控自己的可观测性数据。它能够采集、处理和转发日志、指标等监控数据，支持将数据发送到",
           "image": "https://img.hellogithub.com/i/wUA1VeIapc0fb7z_1745688041.png"
         },
         {
           "name": "verus",
           "full_name": "verus-lang/verus",
-          "stars": 4215,
+          "stars": 4244,
           "starText": "4.2k",
-          "forks": 284,
+          "forks": 287,
           "desc": "为 Rust 提供静态验证的工具。这是一个用于验证 Rust 代码正确性的工具，避免运行时出错。它允许开发者编写代码规范（specification），然后通过静态检查，确保代码在",
           "image": "https://img.hellogithub.com/i/XWY5jt9b3xOuF72_1745686393.png"
         }
@@ -40153,9 +40153,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "QuickRecorder",
           "full_name": "lihaoyun6/QuickRecorder",
-          "stars": 8867,
+          "stars": 8869,
           "starText": "8.9k",
-          "forks": 550,
+          "forks": 549,
           "desc": "轻巧的 macOS 屏幕录制工具。这是一个用 SwiftUI 编写、仅 10MB 的 macOS 屏幕录制工具，它只为做好录屏这一件事，不仅免费且功能丰富，支持窗口录制、应用录制、",
           "image": "https://img.hellogithub.com/i/tSJs6odW4f8rYH9_1717464733.png"
         }
@@ -40167,16 +40167,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "cua",
           "full_name": "trycua/cua",
-          "stars": 35908,
-          "starText": "35.9k",
-          "forks": 2691,
+          "stars": 36043,
+          "starText": "36.0k",
+          "forks": 2714,
           "desc": "为 AI 智能体提供高性能虚拟环境。这是一个专为 AI 智能体设计的高性能操作系统虚拟化与控制框架。它通过轻量级、近乎原生速度的虚拟容器，让 AI Agent 能够在完全隔离的 m",
           "image": "https://img.hellogithub.com/i/FpxeqnlGrZcwSH9_1745683391.png"
         },
         {
           "name": "FramePack",
           "full_name": "lllyasviel/FramePack",
-          "stars": 17456,
+          "stars": 17468,
           "starText": "17.5k",
           "forks": 1770,
           "desc": "用笔记本轻松玩转 AI 生成长视频。这是一款用于视频生成的预测神经网络结构，可以在资源有限的设备上生成高质量的视频。它通过将上下文压缩成固定长度，使得生成任务的工作量与视频长度无关",
@@ -40185,16 +40185,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "PocketFlow-Tutorial-Codebase-Knowledge",
           "full_name": "The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
-          "stars": 12803,
+          "stars": 12807,
           "starText": "12.8k",
-          "forks": 1449,
+          "forks": 1447,
           "desc": "AI 自动生成代码库教程。该项目利用 AI 将代码库转换为容易理解的教程。它通过分析 GitHub 仓库或本地代码目录，自动生成详细的学习指南，降低初学者理解和上手大型代码仓库的门",
           "image": "https://img.hellogithub.com/i/itnVNSpdqjIcMs5_1745685606.png"
         },
         {
           "name": "skypilot",
           "full_name": "skypilot-org/skypilot",
-          "stars": 10975,
+          "stars": 10977,
           "starText": "11.0k",
           "forks": 1414,
           "desc": "让 AI 训练推理自动选择经济型 GPU 方案。这是一个开源的跨云 AI 和批量任务调度平台，用户可以通过统一接口在 K8s、本地集群和主流云服务商（AWS、GCP、Azure 等",
@@ -40203,7 +40203,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "WeClone",
           "full_name": "xming521/WeClone",
-          "stars": 18484,
+          "stars": 18486,
           "starText": "18.5k",
           "forks": 1547,
           "desc": "用微信聊天记录微调大语言模型。该项目是通过个人微信聊天记录对大语言模型（LLM）进行微调，打造专属的数字分身。它提供从聊天数据到模型微调、从文本生成到语音克隆、从训练到部署的全链路",
@@ -40217,16 +40217,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Best-Flutter-UI-Templates",
           "full_name": "mitesh77/Best-Flutter-UI-Templates",
-          "stars": 22872,
+          "stars": 22868,
           "starText": "22.9k",
-          "forks": 4766,
+          "forks": 4762,
           "desc": "免费精美的 Flutter UI 模板集合。该项目是完全免费的 Flutter UI 模板集合，为开发者提供高质量的界面设计参考和代码实现，包含引导页、酒店预订、健身应用等多种应用",
           "image": "https://img.hellogithub.com/i/zHaMYQ1jrx2l4RT_1745718188.gif"
         },
         {
           "name": "LinuxMirrors",
           "full_name": "SuperManito/LinuxMirrors",
-          "stars": 7885,
+          "stars": 7887,
           "starText": "7.9k",
           "forks": 712,
           "desc": "一键搞定 Linux 换源问题的脚本。该项目提供了一键切换 Linux 默认软件源为国内镜像源的脚本，以及 Docker 安装脚本，支持 Debian、Ubuntu、CentOS、",
@@ -40235,16 +40235,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "maple-font",
           "full_name": "subframe7536/maple-font",
-          "stars": 30295,
+          "stars": 30320,
           "starText": "30.3k",
-          "forks": 1245,
+          "forks": 1249,
           "desc": "开源圆角等宽字体。这是一款高质量的等宽字体，具备可变字体、圆角设计、智能连字、图标等特性，支持简体中文、繁体中文和日语字符集，以及通过脚本自定义构建字体，满足不同平台和个性化需求。",
           "image": "https://img.hellogithub.com/i/IasBoQpTFfuClJj_1745721421.png"
         },
         {
           "name": "Micro-Wheeled_leg-Robot",
           "full_name": "MuShibo/Micro-Wheeled_leg-Robot",
-          "stars": 3981,
+          "stars": 3982,
           "starText": "4.0k",
           "forks": 605,
           "desc": "桌面级开源双轮腿机器人。这是一款超小型的桌面级双轮腿机器人，集成了两轮自平衡与腿部运动能力。它提供了完整的机器人实现方案，包含硬件设计文件、软件代码和组装指南，方便机器人爱好者自制",
@@ -40253,7 +40253,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ssh-action",
           "full_name": "appleboy/ssh-action",
-          "stars": 6255,
+          "stars": 6254,
           "starText": "6.3k",
           "forks": 672,
           "desc": "让 GitHub Actions 执行远程 SSH 命令。该项目可以在 GitHub 工作流中通过 SSH 远程执行命令、脚本或部署应用程序，支持多种身份验证方式（密码、SSH 密",
@@ -40267,9 +40267,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "english-note",
           "full_name": "hzpt-inet-club/english-note",
-          "stars": 5906,
+          "stars": 5908,
           "starText": "5.9k",
-          "forks": 488,
+          "forks": 487,
           "desc": "《从零开始学习英语语法》。这是一本面向英语基础薄弱同学的英语语法入门书籍，内容言简意赅、插图幽默风趣。",
           "image": "https://img.hellogithub.com/i/67fdzkb2ilPAvHq_1745725689.png"
         },
@@ -40285,7 +40285,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "pytudes",
           "full_name": "norvig/pytudes",
-          "stars": 24458,
+          "stars": 24457,
           "starText": "24.5k",
           "forks": 2476,
           "desc": "提升 Python 编程能力的练习册。该项目是 Python 编程的练习集合，旨在通过编写难度适中且短小精悍的程序，提升 Python 编程能力，内容涵盖了算法、数据处理、数学问题",
@@ -40315,7 +40315,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "clawPDF",
           "full_name": "clawsoftware/clawPDF",
-          "stars": 1975,
+          "stars": 1976,
           "starText": "2.0k",
           "forks": 233,
           "desc": "开源的虚拟打印机工具。这是一款专为 Windows 系统设计的虚拟（网络）打印机工具，支持将任意文档导出为 PDF、PDF/A、图片、SVG、TXT 等多种格式。它不仅具备网络打印",
@@ -40356,18 +40356,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "JarkViewer",
           "full_name": "jark006/JarkViewer",
-          "stars": 1470,
+          "stars": 1476,
           "starText": "1.5k",
-          "forks": 62,
+          "forks": 63,
           "desc": "便捷的 Windows 图片浏览工具。这是一款简单高效的 Windows 看图软件，适用于日常图片浏览及专业摄影作品预览等多种场景。它操作方便，支持多种快捷键，例如按下 I 键可快",
           "image": "https://img.hellogithub.com/i/V4KlIbjzsHDa8BA_1747734091.png"
         },
         {
           "name": "PlotJuggler",
           "full_name": "PlotJuggler/PlotJuggler",
-          "stars": 6392,
+          "stars": 6394,
           "starText": "6.4k",
-          "forks": 847,
+          "forks": 849,
           "desc": "专业级时间序列数据可视化工具。这是一款开源的时间序列数据可视化工具，支持 CSV、ROS、ULog、MQTT 等多种数据格式及实时数据流。它拥有简单易用的界面，能够快速处理大量数据",
           "image": "https://img.hellogithub.com/i/xSElFbupDCY4t8V_1747885529.gif"
         }
@@ -40379,9 +40379,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "theme.park",
           "full_name": "themepark-dev/theme.park",
-          "stars": 3119,
+          "stars": 3120,
           "starText": "3.1k",
-          "forks": 824,
+          "forks": 823,
           "desc": "自托管应用的主题集合。该项目为各种自托管 Web 应用提供统一且美观的主题和皮肤，支持 Nextcloud、Sonarr、Radarr、Jackett、Emby、Jellyfin ",
           "image": "https://img.hellogithub.com/i/2I8shgnyESd5ZjV_1745719849.png"
         }
@@ -40393,18 +40393,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "monibuca",
           "full_name": "langhuihui/monibuca",
-          "stars": 2432,
+          "stars": 2431,
           "starText": "2.4k",
-          "forks": 355,
+          "forks": 356,
           "desc": "一站式 Go 语言流媒体服务器开发框架。这是一款完全用 Go 语言编写的高性能、低延迟、模块化且易扩展的流媒体服务器框架。它采用模块化设计，可按需加载模块，支持录制与回放、分布式部",
           "image": "https://img.hellogithub.com/i/ztB5QAx78psPboc_1747063474.png"
         },
         {
           "name": "server",
           "full_name": "gotify/server",
-          "stars": 16530,
-          "starText": "16.5k",
-          "forks": 922,
+          "stars": 16556,
+          "starText": "16.6k",
+          "forks": 924,
           "desc": "Go 语言实现的通知推送平台。这是一个简单、自托管、实时的消息推送服务，支持通过 REST API 发送消息，WebSocket 实时接收消息，并自带直观易用的 Web 界面，适用",
           "image": "https://img.hellogithub.com/i/ikCplmjWI2rzKV3_1747905097.png"
         },
@@ -40420,7 +40420,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "tview",
           "full_name": "rivo/tview",
-          "stars": 14180,
+          "stars": 14184,
           "starText": "14.2k",
           "forks": 704,
           "desc": "Go 语言终端用户界面库。该项目是基于 Go 语言开发的终端用户界面（TUI）库，帮助开发者快速构建交互式终端应用。它提供了丰富的组件和灵活的布局系统，包括选择框、按钮、表格、树、",
@@ -40434,7 +40434,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Android",
           "full_name": "CatimaLoyalty/Android",
-          "stars": 1773,
+          "stars": 1774,
           "starText": "1.8k",
           "forks": 277,
           "desc": "Android 的卡券随身管家。这是一款开源免费的 Android 应用，专为管理和存储会员卡、优惠劵和票据信息而设计。它内置条形码扫描器，支持将各种实体卡片的条形码或二维码数字化",
@@ -40443,8 +40443,8 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "mousemaster",
           "full_name": "petoncle/mousemaster",
-          "stars": 935,
-          "starText": "935",
+          "stars": 934,
+          "starText": "934",
           "forks": 46,
           "desc": "键盘控制鼠标的工具。这是一个 Java 编写的键盘控制鼠标工具，支持多种导航模式和多屏环境，让用户能够完全用键盘控制鼠标，实现无鼠标的高效操作。",
           "image": "https://img.hellogithub.com/i/p5mUSeKMy7uEN49_1748229110.gif"
@@ -40457,7 +40457,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Abracadabra",
           "full_name": "SheepChef/Abracadabra",
-          "stars": 2577,
+          "stars": 2576,
           "starText": "2.6k",
           "forks": 234,
           "desc": "古文风文本加密工具。这是一款兼具趣味性与安全性的文本加密工具，支持将任意明文加密为仿真古文或安全密文。它采用 AES-256 加密算法和三重转轮混淆技术，古文仿真加密功能参考《古文",
@@ -40468,7 +40468,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "liriliri/aya",
           "stars": 5625,
           "starText": "5.6k",
-          "forks": 358,
+          "forks": 357,
           "desc": "开箱即用的 Android 设备管理工具。这一款开源的 Android ADB 桌面客户端，提供图形化界面（GUI）以便用户更方便地管理和控制 Android 设备，支持屏幕镜像、",
           "image": "https://img.hellogithub.com/i/EV7SvJOTNxY2FIH_1748320476.png"
         },
@@ -40484,18 +40484,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "pear-desktop",
           "full_name": "pear-devs/pear-desktop",
-          "stars": 34244,
-          "starText": "34.2k",
-          "forks": 2093,
+          "stars": 34252,
+          "starText": "34.3k",
+          "forks": 2096,
           "desc": "纯净无广告的 YouTube Music 桌面应用。这是一款基于 Electron 的 YouTube Music 桌面客户端，开箱即用无需登录。它保留了 YouTube Musi",
           "image": "https://img.hellogithub.com/i/KHh82D97QwCSoBZ_1748322908.png"
         },
         {
           "name": "uilayouts",
           "full_name": "ui-layouts/uilayouts",
-          "stars": 3935,
+          "stars": 3946,
           "starText": "3.9k",
-          "forks": 246,
+          "forks": 249,
           "desc": "免费高质量 React 动效组件库。这是一个专注于创意设计的 React/Next.js 组件库，内含 100 多个基于 Tailwind CSS、Framer Motion 和 ",
           "image": "https://img.hellogithub.com/i/mFaOPpQnE9Adi41_1748333986.gif"
         }
@@ -40521,7 +40521,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "bilive",
           "full_name": "timerring/bilive",
-          "stars": 3329,
+          "stars": 3328,
           "starText": "3.3k",
           "forks": 265,
           "desc": "一站式 B 站直播录制与切片工具。这是一款 B 站直播录制工具，支持自动录制、切片、弹幕渲染与投稿。它速度快、占用少、硬件要求低，通过集成语音识别、视频理解、图像生成等模型，实现从",
@@ -40530,9 +40530,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "FlareSolverr",
           "full_name": "FlareSolverr/FlareSolverr",
-          "stars": 16495,
+          "stars": 16502,
           "starText": "16.5k",
-          "forks": 1326,
+          "forks": 1327,
           "desc": "绕过 CF 保护的代理服务器。该项目能够帮助开发者绕过 Cloudflare 和 DDoS-GUARD 防护。它通过在请求间设置代理服务，模拟 Chrome 无头浏览器完成挑战，可",
           "image": ""
         },
@@ -40571,7 +40571,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "dysk",
           "full_name": "Canop/dysk",
-          "stars": 2910,
+          "stars": 2911,
           "starText": "2.9k",
           "forks": 64,
           "desc": "更好用的 df 命令替代工具。该项目是基于 Rust 开发的查看 Linux 系统磁盘使用情况的工具，提供比 df 命令更直观的数据展示，支持自定义列显示、过滤、排序等功能。",
@@ -40580,9 +40580,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "edit",
           "full_name": "microsoft/edit",
-          "stars": 14866,
+          "stars": 14867,
           "starText": "14.9k",
-          "forks": 762,
+          "forks": 763,
           "desc": "微软开源的终端文本编辑器。该项目是采用 Rust 开发的终端（TUI）文本编辑器，致敬经典的 MS-DOS Editor。它体积小、启动快、跨平台，并提供了类似 VSCode 的快",
           "image": "https://img.hellogithub.com/i/zYcI6tLfbs20Elw_1748240922.gif"
         }
@@ -40608,16 +40608,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "LivePortrait",
           "full_name": "KlingAIResearch/LivePortrait",
-          "stars": 19773,
+          "stars": 19779,
           "starText": "19.8k",
-          "forks": 2072,
+          "forks": 2073,
           "desc": "让静态照片“活”起来。该项目能够通过一张照片快速生成高质量、生动的视频，尤其擅长捕捉和还原面部表情，支持人类和动物肖像的动画生成。",
           "image": "https://img.hellogithub.com/i/sY1yqkV2J3MdapK_1748268885.gif"
         },
         {
           "name": "nndeploy",
           "full_name": "nndeploy/nndeploy",
-          "stars": 1915,
+          "stars": 1916,
           "starText": "1.9k",
           "forks": 236,
           "desc": "简单易用的多端 AI 推理部署框架。这是一款简单易用、高性能、支持多端的 AI 推理部署框架。它基于有向无环图设计，将前处理、推理和后处理抽象为图的节点，支持流水线并行、任务并行等",
@@ -40626,9 +40626,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "opik",
           "full_name": "comet-ml/opik",
-          "stars": 23633,
+          "stars": 23643,
           "starText": "23.6k",
-          "forks": 2041,
+          "forks": 2047,
           "desc": "开源的 LLM 应用评估框架。这是一个用于构建评估、测试和监控 LLM 应用平台的框架，它提供直观的 Web 界面，能够记录开发和生产期间的所有 LLM 调用，支持反馈评分、测试用",
           "image": "https://img.hellogithub.com/i/Afqw3ZsguiRmtvY_1735605464.png"
         },
@@ -40644,9 +40644,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "void",
           "full_name": "voideditor/void",
-          "stars": 28687,
+          "stars": 28691,
           "starText": "28.7k",
-          "forks": 2664,
+          "forks": 2665,
           "desc": "开源的 AI 代码编辑器。这是一款基于 VSCode 的开源 AI 代码编辑器，可作为 Cursor 开源替代品。它直接将数据发送给模型提供商，注重保护用户隐私，支持接入本地模型或",
           "image": "https://img.hellogithub.com/i/sELY72Bm8TCeaoN_1748269854.png"
         }
@@ -40658,16 +40658,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "China-software-copyright",
           "full_name": "AlexanderZhou01/China-software-copyright",
-          "stars": 4635,
+          "stars": 4638,
           "starText": "4.6k",
-          "forks": 571,
+          "forks": 572,
           "desc": "软著申请教程和模板文件。该项目提供了中国软件著作权申请的教程和模板文件，包括用户操作手册、源码文档、申请表等，降低软著申请门槛、提高申请成功率。",
           "image": ""
         },
         {
           "name": "chrono",
           "full_name": "vicolo-dev/chrono",
-          "stars": 1832,
+          "stars": 1833,
           "starText": "1.8k",
           "forks": 109,
           "desc": "极简的 Android 时钟与闹钟应用。这是一款适用于 Android 的现代时钟应用，集成闹钟、定时器和秒表等实用功能。它界面简洁美观，支持丰富的自定义选项。秒表支持圈数记录，并",
@@ -40703,7 +40703,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "nb",
           "full_name": "xwmx/nb",
-          "stars": 8506,
+          "stars": 8507,
           "starText": "8.5k",
           "forks": 262,
           "desc": "命令行笔记和书签管理工具。这是一款极简的命令行笔记、书签和知识库管理工具，支持多种文件格式（Markdown、Org、LaTeX、AsciiDoc），并集成加密、版本控制（同步）、",
@@ -40717,16 +40717,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ChinaTextbook",
           "full_name": "TapXWorld/ChinaTextbook",
-          "stars": 85880,
+          "stars": 85911,
           "starText": "85.9k",
-          "forks": 19520,
+          "forks": 19529,
           "desc": "免费开源的教材资源集合。该项目整理了国内小初高、大学等各学科 PDF 教材，全部资源均免费、无水印，支持一键下载，并持续更新。",
           "image": ""
         },
         {
           "name": "Hello-CTF",
           "full_name": "ProbiusOfficial/Hello-CTF",
-          "stars": 4343,
+          "stars": 4344,
           "starText": "4.3k",
           "forks": 264,
           "desc": "零基础友好的 CTF 教程。这是一份面向零基础新手的免费 CTF（夺旗赛）入门教程，内容涵盖 Web 安全、二进制安全、密码学、逆向工程等 CTF 知识，并提供配套题目，帮助初学者",
@@ -40742,7 +40742,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "mimikatz",
           "full_name": "gentilkiwi/mimikatz",
-          "stars": 22040,
+          "stars": 22046,
           "starText": "22.0k",
           "forks": 4199,
           "desc": "探索 Windows 安全机制的工具。这是一款采用 C 语言编写的用于研究 Windows 安全机制的工具。它能够从内存中提取明文密码、哈希值、PIN 码、Kerberos 票据等",
@@ -40758,16 +40758,16 @@ var LIVE_VOLUME_FULL = {
           "full_name": "ravibpatel/AutoUpdater.NET",
           "stars": 3531,
           "starText": "3.5k",
-          "forks": 817,
+          "forks": 816,
           "desc": "WPF 桌面应用自动升级组件。这是一个专为 WinForms 和 WPF 桌面应用设计的自动更新库。只需几行代码，即可为桌面应用轻松集成自动检测新版本、弹窗提示、下载安装包等功能。",
           "image": ""
         },
         {
           "name": "ExplorerTabUtility",
           "full_name": "w4po/ExplorerTabUtility",
-          "stars": 3086,
+          "stars": 3087,
           "starText": "3.1k",
-          "forks": 114,
+          "forks": 115,
           "desc": "Windows 文件管理多标签扩展工具。这是一款专为 Windows 11 打造的文件资源管理器增强工具，能够自动将多个窗口合并为单窗口多标签页模式。支持路径去重、标签搜索、批量打",
           "image": "https://img.hellogithub.com/i/i5Q8TBcLEVDxXUg_1750692480.gif"
         }
@@ -40779,7 +40779,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "defendnot",
           "full_name": "es3n1n/defendnot",
-          "stars": 3808,
+          "stars": 3810,
           "starText": "3.8k",
           "forks": 303,
           "desc": "一键关闭 Windows Defender 的工具。这是一款用于禁用 Windows Defender 的工具，支持一键安装和持久生效。它通过直接调用 Windows 安全中心（W",
@@ -40788,16 +40788,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "OpenSpeedy",
           "full_name": "game1024/OpenSpeedy",
-          "stars": 21631,
+          "stars": 21644,
           "starText": "21.6k",
-          "forks": 1560,
+          "forks": 1559,
           "desc": "开箱即用的游戏变速器。这是一款完全免费、开源的 Windows 游戏加速工具。它通过 Hook 系统时间函数，实现对游戏速度的灵活调节，并提供简单易用的界面，兼容多种单机游戏。请勿",
           "image": "https://img.hellogithub.com/i/ygzY82wcVPIMuas_1784257099.jpg"
         },
         {
           "name": "USearch",
           "full_name": "unum-cloud/USearch",
-          "stars": 4426,
+          "stars": 4431,
           "starText": "4.4k",
           "forks": 397,
           "desc": "更快且小巧的向量检索与聚类引擎。这是一款高性能、轻量级的相似搜索和聚类引擎，单头文件设计，可嵌入主流数据库，支持向量和多模态数据（文本、图像、地理坐标）。它基于 HNSW 算法实现",
@@ -40811,7 +40811,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "f2",
           "full_name": "ayoisaiah/f2",
-          "stars": 2464,
+          "stars": 2463,
           "starText": "2.5k",
           "forks": 72,
           "desc": "跨平台的批量重命名工具。这是一款命令行批量重命名工具，完全用 Go 语言编写，支持正则表达式、自动解决冲突、撤销等功能。",
@@ -40820,7 +40820,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "logdy-core",
           "full_name": "logdyhq/logdy-core",
-          "stars": 2326,
+          "stars": 2327,
           "starText": "2.3k",
           "forks": 78,
           "desc": "自带 Web 界面的实时日志查看工具。这是一款轻量级的实时日志查看工具，无需安装、开箱即用。它内置 Web 界面，可通过浏览器像 tail -f 一样实时查看与过滤日志，支持多种输",
@@ -40829,9 +40829,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "OpenList",
           "full_name": "OpenListTeam/OpenList",
-          "stars": 26227,
+          "stars": 26247,
           "starText": "26.2k",
-          "forks": 2551,
+          "forks": 2555,
           "desc": "支持多种存储的文件列表程序。这是一个基于 Gin 和 SolidJS 的文件列表程序，支持本地存储、阿里云盘、OneDrive、Google Drive 等多种存储方式。它完全开源",
           "image": "https://img.hellogithub.com/i/fSnEN4XOa0QKWIZ_1750752197.png"
         },
@@ -40840,7 +40840,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "brandonyoungdev/tldx",
           "stars": 1943,
           "starText": "1.9k",
-          "forks": 85,
+          "forks": 86,
           "desc": "一键查找可用域名的工具。这是一款快速查询可用域名的命令行工具。它能够根据关键词、前缀、后缀和多种顶级域名，智能生成域名组合，并快速检测其可用性。",
           "image": "https://img.hellogithub.com/i/7QhlqoXcapJGLkV_1750763311.gif"
         }
@@ -40863,7 +40863,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "Card-Forge/forge",
           "stars": 2989,
           "starText": "3.0k",
-          "forks": 1334,
+          "forks": 1339,
           "desc": "开源的策略类卡牌游戏。这是一款为《万智牌》玩家打造的开源规则引擎和模拟器，玩法类似炉石的卡牌游戏。它提供单人冒险、任务、多种 AI 对战模式，支持在线对战、自定义卡牌和扩展功能，兼",
           "image": "https://img.hellogithub.com/i/lyVQ07JAcr3Zotd_1750824844.png"
         }
@@ -40893,16 +40893,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "remotion",
           "full_name": "remotion-dev/remotion",
-          "stars": 79683,
-          "starText": "79.7k",
-          "forks": 6979,
+          "stars": 79862,
+          "starText": "79.9k",
+          "forks": 6999,
           "desc": "用 React 制作动态视频。这是一个能够通过代码生成视频的平台，开发者可以用 Web 技术（如 CSS、Canvas、SVG、WebGL）、React 组件、变量和函数动态生成视",
           "image": "https://img.hellogithub.com/i/S2wUKYX1k7Vx4dy_1750935836.gif"
         },
         {
           "name": "TypeWords",
           "full_name": "zyronon/TypeWords",
-          "stars": 12628,
+          "stars": 12637,
           "starText": "12.6k",
           "forks": 1535,
           "desc": "极简的打字背单词网站。这是一款基于网页的背单词软件，帮助用户通过键盘输入来记忆单词。它界面简洁、交互流畅，支持单词发音、错误统计和生词本等功能。",
@@ -40911,9 +40911,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "workout-cool",
           "full_name": "Snouzy/workout-cool",
-          "stars": 8752,
+          "stars": 8753,
           "starText": "8.8k",
-          "forks": 773,
+          "forks": 774,
           "desc": "开源的健身指导平台。这是一款免费、开源的健身指导平台，提供丰富的健身动作和视频演示。它采用 Next.js+TailwindCSS 构建，支持创建健身计划、进度跟踪和多语言功能。",
           "image": "https://img.hellogithub.com/i/2r4tuJzRq1KZLWT_1750930152.png"
         }
@@ -40925,7 +40925,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "flashdim",
           "full_name": "cyb3rko/flashdim",
-          "stars": 1504,
+          "stars": 1505,
           "starText": "1.5k",
           "forks": 72,
           "desc": "专业级 Android 手电筒应用。这是一款免费、无广告、可离线使用的手电筒应用，适配 Android 13 及以上系统。它通过硬件接口实现多级亮度调节，支持 SOS、摩斯码信号、",
@@ -40934,7 +40934,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Trail-Sense",
           "full_name": "kylecorry31/Trail-Sense",
-          "stars": 3100,
+          "stars": 3102,
           "starText": "3.1k",
           "forks": 197,
           "desc": "野外生存必备 Android 应用。这是一款专为徒步、露营、野外生存等场景设计的开源 Android 应用。它利用手机的传感器，提供离线导航、日落提醒、照片地图、路径追踪等实用功能",
@@ -40948,9 +40948,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "mac-mouse-fix",
           "full_name": "noah-nuebling/mac-mouse-fix",
-          "stars": 11365,
+          "stars": 11366,
           "starText": "11.4k",
-          "forks": 489,
+          "forks": 490,
           "desc": "macOS 鼠标增强工具。这是一款专为 macOS 打造的鼠标增强工具，弥补系统对非苹果鼠标支持的不足。用户可自定义第三方鼠标在 Mac 上的各种行为，支持平滑滚动、方向反转、鼠标",
           "image": "https://img.hellogithub.com/i/1oAbdTg2VjXHGCk_1750832724.gif"
         }
@@ -40962,16 +40962,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "borg",
           "full_name": "borgbackup/borg",
-          "stars": 14011,
+          "stars": 14019,
           "starText": "14.0k",
-          "forks": 896,
+          "forks": 897,
           "desc": "高效的数据去重备份工具。这是一个高效、安全的去重备份工具，即使文件结构或位置发生变化，也能精准识别重复数据。它采用内容定义分块去重算法，能显著节省存储空间，内置 lz4、zstd、",
           "image": ""
         },
         {
           "name": "bunkerweb",
           "full_name": "bunkerity/bunkerweb",
-          "stars": 11399,
+          "stars": 11403,
           "starText": "11.4k",
           "forks": 694,
           "desc": "开源的 Web 应用防火墙。该项目是用 Python 开发的 Web 应用防火墙，可以无缝集成至现有环境（Linux、Docker、K8s 等）。它基于 Nginx 构建、默认配置",
@@ -40980,7 +40980,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ebook2audiobook",
           "full_name": "DrewThomasson/ebook2audiobook",
-          "stars": 20839,
+          "stars": 20845,
           "starText": "20.8k",
           "forks": 1776,
           "desc": "电子书转有声书的工具。这款开源工具可以轻松将电子书转换为有声书，支持多种常见格式，如 EPUB、MOBI、PDF 等。它通过 calibre 提取电子书文本，并运用语音合成技术（T",
@@ -40998,9 +40998,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "romm",
           "full_name": "rommapp/romm",
-          "stars": 14695,
+          "stars": 14707,
           "starText": "14.7k",
-          "forks": 832,
+          "forks": 833,
           "desc": "模拟器游戏玩家必备的 ROM 管理器。这是一个基于 Python 开发的 ROM 管理和模拟器平台，支持在浏览器中直接运行游戏。用户可通过简洁的 Web 界面，轻松扫描本地游戏、自",
           "image": "https://img.hellogithub.com/i/KvDyAJgi4jm8aHS_1750836368.png"
         }
@@ -41012,7 +41012,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "microbin",
           "full_name": "szabodanika/microbin",
-          "stars": 4674,
+          "stars": 4675,
           "starText": "4.7k",
           "forks": 333,
           "desc": "极简的文件分享和短链接平台。这是一款用 Rust 编写的轻量级 Web 应用，集共享文件、在线剪贴板和 URL 短链接于一体。它安全可靠且易于部署，支持自动过期、设置密码和保护级别",
@@ -41021,16 +41021,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "mise",
           "full_name": "jdx/mise",
-          "stars": 37083,
+          "stars": 37118,
           "starText": "37.1k",
-          "forks": 1573,
+          "forks": 1574,
           "desc": "一站式多语言开发环境管理工具。这是一款用 Rust 编写的开发环境管理工具，集多语言工具链切换、环境变量管理和任务自动化于一体，轻松解决多版本编程语言、环境隔离和自动化构建等问题，",
           "image": "https://img.hellogithub.com/i/oJkC2DijIcnA5Tq_1750826263.gif"
         },
         {
           "name": "somo",
           "full_name": "theopfr/somo",
-          "stars": 2629,
+          "stars": 2630,
           "starText": "2.6k",
           "forks": 70,
           "desc": "更友好的端口查看工具。这是一款专为 Linux 设计的人性化、界面友好的命令行工具，用于监控 socket 和本地端口。它以美观紧凑的表格实时展示端口与进程的网络连接信息，支持筛选",
@@ -41044,9 +41044,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "container",
           "full_name": "apple/container",
-          "stars": 52369,
+          "stars": 52405,
           "starText": "52.4k",
-          "forks": 1821,
+          "forks": 1823,
           "desc": "苹果开源的轻量级虚拟机。这是一款苹果官方开源的轻量级虚拟化容器工具，用于在 Mac 上创建和运行 Linux 容器。它采用 Swift 开发，并针对 Apple 芯片（如 M1、M",
           "image": "https://img.hellogithub.com/i/QEI9shPolqYnvWd_1750120396.gif"
         },
@@ -41067,45 +41067,45 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "claude-code",
           "full_name": "anthropics/claude-code",
-          "stars": 159384,
-          "starText": "159.4k",
-          "forks": 25161,
+          "stars": 159495,
+          "starText": "159.5k",
+          "forks": 25176,
           "desc": "终端里的 Claude 编码助手。该项目是 Claude 官方开源的 AI 编码助手，集成于终端内，能够理解整个代码库，并通过简单的自然语言命令，帮助开发者更高效地完成各类编码任务",
           "image": "https://img.hellogithub.com/i/dbGotZBDpfKUSxn_1750900962.gif"
         },
         {
           "name": "gemini-cli",
           "full_name": "google-gemini/gemini-cli",
-          "stars": 110002,
+          "stars": 110042,
           "starText": "110.0k",
-          "forks": 15165,
+          "forks": 15171,
           "desc": "谷歌 Gemini 命令行工具。该项目是 Gemini 官方开源的命令行工具，将 Google Gemini 的强大能力集成到终端环境。它基于百万级上下文，能够理解大型代码库的架构",
           "image": "https://img.hellogithub.com/i/Mjt7spGrxqlZWDk_1750901857.png"
         },
         {
           "name": "happy-llm",
           "full_name": "datawhalechina/happy-llm",
-          "stars": 35326,
+          "stars": 35342,
           "starText": "35.3k",
-          "forks": 3366,
+          "forks": 3368,
           "desc": "从零开始的 LLM 原理与实践教程。该项目是帮助初学习者系统地学习大语言模型（LLM）原理与实践的教程。通过详细的教程和实战案例，循序渐进地带领读者深入了解自然语言处理（NLP）基",
           "image": "https://img.hellogithub.com/i/w50uk3G1lYcZe2E_1750924509.jpg"
         },
         {
           "name": "nano-vllm",
           "full_name": "GeeeekExplorer/nano-vllm",
-          "stars": 16861,
+          "stars": 16870,
           "starText": "16.9k",
-          "forks": 2967,
+          "forks": 2968,
           "desc": "从零开始构建的轻量级 vLLM。该项目是用 Python 实现的轻量级 vLLM（大语言模型推理引擎）项目，核心代码仅 1000 多行。它结构清晰、易于阅读，推理速度媲美 vLLM",
           "image": ""
         },
         {
           "name": "prompt-optimizer",
           "full_name": "linshenkx/prompt-optimizer",
-          "stars": 43715,
-          "starText": "43.7k",
-          "forks": 4894,
+          "stars": 43762,
+          "starText": "43.8k",
+          "forks": 4898,
           "desc": "优化 AI 提示词的工具。这是一款纯前端实现的提示词优化器，帮助用户快速编写更高质量的提示词。支持多种主流 AI 模型与自定义 API 地址，并可实时对比优化前后的效果。",
           "image": "https://img.hellogithub.com/i/Pnc0FrjCOhibGlZ_1750906375.png"
         }
@@ -41119,14 +41119,14 @@ var LIVE_VOLUME_FULL = {
           "full_name": "dw-dengwei/daily-arXiv-ai-enhanced",
           "stars": 3057,
           "starText": "3.1k",
-          "forks": 1123,
+          "forks": 1122,
           "desc": "每日自动生成 arXiv 论文摘要的工具。该项目能够自动获取 arxiv 上的论文，并利用大语言模型进行总结，生成中文摘要。",
           "image": "https://img.hellogithub.com/i/eJSsFbQoNPRqmE4_1750940239.png"
         },
         {
           "name": "ESP32-BlueJammer",
           "full_name": "EmenstaNougat/ESP32-BlueJammer",
-          "stars": 9187,
+          "stars": 9192,
           "starText": "9.2k",
           "forks": 960,
           "desc": "自制无线信号干扰器。这是一个基于 ESP32 和 nRF24 模块的 2.4GHz 通信干扰器，代码开源可自制或二次开发。它通过生成噪声和发送无效数据包来干扰蓝牙、BLE、WiFi",
@@ -41137,23 +41137,23 @@ var LIVE_VOLUME_FULL = {
           "full_name": "extesy/hoverzoom",
           "stars": 2101,
           "starText": "2.1k",
-          "forks": 230,
+          "forks": 231,
           "desc": "悬停放大图片的浏览器插件。这是一款能够在鼠标悬停在图片上时，自动放大网页上的视频和图片的浏览器插件，支持 Chrome、Firefox、Edge 浏览器。",
           "image": "https://img.hellogithub.com/i/SIxOowUem47Nq2K_1750938904.png"
         },
         {
           "name": "kubernetes-the-hard-way",
           "full_name": "kelseyhightower/kubernetes-the-hard-way",
-          "stars": 51006,
+          "stars": 51012,
           "starText": "51.0k",
-          "forks": 15983,
+          "forks": 15984,
           "desc": "笨方法搭建 Kubernetes 集群的教程。该项目旨在通过手动从零搭建 Kubernetes 集群的方式，帮助初学者深入理解 K8s 的核心组件和工作原理。它提供一份不用自动化工",
           "image": ""
         },
         {
           "name": "LeetCUDA",
           "full_name": "xlite-dev/LeetCUDA",
-          "stars": 12328,
+          "stars": 12330,
           "starText": "12.3k",
           "forks": 1292,
           "desc": "面向高性能计算初学者的 CUDA 教程。这是一份专为高性能计算（HPC）初学者准备的 CUDA 教程与题库，包含 200 个 CUDA 实现的算子、学习笔记以及手搓性能对标官方的 ",
@@ -41162,7 +41162,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "obs-backgroundremoval",
           "full_name": "royshil/obs-backgroundremoval",
-          "stars": 4752,
+          "stars": 4755,
           "starText": "4.8k",
           "forks": 308,
           "desc": "OBS 背景移除插件。这是一个开源的 OBS Studio 插件，可以在录制或直播过程中自动识别人像并去除背景，让用户能够轻松更换视频背景，支持 Windows、macOS 和 U",
@@ -41178,9 +41178,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "AltSnap",
           "full_name": "RamonUnch/AltSnap",
-          "stars": 5499,
+          "stars": 5503,
           "starText": "5.5k",
-          "forks": 186,
+          "forks": 187,
           "desc": "Windows 全局 Alt 键窗口管理器。这是一款将 Linux 系统中高效的窗口管理方式复刻到 Windows 平台的工具。你只需按住 Alt 键，即可用鼠标在窗口的任何位置轻",
           "image": "https://img.hellogithub.com/i/zsVP9eJoquK05AH_1753260077.png"
         },
@@ -41189,7 +41189,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "openvenues/libpostal",
           "stars": 4935,
           "starText": "4.9k",
-          "forks": 474,
+          "forks": 476,
           "desc": "兼容全球地址格式的解析库。该项目是用 C 语言编写的全球地址解析库，支持多种语言、格式和国家的地址字符串，能够将地址信息转换为结构化数据。\n```c\n#include <stdio",
           "image": "https://img.hellogithub.com/i/Ul423ESmH0fOMKx_1753264736.gif"
         }
@@ -41201,7 +41201,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "dlss-swapper",
           "full_name": "beeradmoore/dlss-swapper",
-          "stars": 8288,
+          "stars": 8291,
           "starText": "8.3k",
           "forks": 256,
           "desc": "免更新切换游戏 DLSS 版本的工具。这是一款用于管理和替换游戏的 DLSS、FSR 和 XeSS DLL 文件的工具，支持 Steam、GOG、Epic Games 等主流游戏平",
@@ -41210,9 +41210,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Mate-Engine",
           "full_name": "shinyflvre/Mate-Engine",
-          "stars": 4002,
+          "stars": 4004,
           "starText": "4.0k",
-          "forks": 358,
+          "forks": 360,
           "desc": "开源的 VRM 桌面虚拟伴侣。这是一款开源的桌面虚拟伴侣应用，可作为 Desktop Mate 的开源替代品，支持将自定义的 3D 虚拟角色置于桌面，并内置流畅的闲置动画、点击互动",
           "image": "https://img.hellogithub.com/i/mNMWdvYBbIDf38E_1753265943.jpg"
         }
@@ -41233,7 +41233,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "LunaTranslator",
           "full_name": "HIllya51/LunaTranslator",
-          "stars": 14673,
+          "stars": 14694,
           "starText": "14.7k",
           "forks": 1226,
           "desc": "开源的视觉小说翻译工具。这是一款专为 Windows 平台设计的视觉小说（Galgame）翻译器，支持 HOOK、OCR、剪贴板等多种文本提取方式，可灵活切换，并提供在线翻译、离线",
@@ -41242,9 +41242,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "WindowsAppSDK",
           "full_name": "microsoft/WindowsAppSDK",
-          "stars": 4749,
-          "starText": "4.7k",
-          "forks": 493,
+          "stars": 4751,
+          "starText": "4.8k",
+          "forks": 494,
           "desc": "为旧桌面应用注入新活力的 SDK。该项目是微软官方开源的 Windows 桌面应用开发组件和工具集，旨在帮助传统的 Win32、WPF、WinForms 等应用，轻松集成最新的 W",
           "image": "https://img.hellogithub.com/i/vhkSqcnmt6Tf2CJ_1753255291.png"
         }
@@ -41256,16 +41256,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "evcc",
           "full_name": "evcc-io/evcc",
-          "stars": 7734,
+          "stars": 7740,
           "starText": "7.7k",
-          "forks": 1684,
+          "forks": 1685,
           "desc": "个人电车充电智能管理平台。这是一个开源的 EV（电动汽车）充电器控制平台，为电车车主提供灵活且易于安装的充电解决方案。它提供了可视化且适配移动端的 Web 平台，用户可以通过该平台",
           "image": "https://img.hellogithub.com/i/fsQRlUiCN7xtVDZ_1725324482.png"
         },
         {
           "name": "gpt-load",
           "full_name": "tbphp/gpt-load",
-          "stars": 7267,
+          "stars": 7269,
           "starText": "7.3k",
           "forks": 805,
           "desc": "企业级的多渠道大模型 API 管理平台。这是一款用 Go 语言开发的企业级大模型接口管理平台，支持 OpenAI、Gemini、Claude 等多种服务。它开箱即用、内置 Web ",
@@ -41274,7 +41274,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "mcp-toolbox",
           "full_name": "googleapis/mcp-toolbox",
-          "stars": 17260,
+          "stars": 17272,
           "starText": "17.3k",
           "forks": 1862,
           "desc": "Google 开源的数据库 MCP 工具。该项目是 Google 开源的 MCP 服务器，专为 LLM 应用与各类数据库之间提供统一、安全、可扩展的数据访问层。它集成了连接池、身份",
@@ -41283,8 +41283,8 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "zenta",
           "full_name": "e6a5/zenta",
-          "stars": 547,
-          "starText": "547",
+          "stars": 548,
+          "starText": "548",
           "forks": 12,
           "desc": "快速恢复专注的命令行工具。这是一个 Go 语言开发的命令行工具，旨在帮助开发者在心烦意乱或注意力不集中时，通过简单的呼吸练习，快速找回专注和内心的平静。",
           "image": "https://img.hellogithub.com/i/UukZD7PCf8dSNQB_1753330494.gif"
@@ -41297,7 +41297,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "javacv",
           "full_name": "bytedeco/javacv",
-          "stars": 8362,
+          "stars": 8361,
           "starText": "8.4k",
           "forks": 1615,
           "desc": "全能的计算机视觉 Java 库。该项目让开发者能够在 Java 虚拟机（JVM）直接调用如 OpenCV、FFmpeg、Tesseract 等常用的计算机视觉库，快速开发出实时图像",
@@ -41329,7 +41329,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "base-ui",
           "full_name": "mui/base-ui",
-          "stars": 11653,
+          "stars": 11661,
           "starText": "11.7k",
           "forks": 670,
           "desc": "轻松定制的无样式 React 组件库。该项目提供了一套基础、无样式的 React 组件，仅包含必要的功能逻辑，不附带任何预设样式。帮助开发者摆脱传统 UI 库的样式束缚，无需耗费大",
@@ -41338,18 +41338,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "cap",
           "full_name": "tiagozip/cap",
-          "stars": 8727,
+          "stars": 8733,
           "starText": "8.7k",
-          "forks": 714,
+          "forks": 718,
           "desc": "轻量级的 CAPTCHA 替代方案。这是一个轻量级、开源的验证码方案，适用于防止机器人滥用和数据抓取等场景。它基于 SHA-256 工作量证明（Proof-of-Work）技术，易",
           "image": "https://img.hellogithub.com/i/lqjAsixavIDdU4w_1753502283.png"
         },
         {
           "name": "drawnix",
           "full_name": "plait-board/drawnix",
-          "stars": 15178,
+          "stars": 15181,
           "starText": "15.2k",
-          "forks": 1332,
+          "forks": 1334,
           "desc": "极简的在线白板工具。这是一款免费、开源的在线白板工具。它提供一个无限画布，支持自由绘制、思维导图、流程图、画笔、插入图片、自动保存等功能，以及移动端适配、Docker 部署和插件机",
           "image": "https://img.hellogithub.com/i/uU3YeciVFlgTkQC_1753523589.png"
         },
@@ -41365,7 +41365,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "snapdom",
           "full_name": "zumerlab/snapdom",
-          "stars": 8274,
+          "stars": 8276,
           "starText": "8.3k",
           "forks": 318,
           "desc": "精准的网页内容截图库。这是一个高效的网页截图 JavaScript 库，可将网页上的任意 Dom 元素快速、精确地转化为高质量图片，并支持导出为 PNG、JPG、WebP 或 Ca",
@@ -41379,7 +41379,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Iconify",
           "full_name": "Mahmud0808/Iconify",
-          "stars": 3318,
+          "stars": 3321,
           "starText": "3.3k",
           "forks": 161,
           "desc": "深度定制你的 Android 系统界面。这是一款功能强大的 Android 系统级美化工具，专为 Android 12 及以上的 Pixel 或 AOSP 类 ROM 设计。它支持",
@@ -41393,7 +41393,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "jupyterlite",
           "full_name": "jupyterlite/jupyterlite",
-          "stars": 4924,
+          "stars": 4925,
           "starText": "4.9k",
           "forks": 471,
           "desc": "在浏览器中运行的 JupyterLab。这是一个完全在浏览器中运行的 JupyterLab，无需安装 Python 或配置服务器。它提供在线交互式 Python 编程环境，可作为静",
@@ -41402,9 +41402,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "mediacms",
           "full_name": "mediacms-io/mediacms",
-          "stars": 5213,
+          "stars": 5214,
           "starText": "5.2k",
-          "forks": 991,
+          "forks": 992,
           "desc": "基于 Django 的在线视频平台。这是一个基于 Django 和 React 构建的视频内容管理平台，可快速搭建中小型视频网站。它内置转码、搜索、播放列表、权限管理和移动端适配等",
           "image": "https://img.hellogithub.com/i/ATQf5pBeVXEHPJL_1753342420.jpg"
         },
@@ -41429,8 +41429,8 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ZSim",
           "full_name": "ZSim-Dev/ZSim",
-          "stars": 762,
-          "starText": "762",
+          "stars": 761,
+          "starText": "761",
           "forks": 52,
           "desc": "《绝区零》战斗模拟器。这是一个专为游戏《绝区零》设计的伤害模拟和战斗仿真工具，支持全自动仿真、可视化报告、自定义 APL 等功能。玩家可自由选择游戏中的角色与装备，并配置属性参数，",
           "image": "https://img.hellogithub.com/i/Q8XF3ovREI0YsJM_1753346180.png"
@@ -41443,9 +41443,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "rustfs",
           "full_name": "rustfs/rustfs",
-          "stars": 37266,
+          "stars": 37308,
           "starText": "37.3k",
-          "forks": 1748,
+          "forks": 1752,
           "desc": "基于 Rust 的高性能分布式存储系统。该项是用 Rust 构建的高性能分布式对象存储系统，致力于成为 MinIO 的开源替代品。它安装简单、兼容 S3 协议，采用更友好的开源协议",
           "image": "https://img.hellogithub.com/i/i0YPaNqw7dZJrSV_1751889727.png"
         },
@@ -41477,7 +41477,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "KrishKrosh/TrackWeight",
           "stars": 9229,
           "starText": "9.2k",
-          "forks": 403,
+          "forks": 404,
           "desc": "MacBook 触控板秒变电子秤。这是一款有趣的 macOS 应用，可以将 MacBook 的触控板变身为数字电子秤。它利用触控板内置的 Force Touch 压力传感器，只需将",
           "image": "https://img.hellogithub.com/i/Q6jdDcrvOAozx2e_1753411106.gif"
         }
@@ -41489,16 +41489,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "gitingest",
           "full_name": "coderamp-labs/gitingest",
-          "stars": 16350,
+          "stars": 16358,
           "starText": "16.4k",
-          "forks": 1231,
+          "forks": 1232,
           "desc": "一键将代码库转换为 AI 友好格式的工具。该项目可将任意 GitHub 仓库快速转换为适合大语言模型处理的纯文本摘要。使用起来十分方便，只需将 GitHub 项目地址中的 hub ",
           "image": "https://img.hellogithub.com/i/0xFbZOokqaJSVL5_1753357645.png"
         },
         {
           "name": "ManimML",
           "full_name": "helblazer811/ManimML",
-          "stars": 3531,
+          "stars": 3530,
           "starText": "3.5k",
           "forks": 225,
           "desc": "用 Python 动态演示神经网络。这是一个基于 Manim 的 Python 库，用于制作机器学习相关概念的动画和可视化效果。只需编写简单的 Python 代码，即可轻松生成神经",
@@ -41507,16 +41507,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "unsloth",
           "full_name": "unslothai/unsloth",
-          "stars": 84205,
-          "starText": "84.2k",
-          "forks": 7942,
+          "stars": 84374,
+          "starText": "84.4k",
+          "forks": 7961,
           "desc": "新手友好的 LLM 微调工具库。该项目是用于微调和优化大型语言模型（LLM）的 Python 工具库。它通过动态量化和显存优化技术，提高了模型微调速度，同时将显存占用降低 70%-",
           "image": "https://img.hellogithub.com/i/Bht8scOwRJLUEYk_1739234273.png"
         },
         {
           "name": "uzu",
           "full_name": "trymirai/uzu",
-          "stars": 3651,
+          "stars": 3654,
           "starText": "3.7k",
           "forks": 262,
           "desc": "MacBook 专属的高性能 AI 推理引擎。这是一个专为 Apple M 系列芯片打造的高性能、轻量级 AI 模型推理引擎。它充分利用 Apple 硬件的特性提升推理速度，并提供",
@@ -41525,9 +41525,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "VideoCaptioner",
           "full_name": "WEIFENG2333/VideoCaptioner",
-          "stars": 16803,
+          "stars": 16805,
           "starText": "16.8k",
-          "forks": 1465,
+          "forks": 1466,
           "desc": "开箱即用的智能字幕助手。这是一款基于大语言模型的智能视频字幕处理工具。它界面简洁、操作便捷，支持语音识别、智能校对和自动生成多语言字幕等功能。",
           "image": "https://img.hellogithub.com/i/6H1l0jSFJEstgOI_1753354001.jpg"
         }
@@ -41539,7 +41539,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "12-factor-agents",
           "full_name": "humanlayer/12-factor-agents",
-          "stars": 27714,
+          "stars": 27727,
           "starText": "27.7k",
           "forks": 2089,
           "desc": "构建生产级 LLM 应用的设计指南。这是一份为打造生产级大模型应用而编写的设计指南。作者在与多位 AI 领域优秀创始人交流后，提炼出 12 条系统化、切实可行的设计原则。",
@@ -41548,9 +41548,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "60s",
           "full_name": "vikiboss/60s",
-          "stars": 6019,
+          "stars": 6021,
           "starText": "6.0k",
-          "forks": 1169,
+          "forks": 1170,
           "desc": "每日 60 秒资讯 API 集合。该项目集合了包括每日新闻、实时票房、汇率、热搜榜、随机段子等多种数据的 API 服务。",
           "image": ""
         },
@@ -41566,7 +41566,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "CSS-Minecraft",
           "full_name": "BenjaminAster/CSS-Minecraft",
-          "stars": 1942,
+          "stars": 1941,
           "starText": "1.9k",
           "forks": 104,
           "desc": "这个“世界”只有 HTML 和 CSS。该项仅用 CSS 和 HTML 实现了类似《我的世界》（Minecraft）的界面交互，没用一行 JavaScript 代码，支持方块的放置",
@@ -41584,7 +41584,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "scriptcat",
           "full_name": "scriptscat/scriptcat",
-          "stars": 6101,
+          "stars": 6111,
           "starText": "6.1k",
           "forks": 423,
           "desc": "可执行用户脚本的浏览器插件。这是一款开源的浏览器插件，支持用户安装和运行第三方的 JavaScript 代码片段，可用于屏蔽广告、增强网站功能、自动化网页操作等场景。",
@@ -41623,7 +41623,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "nob.h",
           "full_name": "tsoding/nob.h",
-          "stars": 3527,
+          "stars": 3528,
           "starText": "3.5k",
           "forks": 223,
           "desc": "单文件的 C 语言构建系统。这是一个仅头文件的 C 语言库，支持通过 C 代码直接定义构建逻辑，实现自动化编译和构建，无需依赖外部工具，仅用 C 编译器即可完成项目构建。",
@@ -41632,7 +41632,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "pogocache",
           "full_name": "tidwall/pogocache",
-          "stars": 2530,
+          "stars": 2529,
           "starText": "2.5k",
           "forks": 76,
           "desc": "轻量级多协议的缓存服务。这是一款专注于低延迟和低 CPU 占用的高性能缓存服务，无论单线程还是多线程均表现优异。它可作为独立服务或单文件库使用，支持 RESP、Memcache、H",
@@ -41641,9 +41641,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "tinyusb",
           "full_name": "hathach/tinyusb",
-          "stars": 7339,
+          "stars": 7342,
           "starText": "7.3k",
-          "forks": 1602,
+          "forks": 1603,
           "desc": "让单片机快速实现 USB 功能的库。这是一个开源的嵌入式 USB Host/Device 协议库，专为各种微控制器（MCU）设计，提供高效、易用且可扩展的 USB 支持，兼容多种主",
           "image": "https://img.hellogithub.com/i/Xm4AtoJsjHa05nV_1756033761.png"
         }
@@ -41655,9 +41655,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "PixiEditor",
           "full_name": "PixiEditor/PixiEditor",
-          "stars": 8194,
+          "stars": 8195,
           "starText": "8.2k",
-          "forks": 339,
+          "forks": 341,
           "desc": "开源的通用 2D 图形编辑工具。这是一款功能丰富的 2D 图像编辑器，集像素画、矢量和绘画工具于一身。支持实时预览、多图层、动画帧和多格式导出等功能，适用于 Windows 平台。",
           "image": "https://img.hellogithub.com/i/pVbO6uhkdIUTxDS_1756031249.png"
         },
@@ -41678,7 +41678,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Inkeys",
           "full_name": "Alan-CRL/Inkeys",
-          "stars": 1246,
+          "stars": 1247,
           "starText": "1.2k",
           "forks": 97,
           "desc": "好用的开源屏幕批注工具。这是一款免费开源的 Windows 屏幕批注工具，拥有流畅的画笔体验和丰富的绘图、标注功能，让屏幕演示变得简单高效。适用于教学授课、远程演示、日常办公等多种",
@@ -41696,7 +41696,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "windhawk",
           "full_name": "ramensoftware/windhawk",
-          "stars": 10563,
+          "stars": 10595,
           "starText": "10.6k",
           "forks": 300,
           "desc": "Windows 应用的自定义与扩展工具。这是一款专为 Windows 平台设计的软件定制与扩展框架，类似 Windows 版的 LSPosed。它通过全局注入和 Hook 技术，将",
@@ -41710,25 +41710,25 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ezbookkeeping",
           "full_name": "mayswind/ezbookkeeping",
-          "stars": 6273,
+          "stars": 6281,
           "starText": "6.3k",
-          "forks": 809,
+          "forks": 811,
           "desc": "轻松自托管你的个人财务数据。这是一款免费、轻量、可自托管的个人记账应用，采用 Go+Vue 构建。它界面简洁易用、功能丰富，支持二级账户（个人/家庭）、收支分类、交易图片附件、定期",
           "image": "https://img.hellogithub.com/i/Ylrbj5Bi1gtScHR_1756017234.png"
         },
         {
           "name": "glance",
           "full_name": "glanceapp/glance",
-          "stars": 38671,
+          "stars": 38683,
           "starText": "38.7k",
-          "forks": 1555,
+          "forks": 1558,
           "desc": "整合你关心的信息源仪表盘工具。这是一个可自托管的仪表盘，单个文件、无需安装、开箱即用。它能够将你关注或订阅的所有信息，统一整合并以美观的界面展示，支持 RSS 订阅、帖子、新闻、天",
           "image": "https://img.hellogithub.com/i/xLmzKU9Jn7De1IX_1716253965.png"
         },
         {
           "name": "k3sup",
           "full_name": "alexellis/k3sup",
-          "stars": 7468,
+          "stars": 7469,
           "starText": "7.5k",
           "forks": 432,
           "desc": "一键快速部署 K8s 集群。这是一款通过 SSH 快速部署 K3s（轻量级 Kubernetes）集群的工具。它集成了 SSH 自动化部署和 K3s，支持一条命令完成集群的搭建与管",
@@ -41737,9 +41737,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "traefik",
           "full_name": "traefik/traefik",
-          "stars": 65973,
+          "stars": 65987,
           "starText": "66.0k",
-          "forks": 6364,
+          "forks": 6372,
           "desc": "云原生时代的反向代理利器。这是一款面向云原生环境的现代化 HTTP 反向代理与负载均衡器，可轻松部署微服务。它能够自动检测后端服务变更，动态更新路由规则，实现高效且可扩展的流量管理",
           "image": "https://img.hellogithub.com/i/O7IwbsXEc5ZPaVt_1756018589.png"
         }
@@ -41751,9 +41751,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "IPED",
           "full_name": "sepinf-inc/IPED",
-          "stars": 3136,
+          "stars": 3137,
           "starText": "3.1k",
-          "forks": 546,
+          "forks": 545,
           "desc": "开源的数字取证工具。该项目是专为处理和分析数字证据而设计的数据取证工具，采用 Java 语言开发。支持根据文件系统时间戳、EXIF 信息、邮件收发时间、聊天记录等多维度生成可视化时",
           "image": "https://img.hellogithub.com/i/m3b02WJUZ6KMldv_1756177799.png"
         },
@@ -41774,25 +41774,25 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ConvertX",
           "full_name": "C4illin/ConvertX",
-          "stars": 19879,
+          "stars": 19887,
           "starText": "19.9k",
-          "forks": 1151,
+          "forks": 1152,
           "desc": "自托管的在线文件转换工具。这是一个开源的在线文件格式转换工具，支持超过 1000 种主流文档、图片、音视频等多类型文件格式，不依赖第三方服务。它即装即用、操作便捷，并提供文件夹批量",
           "image": "https://img.hellogithub.com/i/PlXJKxpz2gOt5ZT_1756285892.png"
         },
         {
           "name": "embedding-atlas",
           "full_name": "apple/embedding-atlas",
-          "stars": 5079,
+          "stars": 5080,
           "starText": "5.1k",
-          "forks": 357,
+          "forks": 359,
           "desc": "嵌入数据的交互式可视化利器。该项目是 Apple 开源的大规模嵌入（embeddings）数据可视化工具，旨在为高维嵌入数据提供交互式可视化方案。用户可以直观浏览、筛选和搜索嵌入数",
           "image": "https://img.hellogithub.com/i/TV5bHWCh4yEZUtD_1755572514.png"
         },
         {
           "name": "jdenticon",
           "full_name": "dmester/jdenticon",
-          "stars": 1760,
+          "stars": 1759,
           "starText": "1.8k",
           "forks": 119,
           "desc": "独特几何头像生成器。这是一个用于生成独特且容易识别图像（identicons）的 JavaScript 库，可根据任意字符串（用户名、哈希值等）生成独特的几何图形，支持输出为 SV",
@@ -41801,7 +41801,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "perfect-freehand",
           "full_name": "steveruizok/perfect-freehand",
-          "stars": 5894,
+          "stars": 5896,
           "starText": "5.9k",
           "forks": 221,
           "desc": "生成自由手绘线条的 JavaScript 库。这是一个实现类似真实纸笔手绘效果的库，可根据用户绘图时的压力变化，自动生成自然且流畅的变宽线条，并支持 Web、Flutter 及 F",
@@ -41810,9 +41810,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "refine",
           "full_name": "refinedev/refine",
-          "stars": 36138,
+          "stars": 36143,
           "starText": "36.1k",
-          "forks": 3307,
+          "forks": 3306,
           "desc": "快速构建企业级 React 后台的框架。这是一个专为构建 CRUD（增删改查）应用设计的 Web 框架，只需一行命令即可生成项目骨架，内置登录、列表、详情、编辑页面等功能。业务逻辑",
           "image": "https://img.hellogithub.com/i/gyZE1brvt84jQnO_1756286388.png"
         }
@@ -41824,9 +41824,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Audile",
           "full_name": "AudileTeam/Audile",
-          "stars": 1480,
+          "stars": 1482,
           "starText": "1.5k",
-          "forks": 54,
+          "forks": 53,
           "desc": "开源的 Android 音乐识别应用。这是一款 Andriod 音乐识别应用，通过调用 AudD 和 ACRCloud 服务实现歌曲识别功能。用户可以轻松识别歌曲、获取详细信息，所",
           "image": "https://img.hellogithub.com/i/TAWVurcRGPKfjNd_1756295810.png"
         }
@@ -41838,18 +41838,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Claude-Code-Usage-Monitor",
           "full_name": "Maciek-roboblog/Claude-Code-Usage-Monitor",
-          "stars": 8835,
+          "stars": 8833,
           "starText": "8.8k",
-          "forks": 465,
+          "forks": 464,
           "desc": "Claude 用量实时监控助手。这是一个用于实时监控和记录开发者在使用 Claude AI 时产生的 Token 用量及费用的工具，支持用量统计、预算告警和套餐设置等功能。",
           "image": "https://img.hellogithub.com/i/3vertkyNVqPEcRB_1756207473.png"
         },
         {
           "name": "docs",
           "full_name": "suitenumerique/docs",
-          "stars": 17037,
+          "stars": 17041,
           "starText": "17.0k",
-          "forks": 721,
+          "forks": 723,
           "desc": "开源的实时协作文档平台。这是一款支持多人协作的在线文档平台，完全免费开源。它基于 Django+React 构建，支持离线编辑自动同步、文档/页面级访问控制和 AI 辅助（摘要、翻",
           "image": "https://img.hellogithub.com/i/UNkIsSOx3KqE5B2_1756200381.gif"
         },
@@ -41858,23 +41858,23 @@ var LIVE_VOLUME_FULL = {
           "full_name": "zauberzeug/nicegui",
           "stars": 16411,
           "starText": "16.4k",
-          "forks": 993,
+          "forks": 995,
           "desc": "简单易用的 Python UI 框架。该项目是基于 Python 的用户界面框架，支持纯 Python 开发 Web 或桌面应用。只需几行代码，即可生成按钮、图表、3D 场景等 5",
           "image": "https://img.hellogithub.com/i/pjHCSLWFerzqlTa_1756202844.png"
         },
         {
           "name": "rendergit",
           "full_name": "karpathy/rendergit",
-          "stars": 2533,
+          "stars": 2535,
           "starText": "2.5k",
-          "forks": 275,
+          "forks": 274,
           "desc": "一键渲染 GitHub 仓库为静态网页的工具。该项目可以一键将 GitHub 仓库代码渲染为单页静态 HTML，提供便于阅读的 Human 模式，支持语法高亮、Markdown 渲",
           "image": "https://img.hellogithub.com/i/6U41TdLwKDzt2JN_1756199797.png"
         },
         {
           "name": "StreamCap",
           "full_name": "ihmily/StreamCap",
-          "stars": 4522,
+          "stars": 4529,
           "starText": "4.5k",
           "forks": 438,
           "desc": "开箱即用的多平台直播录制工具。这是一款采用 Python 开发的多平台直播流自动录制工具，支持批量录制、开播自动录制、定时任务和多格式输出等功能。",
@@ -41934,9 +41934,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "airi",
           "full_name": "moeru-ai/airi",
-          "stars": 52381,
+          "stars": 52397,
           "starText": "52.4k",
-          "forks": 5294,
+          "forks": 5300,
           "desc": "开源的 AI 虚拟伴侣。这是一个开源自托管的 AI 虚拟伴侣，将二次元虚拟角色（waifu）等智能体带到你的身边。支持实时文字和语音聊天，可陪你玩 Minecraft、异星工厂等游",
           "image": "https://img.hellogithub.com/i/KwPJFgUxoGcaeHD_1756268217.png"
         },
@@ -41952,27 +41952,27 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "langflow",
           "full_name": "langflow-ai/langflow",
-          "stars": 157294,
+          "stars": 157337,
           "starText": "157.3k",
-          "forks": 10501,
+          "forks": 10507,
           "desc": "可视化 AI 工作流构建平台。这是一款面向开发者和企业用户的开源 AI 智能体与工作流构建平台。它将 LangChain 的核心能力（链、工具、记忆、向量存储等）封装成可复用组件，",
           "image": "https://img.hellogithub.com/i/4vs8qudmUtkS6A0_1756276942.png"
         },
         {
           "name": "ten-framework",
           "full_name": "TEN-framework/ten-framework",
-          "stars": 11272,
+          "stars": 11270,
           "starText": "11.3k",
-          "forks": 1393,
+          "forks": 1391,
           "desc": "开源的实时多模态对话 AI 框架。这是一个专为实时 AI 音视频互动场景设计的框架。它内置友好的 Web 界面，便于创建、定制和部署具备语音、视觉和虚拟形象交互能力的对话型 AI ",
           "image": "https://img.hellogithub.com/i/TZIMB8v4areUsfV_1756279185.png"
         },
         {
           "name": "vibe-kanban",
           "full_name": "BloopAI/vibe-kanban",
-          "stars": 29004,
+          "stars": 29021,
           "starText": "29.0k",
-          "forks": 3096,
+          "forks": 3095,
           "desc": "AI 编程助手任务管理看板。这是一款专为 AI 编程代理打造的看板工具，能够统一管理 Claude Code、Gemini CLI、Codex 等主流 AI 编程助手。它集成了看板",
           "image": "https://img.hellogithub.com/i/8Krp4TFgmy0DnHN_1756279619.png"
         }
@@ -41984,7 +41984,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "asm-lessons",
           "full_name": "FFmpeg/asm-lessons",
-          "stars": 12206,
+          "stars": 12204,
           "starText": "12.2k",
           "forks": 407,
           "desc": "FFmpeg 社区音视频汇编实战教程。该项目是由 FFmpeg 社区开源的汇编语言学习资料和代码示例，结合 FFmpeg 讲解汇编在音视频处理中的实际应用，帮助学习者深入理解 FF",
@@ -41993,9 +41993,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "FluentRead",
           "full_name": "FluentRead/FluentRead",
-          "stars": 11463,
+          "stars": 11470,
           "starText": "11.5k",
-          "forks": 683,
+          "forks": 686,
           "desc": "开源的浏览器翻译插件。这是一款沉浸式开源浏览器翻译插件，支持 20 多种传统和 AI 翻译引擎，以及双语对照、划词翻译等功能，帮助用户实现多语言网页沉浸式阅读体验。适用于外语学习、",
           "image": "https://img.hellogithub.com/i/iYZMcFgsROVw8rt_1756309249.png"
         },
@@ -42013,7 +42013,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "peazip/PeaZip",
           "stars": 8288,
           "starText": "8.3k",
-          "forks": 438,
+          "forks": 437,
           "desc": "免费开源的文件压缩解压工具。这是一款免费、开源、跨平台的文件压缩和解压工具，支持超过 200 种压缩格式（7Z、ZIP、RAR、TAR、ISO、Zstd），具备文件压缩、解压、加密",
           "image": "https://img.hellogithub.com/i/ExRj3seawXh86v2_1756297843.png"
         },
@@ -42034,7 +42034,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "pbrt-v4",
           "full_name": "mmp/pbrt-v4",
-          "stars": 3782,
+          "stars": 3784,
           "starText": "3.8k",
           "forks": 664,
           "desc": "《基于物理的渲染》第四版。该项目是经典教科书《基于物理的渲染》的配套源码（光线追踪渲染器），书籍可免费获取，是学习光线追踪、离线渲染原理和技术的理想入门读物。",
@@ -42050,18 +42050,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "fastfetch",
           "full_name": "fastfetch-cli/fastfetch",
-          "stars": 25649,
-          "starText": "25.6k",
-          "forks": 982,
+          "stars": 25655,
+          "starText": "25.7k",
+          "forks": 983,
           "desc": "更快的系统信息查看工具。这是一个类似 neofetch 的命令行工具，可以在终端里概览系统的相关信息。它采用 C 语言编写，相较于 bash 写的 neofetch 更快，显示的信",
           "image": "https://img.hellogithub.com/i/4UmN27Cx8aLZXcd_1715044756.png"
         },
         {
           "name": "miniaudio",
           "full_name": "mackron/miniaudio",
-          "stars": 7794,
+          "stars": 7795,
           "starText": "7.8k",
-          "forks": 664,
+          "forks": 665,
           "desc": "极简易用的 C 语言音频库。这是一个单文件、零依赖、跨平台的 C 语言音频库。它将各种主流操作系统的底层音频 API 封装成简单易用的接口，让你轻松实现音频播放、录制和处理等功能，",
           "image": ""
         }
@@ -42073,9 +42073,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ClassIsland",
           "full_name": "ClassIsland/ClassIsland",
-          "stars": 2983,
+          "stars": 2986,
           "starText": "3.0k",
-          "forks": 317,
+          "forks": 319,
           "desc": "抬头即见的开源课表工具。这是一款专为大屏设备打造的桌面课表应用，可将课程表以简洁组件的形式常驻桌面，取代传统黑板课表。支持下课提醒、天气信息、倒计时、密码保护和课表导入等功能，适用",
           "image": "https://img.hellogithub.com/i/3Yrepj6RH4sJDk1_1758610229.png"
         },
@@ -42096,7 +42096,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Crow",
           "full_name": "CrowCpp/Crow",
-          "stars": 5048,
+          "stars": 5049,
           "starText": "5.0k",
           "forks": 583,
           "desc": "类 Flask 的轻量级 C++ Web 框架。这是一款专为 C++ 开发者设计的轻量级 Web 框架，仅需引入头文件即可轻松集成。它拥有类似 Python Flask 的简洁易用",
@@ -42105,7 +42105,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ShaderGlass",
           "full_name": "mausimus/ShaderGlass",
-          "stars": 4442,
+          "stars": 4441,
           "starText": "4.4k",
           "forks": 131,
           "desc": "为 Windows 桌面实时添加酷炫特效。这是一款适用于 Windows 系统的着色器工具，能够实现图像特效、复古显示、视觉增强等多种叠加效果。它可以为你的屏幕或应用窗口，实时添加",
@@ -42114,9 +42114,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "vicinae",
           "full_name": "vicinaehq/vicinae",
-          "stars": 10920,
+          "stars": 10924,
           "starText": "10.9k",
-          "forks": 384,
+          "forks": 388,
           "desc": "极速的原生桌面启动器。这是一款基于 C++ 开发的桌面启动器，不依赖 Electron 或浏览器。它速度快、易扩展、界面简洁，专注于提升桌面操作效率，支持文件搜索、剪贴板历史、内联",
           "image": "https://img.hellogithub.com/i/92jiko0r157eqPd_1758705530.gif"
         }
@@ -42146,7 +42146,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "gonzo",
           "full_name": "control-theory/gonzo",
-          "stars": 2806,
+          "stars": 2805,
           "starText": "2.8k",
           "forks": 120,
           "desc": "终端用户界面日志分析工具。这是一个用 Go 语言开发的终端（TUI）日志分析工具，灵感来自 k9s。它支持在终端界面下实时分析、过滤和可视化日志，结合 AI 提升日志洞察能力，适用",
@@ -42155,9 +42155,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ntfy",
           "full_name": "binwiederhier/ntfy",
-          "stars": 36128,
+          "stars": 36148,
           "starText": "36.1k",
-          "forks": 1804,
+          "forks": 1811,
           "desc": "开箱即用的跨设备推送通知服务。该项目是基于 HTTP 协议的开源推送通知服务，支持通过 PUT/POST 请求跨设备推送消息。它采用 Go 语言开发，用户无需注册即可通过命令行工具",
           "image": "https://img.hellogithub.com/i/SdPlywHYmxED8eB_1741047105.png"
         }
@@ -42169,16 +42169,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "kroki",
           "full_name": "yuzutech/kroki",
-          "stars": 4435,
+          "stars": 4438,
           "starText": "4.4k",
-          "forks": 337,
+          "forks": 338,
           "desc": "支持多语法的轻量级图表生成服务。这是一个支持多种文本描述生成图表的服务，提供统一 API 接口，支持数十种主流图表语法和格式，包括 PlantUML、Mermaid、Graphvi",
           "image": "https://img.hellogithub.com/i/0mH3R9s61DjkPEC_1758807223.png"
         },
         {
           "name": "PeerBanHelper",
           "full_name": "PBH-BTN/PeerBanHelper",
-          "stars": 6467,
+          "stars": 6468,
           "starText": "6.5k",
           "forks": 157,
           "desc": "提升下载体验的 BT 反吸血工具。这是一款专为 BT（BitTorrent）用户设计的反吸血工具，能够自动识别并封禁只下载不上传、不受欢迎或异常节点（peer），支持 qBitto",
@@ -42192,7 +42192,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "CubeCity",
           "full_name": "hexianWeb/CubeCity",
-          "stars": 1170,
+          "stars": 1171,
           "starText": "1.2k",
           "forks": 192,
           "desc": "卡通风格城市建设模拟游戏。这是一款轻量级、卡通风格的 2.5D 城市模拟游戏，基于 Three.js 和 Vue3 构建。玩家可在浏览器中通过点选和拖放，实时建造、搬迁和拆除建筑。",
@@ -42210,18 +42210,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "mammoth.js",
           "full_name": "mwilliamson/mammoth.js",
-          "stars": 6362,
+          "stars": 6364,
           "starText": "6.4k",
-          "forks": 667,
+          "forks": 668,
           "desc": "将 Word 文档转换为 HTML 的库。这是一个用于将 Word 文档（.docx）内容转换为 HTML 的 JavaScript 库。它能够提取文档中的结构信息，如标题、列表、",
           "image": ""
         },
         {
           "name": "Termix",
           "full_name": "Termix-SSH/Termix",
-          "stars": 16260,
+          "stars": 16277,
           "starText": "16.3k",
-          "forks": 791,
+          "forks": 792,
           "desc": "高颜值一站式服务器管理平台。这是一个基于 Web 的服务器管理平台，集成了 SSH 终端、SSH 隧道、服务器监控和文件管理等功能。它完全开源免费、可自托管，支持自动重连、文件上传",
           "image": "https://img.hellogithub.com/i/deyDrF05ZBnxGVW_1758808146.png"
         },
@@ -42256,7 +42256,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "lutris",
           "full_name": "lutris/lutris",
-          "stars": 10473,
+          "stars": 10476,
           "starText": "10.5k",
           "forks": 959,
           "desc": "开源的 Linux 游戏平台。这是一款专为 Linux 用户设计的游戏管理平台，采用 Python 编写。它提供了友好的用户界面，极大地简化了 Linux 上的游戏安装和配置过程，",
@@ -42265,16 +42265,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "pdfplumber",
           "full_name": "jsvine/pdfplumber",
-          "stars": 10975,
+          "stars": 10979,
           "starText": "11.0k",
-          "forks": 973,
+          "forks": 974,
           "desc": "轻松提取 PDF 文本和表格的 Python 库。该项目是基于 Python 的 PDF 解析与数据提取库，可轻松提取文本和表格。它能够精确获取 PDF 文档中每个字符、线条、矩形",
           "image": "https://img.hellogithub.com/i/7wPUL4YgWTXGvdm_1758799037.png"
         },
         {
           "name": "pydoll",
           "full_name": "autoscrape-labs/pydoll",
-          "stars": 7175,
+          "stars": 7178,
           "starText": "7.2k",
           "forks": 415,
           "desc": "无需 WebDriver 的浏览器自动化 Python 库。这是一个用于自动化操作 Chromium 内核浏览器的 Python 库。它通过原生 DevTools 协议（CDP）直",
@@ -42285,7 +42285,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "pyscript/pyscript",
           "stars": 18666,
           "starText": "18.7k",
-          "forks": 1463,
+          "forks": 1462,
           "desc": "直接在浏览器中用 Python 创建应用程序。该项目可以让开发者在 HTML 文件中直接使用 Python 编程语言，像 JavaScript 文件一样引入和执行 Python 代",
           "image": "https://img.hellogithub.com/i/cpeAnl20rmP3NV8_1724115019.png"
         },
@@ -42306,7 +42306,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "rust-tutorial",
           "full_name": "InkSha/rust-tutorial",
-          "stars": 1032,
+          "stars": 1033,
           "starText": "1.0k",
           "forks": 53,
           "desc": "新手友好的 Rust 实战教程。这是一个专为 Rust 初学者设计的快速入门教程，带你一步步实现一个可用的命令行 Todo 应用。",
@@ -42315,7 +42315,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Seelen-UI",
           "full_name": "eythaann/Seelen-UI",
-          "stars": 18988,
+          "stars": 19005,
           "starText": "19.0k",
           "forks": 715,
           "desc": "高度可定制的 Windows 桌面美化工具。这是一款免费开源的 Windows 桌面增强工具，专注于高度自定义和效率提升。它采用 Rust 语言开发，结合 Tauri 框架与 We",
@@ -42338,18 +42338,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "AirBattery",
           "full_name": "lihaoyun6/AirBattery",
-          "stars": 3013,
+          "stars": 3015,
           "starText": "3.0k",
-          "forks": 158,
+          "forks": 159,
           "desc": "隔空查看苹果设备电量的 Mac 工具。这是一款专为 macOS 设计的电量监控工具，能在 Mac 菜单栏实时显示 iPhone、iPad、AirPods 和 Apple Watch",
           "image": "https://img.hellogithub.com/i/uJqCQem2zvwNU7Z_1758780573.png"
         },
         {
           "name": "Ice",
           "full_name": "jordanbaird/Ice",
-          "stars": 30225,
+          "stars": 30240,
           "starText": "30.2k",
-          "forks": 1084,
+          "forks": 1086,
           "desc": "强大的 macOS 菜单栏管理工具。该项目是适用于 macOS 系统的菜单栏管理工具，它开箱即用、操作简单，主要功能是隐藏和显示菜单栏内容，支持悬停显示、点击显示、自动隐藏、设置菜",
           "image": "https://img.hellogithub.com/i/To54E62FVH7kiyA_1718071078.gif"
         }
@@ -42361,7 +42361,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "how-to-build-a-coding-agent",
           "full_name": "ghuntley/how-to-build-a-coding-agent",
-          "stars": 5960,
+          "stars": 5961,
           "starText": "6.0k",
           "forks": 682,
           "desc": "从零实现 AI 编程助手的实战教程。这是一个教你用 Go 语言结合 Claude API，从零开发本地 AI 编程助手的项目。从简单的聊天机器人开始，逐步实现文件操作、命令执行、代",
@@ -42370,7 +42370,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "parlant",
           "full_name": "emcie-co/parlant",
-          "stars": 18422,
+          "stars": 18420,
           "starText": "18.4k",
           "forks": 1565,
           "desc": "给大模型立规矩的智能体开发框架。这是一款专为实际场景控制设计的 LLM 智能体开发框架，旨在解决传统 LLM 对话系统在复杂业务中难以精准控制的问题。它通过自然语言定义智能体行为规",
@@ -42379,7 +42379,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "SwanLab",
           "full_name": "SwanHubX/SwanLab",
-          "stars": 4459,
+          "stars": 4463,
           "starText": "4.5k",
           "forks": 243,
           "desc": "AI 模型训练跟踪与可观测平台。这是一款专为 AI 模型训练打造的跟踪、记录、分析与协作工具，旨在帮助研究者优化训练过程，提升团队协作效率。它通过简洁的 Python API 和直",
@@ -42388,9 +42388,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "WhisperLiveKit",
           "full_name": "QuentinFuxa/WhisperLiveKit",
-          "stars": 11463,
+          "stars": 11467,
           "starText": "11.5k",
-          "forks": 1184,
+          "forks": 1183,
           "desc": "开箱即用的本地语音转写工具。这是一款集实时语音转文本、翻译和说话人分离于一体的开源工具，自带服务器端和 Web UI，一条命令即可私有化部署。它基于最新的增量流式技术，无需联网和写",
           "image": "https://img.hellogithub.com/i/uTxd4zM2GgFOD51_1758787461.png"
         }
@@ -42402,7 +42402,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "balatro-gba",
           "full_name": "GBALATRO/balatro-gba",
-          "stars": 2539,
+          "stars": 2540,
           "starText": "2.5k",
           "forks": 117,
           "desc": "年度扑克神作 GBA 移植版。这是一个将游戏《小丑牌》（Balatro）移植到 GBA 平台的项目。为保护游戏版权，该项目仅提供简化版的《Balatro》，不会完整还原原作内容，且",
@@ -42411,16 +42411,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "CookLikeHOC",
           "full_name": "Gar-b-age/CookLikeHOC",
-          "stars": 24938,
+          "stars": 24941,
           "starText": "24.9k",
-          "forks": 2390,
+          "forks": 2391,
           "desc": "老乡鸡菜谱开源版。该项目非老乡鸡官方出品，是作者基于《老乡鸡菜品溯源报告》等资料，归纳、整理了老乡鸡菜品的配方、制作流程及烹饪要点。",
           "image": ""
         },
         {
           "name": "flip-card",
           "full_name": "Nicholas-L-Johnson/flip-card",
-          "stars": 1931,
+          "stars": 1932,
           "starText": "1.9k",
           "forks": 87,
           "desc": "一张会“流动”的电子名片。这是一个将实时流体模拟效果呈现在一张名片大小硬件上的开源项目。它基于树莓派 RP2350，采用 Rust 语言实现粒子模拟，整体硬件成本约 12 美元。",
@@ -42429,7 +42429,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "podman-desktop",
           "full_name": "podman-desktop/podman-desktop",
-          "stars": 8263,
+          "stars": 8264,
           "starText": "8.3k",
           "forks": 604,
           "desc": "免费开源的容器桌面管理工具。这是一款跨平台、免费开源的容器与 K8s 桌面管理工具，为容器和 K8s 的构建、管理与部署提供了直观易用的桌面界面，支持 Podman、Docker、",
@@ -42438,7 +42438,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "winboat",
           "full_name": "winboat-org/winboat",
-          "stars": 23573,
+          "stars": 23579,
           "starText": "23.6k",
           "forks": 784,
           "desc": "在 Linux 系统上轻松运行 Windows 应用。这是一款无需复杂配置即可在 Linux 上运行 Windows 应用的工具。通过图形化向导自动完成镜像拉取、容器创建和 RDP",
@@ -42452,9 +42452,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ml-interviews-book",
           "full_name": "chiphuyen/ml-interviews-book",
-          "stars": 4837,
+          "stars": 4838,
           "starText": "4.8k",
-          "forks": 691,
+          "forks": 690,
           "desc": "《Machine Learning Interviews Book》机器学习面试指南。这是一本免费开源的电子书，专为机器学习领域求职面试而设计，内容涵盖 ML 岗位类型、面试官评分",
           "image": ""
         }
@@ -42477,7 +42477,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "libsodium",
           "full_name": "jedisct1/libsodium",
-          "stars": 14122,
+          "stars": 14124,
           "starText": "14.1k",
           "forks": 1889,
           "desc": "开箱即用的 C 语言加密库。这是一个现代易用、跨平台的 C 语言加密库，为开发者提供全面的加密操作 API。它集成了多种加密、签名和哈希算法，适用于安全通信、数据保护等场景。",
@@ -42500,16 +42500,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "PKHeX",
           "full_name": "kwsch/PKHeX",
-          "stars": 5324,
+          "stars": 5325,
           "starText": "5.3k",
-          "forks": 987,
+          "forks": 986,
           "desc": "宝可梦存档编辑工具。这是一款开源的宝可梦存档编辑器，支持多种宝可梦游戏存档文件的读取与编辑。用户可自由修改宝可梦属性、技能、道具、图鉴完成度等信息，并内置存档合法性验证功能，确保修",
           "image": "https://img.hellogithub.com/i/lSHskVXyZKoPiwc_1761300312.png"
         },
         {
           "name": "SlideSCI",
           "full_name": "Achuan-2/SlideSCI",
-          "stars": 2699,
+          "stars": 2698,
           "starText": "2.7k",
           "forks": 99,
           "desc": "开源的 PPT 编辑插件。这是一款专为提升 PPT 编辑效率的插件，支持一键添加图片标题、自动对齐、复制/粘贴图片位置，以及插入 Markdown 文本和 LaTeX 数学公式。",
@@ -42541,9 +42541,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Vita3K",
           "full_name": "Vita3K/Vita3K",
-          "stars": 6082,
+          "stars": 6087,
           "starText": "6.1k",
-          "forks": 760,
+          "forks": 759,
           "desc": "开源的 PSV 游戏模拟器。这是一款实验性的 PS Vita 模拟器，支持 Windows、Linux、macOS 和 Android 平台，能够运行大多数 PSV 游戏和自制程序",
           "image": "https://img.hellogithub.com/i/4XJoykwfK7H1zch_1761397651.png"
         }
@@ -42573,9 +42573,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "HAMi",
           "full_name": "Project-HAMi/HAMi",
-          "stars": 5454,
+          "stars": 5464,
           "starText": "5.5k",
-          "forks": 935,
+          "forks": 937,
           "desc": "面向 K8s 的异构 AI 计算虚拟化中间件。这是一款专为异构计算环境打造的 GPU 共享与调度管理平台，致力于最大化提升 GPU 利用率。它提供灵活、可靠、按需和弹性的多元异构 ",
           "image": "https://img.hellogithub.com/i/ByfKnoPZrcg18F9_1760410480.gif"
         }
@@ -42587,18 +42587,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "allure2",
           "full_name": "allure-framework/allure2",
-          "stars": 5600,
+          "stars": 5601,
           "starText": "5.6k",
-          "forks": 780,
+          "forks": 779,
           "desc": "灵活的测试报告生成工具。这是一款基于 Java 开发的测试报告工具，支持多种编程语言和测试框架，能够生成统一、详细的测试报告，涵盖测试结果明细、测试用例执行情况、测试覆盖率等。",
           "image": "https://img.hellogithub.com/i/PQf5H9znKGlFJEp_1761412388.jpg"
         },
         {
           "name": "strimzi-kafka-operator",
           "full_name": "strimzi/strimzi-kafka-operator",
-          "stars": 5998,
+          "stars": 6005,
           "starText": "6.0k",
-          "forks": 1589,
+          "forks": 1591,
           "desc": "在 K8s 上轻松部署 Kafka 集群。该项目能够帮助开发者在 K8s 或 OpenShift 上轻松部署和管理 Apache Kafka 集群，简化了 Kafka 集群的安装、",
           "image": ""
         }
@@ -42619,16 +42619,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "OpenStock",
           "full_name": "Open-Dev-Society/OpenStock",
-          "stars": 22532,
+          "stars": 22536,
           "starText": "22.5k",
-          "forks": 2809,
+          "forks": 2808,
           "desc": "免费炫酷的股票市场应用。这是一款基于 Next.js、TailwindCSS 和 MongoDB 构建的股票市场平台，提供实时行情、图表（K 线图、热力图）、新闻资讯和个性化监控等",
           "image": "https://img.hellogithub.com/i/uRKy1cEo7AqdeCf_1761483448.png"
         },
         {
           "name": "pagescms",
           "full_name": "hunvreus/pagescms",
-          "stars": 4388,
+          "stars": 4387,
           "starText": "4.4k",
           "forks": 604,
           "desc": "专为静态网站打造的 CMS。这是一个专为静态网站生成器设计的内容管理系统（CMS），支持 Jekyll、Next.js、VuePress 和 Hugo 等。它提供友好的用户界面，让",
@@ -42646,9 +42646,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "zustand",
           "full_name": "pmndrs/zustand",
-          "stars": 59125,
+          "stars": 59130,
           "starText": "59.1k",
-          "forks": 2880,
+          "forks": 2897,
           "desc": "让 React 状态管理更轻松。这是一款轻量、快速、易扩展的 React 状态管理库，为开发者提供简洁且高效的状态管理体验。它拥有简洁的 API，支持直接定义和使用状态，并通过自定",
           "image": "https://img.hellogithub.com/i/8RQjWXsJMoaIFvY_1761483306.jpg"
         }
@@ -42669,9 +42669,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Voice-Recorder",
           "full_name": "FossifyOrg/Voice-Recorder",
-          "stars": 1089,
+          "stars": 1091,
           "starText": "1.1k",
-          "forks": 121,
+          "forks": 122,
           "desc": "极简的 Android 语音录音应用。这是一款极简易用的 Android 语音录音应用，支持离线录音、无广告、界面清爽，适用于会议记录、课堂笔记、采访、日常备忘等场景。",
           "image": "https://img.hellogithub.com/i/BXIpC8xOeqs9dlg_1761406396.jpg"
         }
@@ -42683,25 +42683,25 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "checkov",
           "full_name": "bridgecrewio/checkov",
-          "stars": 9225,
+          "stars": 9230,
           "starText": "9.2k",
-          "forks": 1511,
+          "forks": 1514,
           "desc": "开源的 IaC 静态代码分析工具。这是一款基础设施即代码（IaC）的静态代码分析工具，旨在帮助开发者在构建阶段及时发现和防止云基础设施配置错误及安全漏洞。支持对 AWS、Azure",
           "image": "https://img.hellogithub.com/i/0p9detlrzQ4fZuM_1761311465.gif"
         },
         {
           "name": "docling",
           "full_name": "docling-project/docling",
-          "stars": 72020,
-          "starText": "72.0k",
-          "forks": 5632,
+          "stars": 72054,
+          "starText": "72.1k",
+          "forks": 5637,
           "desc": "多格式文档解析和导出工具。这是一个由 IBM 开源的 Python 工具，专门用于将各类文档转化为适合生成式 AI 使用的格式。它能够将 PDF、DOCX、PPTX、图片、HTML",
           "image": "https://img.hellogithub.com/i/8qgZchUyv4nKaSL_1731371509.png"
         },
         {
           "name": "gpu-hot",
           "full_name": "psalias2006/gpu-hot",
-          "stars": 1647,
+          "stars": 1646,
           "starText": "1.6k",
           "forks": 88,
           "desc": "实时的 NVIDIA GPU 网页监控面板。这是一个基于 FastAPI 开发的实时 NVIDIA GPU 监控仪表盘，支持利用率、内存、温度、功耗、风扇转速等多项 GPU 指标。",
@@ -42719,9 +42719,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "quark-auto-save",
           "full_name": "Cp0204/quark-auto-save",
-          "stars": 3160,
+          "stars": 3159,
           "starText": "3.2k",
-          "forks": 435,
+          "forks": 434,
           "desc": "夸克网盘自动转存工具。这是一款基于 Python 开发的夸克网盘自动化工具，支持网盘签到、自动转存、文件命名整理、推送提醒和自动刷新 Emby 媒体库等功能。",
           "image": "https://img.hellogithub.com/i/jY6d9mQgy4i1cZK_1761305686.png"
         }
@@ -42742,9 +42742,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "yaak",
           "full_name": "mountain-loop/yaak",
-          "stars": 19640,
+          "stars": 19643,
           "starText": "19.6k",
-          "forks": 876,
+          "forks": 875,
           "desc": "离线优先的桌面 API 客户端。这是一款快速、离线优先的桌面 API 客户端，支持 REST、GraphQL、SSE、WebSocket 和 gRPC 协议。它基于 Rust、Ta",
           "image": "https://img.hellogithub.com/i/pJ6CV2GujbMIcUE_1761546444.png"
         }
@@ -42756,7 +42756,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "bitchat",
           "full_name": "permissionlesstech/bitchat",
-          "stars": 37354,
+          "stars": 37364,
           "starText": "37.4k",
           "forks": 5914,
           "desc": "基于蓝牙的即时通信应用。这是一款无需服务器的蓝牙即时通讯应用，专为无网络环境设计。它通过结合蓝牙 Mesh 和 Nostr 协议，实现端到端加密的点对点通信，支持消息重试、离线转发",
@@ -42765,9 +42765,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Dayflow",
           "full_name": "JerryZLiu/Dayflow",
-          "stars": 7583,
+          "stars": 7589,
           "starText": "7.6k",
-          "forks": 482,
+          "forks": 483,
           "desc": "自动生成每日时间线的 macOS 应用。这是一款用 Swift 开发的 macOS 应用，通过录制屏幕活动并结合 AI，自动生成每日时间线。它以每秒 1 帧的频率录制屏幕，每 15",
           "image": "https://img.hellogithub.com/i/O0YbKgxWJepF47X_1761404816.gif"
         }
@@ -42779,16 +42779,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "BrowserOS",
           "full_name": "browseros-ai/BrowserOS",
-          "stars": 14711,
+          "stars": 14719,
           "starText": "14.7k",
-          "forks": 1610,
+          "forks": 1614,
           "desc": "开源的 AI 浏览器。该项目是基于 Chromium 的开源 AI 浏览器，能够在本地浏览器中运行 AI Agents，可作为 ChatGPT Atlas、Perplexity C",
           "image": "https://img.hellogithub.com/i/r1teWUN029zRLAZ_1761375013.gif"
         },
         {
           "name": "cache-dit",
           "full_name": "vipshop/cache-dit",
-          "stars": 1317,
+          "stars": 1318,
           "starText": "1.3k",
           "forks": 104,
           "desc": "免训练的 DiT 模型缓存加速框架。该项目是为 Diffusers 提供统一缓存加速的框架，支持几乎所有的 DiT 扩散模型，包括 Qwen-Image-Lightning、Qwe",
@@ -42797,16 +42797,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "graphiti",
           "full_name": "getzep/graphiti",
-          "stars": 33580,
+          "stars": 33610,
           "starText": "33.6k",
-          "forks": 3478,
+          "forks": 3483,
           "desc": "为 AI 智能体构建实时知识图谱。这是一个专为 AI 智能体设计的框架，用于构建和查询实时、具有时间感知能力的知识图谱。它能够持续集成用户交互、结构化或非结构化等动态数据，形成连贯",
           "image": "https://img.hellogithub.com/i/6EVW01vbS8sM3yX_1761369554.gif"
         },
         {
           "name": "LEANN",
           "full_name": "StarTrail-org/LEANN",
-          "stars": 13874,
+          "stars": 13875,
           "starText": "13.9k",
           "forks": 1310,
           "desc": "超低存储占用的向量数据库。这是一款开源的轻量级向量数据库，通过按需计算嵌入向量，实现极低的存储占用。用户可以在个人设备（笔记本电脑）上构建强大且完全私有的检索增强生成 (RAG) ",
@@ -42815,7 +42815,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "surf",
           "full_name": "deta/surf",
-          "stars": 3674,
+          "stars": 3676,
           "starText": "3.7k",
           "forks": 254,
           "desc": "跨媒体的个人 AI 笔记应用。这是一款本地优先的 AI 笔记本工具，能够将多种媒体类型（如本地文件、网页、视频等）整合至本地资料库，并借助 AI 快速生成笔记。它帮助用户在学习和研",
@@ -42829,18 +42829,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "anki-jlpt-decks",
           "full_name": "5mdld/anki-jlpt-decks",
-          "stars": 3260,
+          "stars": 3261,
           "starText": "3.3k",
-          "forks": 125,
+          "forks": 126,
           "desc": "万词语音全配的日语卡组。这是一个为学习软件 Anki 制作的高质量日语单词卡组，涵盖 JLPT（日本语能力测试）N1~N5 等级，共计一万词汇，每个词条都包含释义、例句、词性，以及",
           "image": "https://img.hellogithub.com/i/SW7vOclDGpnN3gb_1761537282.png"
         },
         {
           "name": "berkeley-humanoid-lite",
           "full_name": "HybridRobotics/berkeley-humanoid-lite",
-          "stars": 2383,
+          "stars": 2385,
           "starText": "2.4k",
-          "forks": 379,
+          "forks": 380,
           "desc": "开源的人形机器人。该项目是由伯克利 Hybrid Robotics 团队开源，旨在提供低成本、模块化、可定制的人形机器人解决方案。机器人采用 3D 打印和常见组件，整体成本在 50",
           "image": "https://img.hellogithub.com/i/hgGFepjVwTHXbMi_1761543875.png"
         },
@@ -42865,18 +42865,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "NCE",
           "full_name": "iChochy/NCE",
-          "stars": 4711,
+          "stars": 4715,
           "starText": "4.7k",
-          "forks": 814,
+          "forks": 815,
           "desc": "《新概念英语》全四册在线课文朗读。该项目为《新概念英语》学习者提供了一个方便的在线学习平台，结合美式发音音频与 Gemini AI 生成的中文字幕，支持课文朗读与单句点读。",
           "image": "https://img.hellogithub.com/i/5UFBzeMqGk08QtR_1761536358.png"
         },
         {
           "name": "pandoc",
           "full_name": "jgm/pandoc",
-          "stars": 47300,
+          "stars": 47307,
           "starText": "47.3k",
-          "forks": 4295,
+          "forks": 4293,
           "desc": "通用的标记语言转换工具。该项目能够将多种文档格式相互转换，支持 Markdown、HTML、LaTeX、Word、PDF、EPUB 等格式，广泛应用于写作、学术论文、出版等场景。",
           "image": ""
         }
@@ -42918,8 +42918,8 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "CPUSetSetter",
           "full_name": "SimonvBez/CPUSetSetter",
-          "stars": 770,
-          "starText": "770",
+          "stars": 769,
+          "starText": "769",
           "forks": 23,
           "desc": "手动指定运行游戏用的 CPU 核。该项目是专为 Windows 11 设计的性能优化工具，利用 CPU Sets 技术，让用户可以自由控制游戏和应用程序运行时使用的 CPU 核，全",
           "image": "https://img.hellogithub.com/i/GbcPqf6sJkVOriB_1764043630.png"
@@ -42927,7 +42927,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "PicView",
           "full_name": "Ruben2776/PicView",
-          "stars": 3927,
+          "stars": 3933,
           "starText": "3.9k",
           "forks": 217,
           "desc": "比系统自带更好用的看图工具。这是一款快速、免费的图片查看工具，适用于 Windows 和 macOS 平台。它采用 .NET NativeAOT 编译技术，体积小、启动速度快，支持",
@@ -42941,9 +42941,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "crossdesk",
           "full_name": "kunkundi/crossdesk",
-          "stars": 14065,
-          "starText": "14.1k",
-          "forks": 1530,
+          "stars": 14174,
+          "starText": "14.2k",
+          "forks": 1538,
           "desc": "支持 Web 端的远程桌面工具。这是一款开源、轻量级的跨平台远程桌面工具，支持不同设备间（Windows、Linux 和 macOS）的远程桌面控制和音视频传输，特点是可直接通过浏",
           "image": "https://img.hellogithub.com/i/6RUtEWKhvzygqaD_1764040022.png"
         },
@@ -42968,9 +42968,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "seekdb",
           "full_name": "oceanbase/seekdb",
-          "stars": 3279,
+          "stars": 3280,
           "starText": "3.3k",
-          "forks": 1350,
+          "forks": 1348,
           "desc": "开箱即用的轻量级向量数据库。该项目是 OceanBase 团队开源的一款轻量级 AI 原生搜索数据库，支持关系型、向量和文本数据的统一存储与检索。它提供嵌入式和服务器两种模式，最低",
           "image": "https://img.hellogithub.com/i/PMwBISdipe3FAz6_1764064442.png"
         }
@@ -42982,7 +42982,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "filebrowser",
           "full_name": "gtsteffaniak/filebrowser",
-          "stars": 9638,
+          "stars": 9649,
           "starText": "9.6k",
           "forks": 620,
           "desc": "完全开源可自托管的私有云盘。该项目是基于 Go+Vue.js 构建的在线文件管理工具，功能比原版 FileBrowser 更丰富，支持多文件源（本地或云）、目录级访问控制、设置共享",
@@ -42991,9 +42991,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "kite",
           "full_name": "kite-org/kite",
-          "stars": 3259,
+          "stars": 3262,
           "starText": "3.3k",
-          "forks": 312,
+          "forks": 313,
           "desc": "开源的轻量级 K8s 管理面板。这是一款轻量级、现代化的 Kubernetes 可视化管理平台，适用于管理和监控 K8s 集群。它拥有直观易用的界面，支持查看 Pod 日志、执行容",
           "image": "https://img.hellogithub.com/i/ephJUv0DqOAmxMZ_1764075149.png"
         },
@@ -43009,7 +43009,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "tuios",
           "full_name": "Gaurav-Gosain/tuios",
-          "stars": 6981,
+          "stars": 6986,
           "starText": "7.0k",
           "forks": 360,
           "desc": "终端内实现桌面级窗口管理。这是一个 Go 编写的终端多窗口管理工具，支持浮动窗口、鼠标拖拽、自动平铺、多工作区切换等功能。窗口可以自由重叠和移动，像桌面操作系统一样，适合觉得 tm",
@@ -43023,7 +43023,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "CordysCRM",
           "full_name": "1Panel-dev/CordysCRM",
-          "stars": 2903,
+          "stars": 2907,
           "starText": "2.9k",
           "forks": 596,
           "desc": "新一代客户关系管理系统。这是一款基于 Spring Boot 和 Vue.js 构建的 CRM（客户关系管理）平台，支持线索获取、商机跟进、合同签约等功能，并可通过集成 SQLBo",
@@ -43046,9 +43046,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "cesium",
           "full_name": "CesiumGS/cesium",
-          "stars": 16058,
+          "stars": 16062,
           "starText": "16.1k",
-          "forks": 3918,
+          "forks": 3920,
           "desc": "3D 地理空间的 JavaScript 库。该项目是用于在 Web 网页中创建交互式 3D 地球和 2D 地图的 JavaScript 库，它利用了 WebGL 技术来加速图形处理",
           "image": "https://img.hellogithub.com/i/52TgQXdabFLEYtP_1764230934.png"
         },
@@ -43057,23 +43057,23 @@ var LIVE_VOLUME_FULL = {
           "full_name": "josdejong/jsonrepair",
           "stars": 2425,
           "starText": "2.4k",
-          "forks": 106,
+          "forks": 107,
           "desc": "自动兼容错误 JSON 格式的 JavaScript 库。这是一个用于修复/解析多种错误 JSON 格式的 JavaScript 库，与 JSON.parse() 遇到格式错误直接",
           "image": ""
         },
         {
           "name": "log-lottery",
           "full_name": "LOG1997/log-lottery",
-          "stars": 3442,
+          "stars": 3444,
           "starText": "3.4k",
-          "forks": 805,
+          "forks": 806,
           "desc": "炫酷 3D 球体年会抽奖应用。这是一个基于 Three.js 和 Vue.js 构建的年会抽奖工具，支持导入人员名单、设置奖品/奖项、播放背景音乐、临时抽奖等功能。",
           "image": "https://img.hellogithub.com/i/YuRayAkmiFrIOxG_1764221684.png"
         },
         {
           "name": "openscreen",
           "full_name": "siddharthvaddem/openscreen",
-          "stars": 40045,
+          "stars": 40047,
           "starText": "40.0k",
           "forks": 3276,
           "desc": "免费开源的屏幕录制工具。这是一款免费且开源的屏幕录制工具，可作为 Screen Studio 的轻量级替代品，支持应用录制、修改背景、自定义缩放时长等功能，适用于 Windows ",
@@ -43082,9 +43082,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "stylex",
           "full_name": "meta/stylex",
-          "stars": 10555,
+          "stars": 10557,
           "starText": "10.6k",
-          "forks": 527,
+          "forks": 530,
           "desc": "易扩展的 CSS-in-JS 解决方案。该项目是 Meta 开源的 CSS-in-JS 库，支持在 JavaScript 中定义样式，并在编译时自动优化和提取为独立的 CSS 文件",
           "image": ""
         }
@@ -43096,16 +43096,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "librepods",
           "full_name": "librepods-org/librepods",
-          "stars": 31281,
+          "stars": 31295,
           "starText": "31.3k",
-          "forks": 1957,
+          "forks": 1960,
           "desc": "让 AirPods 在安卓设备满血复活。该项目能够让用户在 Android 设备上使用 AirPods Pro/Max 的高级功能，包括主动降噪切换、入耳检测、头部姿势控制、对话感",
           "image": "https://img.hellogithub.com/i/IZFJr5SVAGEK3ak_1764166049.png"
         },
         {
           "name": "XMSLEEP",
           "full_name": "Tosencen/XMSLEEP",
-          "stars": 1459,
+          "stars": 1460,
           "starText": "1.5k",
           "forks": 79,
           "desc": "开源的 Android 白噪音应用。这是一个专注于白噪音播放的 Android 应用，提供雨声、篝火、雷声、猫咪呼噜、鸟鸣、夜虫等多种自然声音，帮助你放松、冥想和入睡。",
@@ -43119,9 +43119,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Wallos",
           "full_name": "ellite/Wallos",
-          "stars": 8989,
+          "stars": 8998,
           "starText": "9.0k",
-          "forks": 483,
+          "forks": 486,
           "desc": "开源的个人订阅管理平台。这是一款 PHP 开发的自托管个人订阅管理平台，可直观展示所有订阅的服务名称、价格、支付周期（月/年/周等）和距离下次付款的剩余天数，支持多种通知方式和统计",
           "image": "https://img.hellogithub.com/i/4wPkhjYUqfXI07V_1764164429.png"
         }
@@ -43133,7 +43133,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "fastapi-best-practices",
           "full_name": "zhanymkanov/fastapi-best-practices",
-          "stars": 18402,
+          "stars": 18403,
           "starText": "18.4k",
           "forks": 1338,
           "desc": "FastAPI 最佳实践指南。这是一份作者在初创公司多年使用 FastAPI 开发应用的实战经验总结，内容涵盖项目结构、异步、Pydantic、Depends、数据迁移等方面。",
@@ -43142,7 +43142,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "FindMy.py",
           "full_name": "malmeloo/FindMy.py",
-          "stars": 3406,
+          "stars": 3407,
           "starText": "3.4k",
           "forks": 170,
           "desc": "玩转 Find My 网络的 Python 库。这是一个用于查询 Apple Find My 网络的 Python 库，让开发者使用 Python 代码获取 AirTag、iPho",
@@ -43151,7 +43151,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "localstack",
           "full_name": "localstack/localstack",
-          "stars": 65082,
+          "stars": 65081,
           "starText": "65.1k",
           "forks": 4835,
           "desc": "本地模拟 AWS 云服务。这是一个功能齐全的本地 AWS 云服务模拟框架，支持 Lambda、S3、DynamoDB、Kinesis、SQS、SNS、API Gateway 等服务",
@@ -43160,16 +43160,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "PythonRobotics",
           "full_name": "AtsushiSakai/PythonRobotics",
-          "stars": 31126,
+          "stars": 31127,
           "starText": "31.1k",
-          "forks": 7467,
+          "forks": 7468,
           "desc": "机器人算法 Python 实现集合。该项目汇集了机器人领域算法的 Python 实现，涵盖定位、SLAM、路径规划、空中导航、机械臂、双足机器人等技术，并提供示例代码和可视化演示。",
           "image": "https://img.hellogithub.com/i/KfG8NaU90W5iw1S_1764069258.gif"
         },
         {
           "name": "tiny8",
           "full_name": "sql-hkr/tiny8",
-          "stars": 1406,
+          "stars": 1407,
           "starText": "1.4k",
           "forks": 46,
           "desc": "纯 Python 实现的 CPU 模拟器。该项目是 Python 写的轻量级 8 位 CPU 模拟器，能够将抽象的汇编语言执行过程转化为可视化、可交互的学习体验，并支持将代码执行过",
@@ -43194,7 +43194,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "medialab/xan",
           "stars": 4589,
           "starText": "4.6k",
-          "forks": 97,
+          "forks": 98,
           "desc": "终端里的 CSV 数据魔术师。这是一个能够处理 GB 级超大 CSV 文件的命令行工具，支持预览、过滤、切片、聚合、排序等操作，并可在终端里通过直方图、热力图等方式进行数据可视化。",
           "image": "https://img.hellogithub.com/i/CjZO43khLdb9veM_1764162483.png"
         }
@@ -43206,7 +43206,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Petrichor",
           "full_name": "kushalpandya/Petrichor",
-          "stars": 1812,
+          "stars": 1814,
           "starText": "1.8k",
           "forks": 84,
           "desc": "优雅的 macOS 本地音乐播放器。这是一款用 Swift 精心设计的 macOS 本地音乐播放器，支持 MP3、FLAC、DSD 等主流及无损音频格式。它专注于离线场景、界面清爽",
@@ -43215,8 +43215,8 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ScrollSnap",
           "full_name": "Brkgng/ScrollSnap",
-          "stars": 948,
-          "starText": "948",
+          "stars": 949,
+          "starText": "949",
           "forks": 55,
           "desc": "Mac 滚动截图工具。这是一款用于解决 macOS 原生截图功能，不支持滚动截图的工具。只需要框选指定区域，然后滚动页面，即可轻松得到完整的长截图。",
           "image": "https://img.hellogithub.com/i/67JkW2OUMsrQiaZ_1764168451.gif"
@@ -43229,25 +43229,25 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "anarlog",
           "full_name": "fastrepl/anarlog",
-          "stars": 10166,
+          "stars": 10185,
           "starText": "10.2k",
-          "forks": 868,
+          "forks": 869,
           "desc": "本地优先的 AI 笔记和会议助手。这是一款可离线运行的 AI 智能笔记和会议记录应用，通过接入 Ollama 可实现语音转录到摘要生成全程在本地完成，支持会议录音、实时转录、笔记整",
           "image": "https://img.hellogithub.com/i/wCltexhbQJH3Bzo_1764154828.png"
         },
         {
           "name": "cognee",
           "full_name": "topoteretes/cognee",
-          "stars": 34019,
+          "stars": 34045,
           "starText": "34.0k",
-          "forks": 3613,
+          "forks": 3621,
           "desc": "开箱即用的智能体记忆引擎。这是一个专为 AI 智能体（Agents）提供记忆功能的 Python 项目，集成了图数据库、知识图谱及向量数据库等技术。它仅需 5 行代码，即可轻松为 ",
           "image": "https://img.hellogithub.com/i/qBtU9KHd0GP57Lv_1749516572.png"
         },
         {
           "name": "Everywhere",
           "full_name": "Sylinko/Everywhere",
-          "stars": 6408,
+          "stars": 6407,
           "starText": "6.4k",
           "forks": 401,
           "desc": "随手可用的 AI 桌面助手。这是一款基于上下文感知的桌面 AI 助手，能够自动获取并理解当前屏幕上的内容，无需截图、复制内容或切换应用。只需一键即可召唤出 AI，进行问答、翻译、答",
@@ -43256,18 +43256,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "mobilerun",
           "full_name": "droidrun/mobilerun",
-          "stars": 10300,
+          "stars": 10347,
           "starText": "10.3k",
-          "forks": 1126,
+          "forks": 1135,
           "desc": "用自然语言操控你的手机。这是一个基于 LLM Agents 的手机自动化框架，可通过自然语言操控 Android 设备或模拟器，支持 DeepSeek、OpenAI、Gemini ",
           "image": "https://img.hellogithub.com/i/sHN62xQbljYRAEv_1764125974.gif"
         },
         {
           "name": "next-ai-draw-io",
           "full_name": "DayuanJiang/next-ai-draw-io",
-          "stars": 37573,
+          "stars": 37598,
           "starText": "37.6k",
-          "forks": 3828,
+          "forks": 3831,
           "desc": "让 AI 替你画架构图。这是一个基于 Next.js 构建的 Web 应用，融合了 AI 与 draw.io 图表绘制能力。现在你可以通过对话直接生成、编辑、优化流程图和架构图，支",
           "image": "https://img.hellogithub.com/i/nHCTxXvVsODrINL_1764155530.gif"
         }
@@ -43288,9 +43288,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "espectre",
           "full_name": "francescopace/espectre",
-          "stars": 9992,
+          "stars": 9999,
           "starText": "10.0k",
-          "forks": 751,
+          "forks": 755,
           "desc": "基于 Wi-Fi 信号的运动监测系统。这是一个基于 Wi-Fi 频谱分析（CSI）的运动检测系统，采用 ESP32-S3 开发板，成本约 10 欧元。它通过分析人体对 Wi-Fi ",
           "image": "https://img.hellogithub.com/i/mSlo9eyhk13EfaG_1764223509.png"
         },
@@ -43306,18 +43306,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "SO-ARM100",
           "full_name": "TheRobotStudio/SO-ARM100",
-          "stars": 8522,
+          "stars": 8537,
           "starText": "8.5k",
-          "forks": 800,
+          "forks": 802,
           "desc": "开源低成本的机械臂。该项目是由 TheRobotStudio 与 Hugging Face 联合开源的低成本机械臂，内含自制 SO-100 和 SO-101 两款机械臂的所有资料。",
           "image": "https://img.hellogithub.com/i/wxWvFURSiqX3IEd_1764223764.png"
         },
         {
           "name": "vscode-pets",
           "full_name": "tonybaloney/vscode-pets",
-          "stars": 4214,
+          "stars": 4215,
           "starText": "4.2k",
-          "forks": 569,
+          "forks": 568,
           "desc": "在 VSCode 里养只宠物。该项目能够让你在 VSCode 编辑器里养一只或多只可互动的电子宠物，内置可爱的猫、狗、橡皮鸭等多种宠物。",
           "image": "https://img.hellogithub.com/i/i50wT4mr3Cekvtd_1764222205.gif"
         }
@@ -43331,8 +43331,8 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Hexecute",
           "full_name": "m31-galaxy/Hexecute",
-          "stars": 710,
-          "starText": "710",
+          "stars": 711,
+          "starText": "711",
           "forks": 29,
           "desc": "Linux 桌面鼠标手势启动器。这是一款基于 Wayland 的手势启动器，可通过鼠标绘制图案快速启动应用。新手势录入只需一条命令并重复绘制 3 次，操作简单直观。所有手势数据均以",
           "image": "https://img.hellogithub.com/i/4kqWvyTRE7OuZgI_1766393085.gif"
@@ -43340,7 +43340,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "TaskExplorer",
           "full_name": "DavidXanatos/TaskExplorer",
-          "stars": 3888,
+          "stars": 3889,
           "starText": "3.9k",
           "forks": 305,
           "desc": "更强大的 Windows 任务管理器。这是一款适用于 Windows 平台的高级任务管理工具，相比系统自带的任务管理器，能够实时显示更详细的进程信息，包括线程堆栈、文件句柄和网络连",
@@ -43354,18 +43354,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "BetterLyrics",
           "full_name": "jayfunc/BetterLyrics",
-          "stars": 2284,
+          "stars": 2286,
           "starText": "2.3k",
-          "forks": 70,
+          "forks": 71,
           "desc": "沉浸式桌面歌词显示工具。这是一款专为 Windows 设计的沉浸式歌词显示工具，能够自动识别播放器正在播放的音乐，实时检索本地或在线歌词，并通过流畅动画美观地展示在桌面上。",
           "image": "https://img.hellogithub.com/i/eCUm5RN2rATHKxv_1766404062.png"
         },
         {
           "name": "LiteMonitor",
           "full_name": "Diorser/LiteMonitor",
-          "stars": 7145,
+          "stars": 7147,
           "starText": "7.1k",
-          "forks": 366,
+          "forks": 365,
           "desc": "小巧的 Windows 硬件监控工具。这是一款轻量、可定制的 Windows 硬件监控桌面工具，可实时显示 CPU、GPU、内存、网络等信息，支持任务栏显示、鼠标穿透、多语言和报警",
           "image": "https://img.hellogithub.com/i/dHnls0EIGpkjybe_1766403508.png"
         },
@@ -43374,7 +43374,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "huynhsontung/Screenbox",
           "stars": 4833,
           "starText": "4.8k",
-          "forks": 230,
+          "forks": 229,
           "desc": "极简的 UWP 视频播放器。这是一款基于 LibVLCSharp 构建的视频播放器，拥有美观简洁的界面和流畅的播放体验，支持触屏、画中画、视频截图和投屏等功能，适用于 Window",
           "image": "https://img.hellogithub.com/i/kqfeGCi3yAz7pdh_1766402485.png"
         }
@@ -43386,7 +43386,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "iDescriptor",
           "full_name": "iDescriptor/iDescriptor",
-          "stars": 4844,
+          "stars": 4847,
           "starText": "4.8k",
           "forks": 242,
           "desc": "跨平台的 iOS 设备管理工具。这是一款免费、开源、跨平台的 iPhone/iPad 设备管理工具，支持文件管理、导入相册、虚拟定位、AirPlay 投屏、数据线真伪识别等功能，适",
@@ -43409,7 +43409,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "goose",
           "full_name": "pressly/goose",
-          "stars": 11868,
+          "stars": 11873,
           "starText": "11.9k",
           "forks": 830,
           "desc": "开箱即用的数据库迁移工具。这是一个 Go 语言开发的数据库迁移工具，提供 CLI 和第三方库两种使用方式，可通过 SQL 文件实现常规迁移，也可编写 Go 代码处理复杂的迁移逻辑，",
@@ -43418,16 +43418,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "kaiju",
           "full_name": "KaijuEngine/kaiju",
-          "stars": 4774,
+          "stars": 4776,
           "starText": "4.8k",
-          "forks": 216,
+          "forks": 217,
           "desc": "Go 语言的高性能游戏引擎。该项目是采用 Go 语言和 Vulkan 图形 API 构建的 2D/3D 游戏引擎，让开发者可以直接用 Go 开发游戏。它内置可视化编辑器、Solou",
           "image": "https://img.hellogithub.com/i/Qjd7S5lrXFzHNbs_1766307090.gif"
         },
         {
           "name": "unregistry",
           "full_name": "psviderski/unregistry",
-          "stars": 4903,
+          "stars": 4904,
           "starText": "4.9k",
           "forks": 99,
           "desc": "像 rsync 一样同步 Docker 镜像。该项目可通过简单的 docker pussh 命令，将本地 Docker 镜像直接推送到远程服务器，无需依赖外部容器镜像仓库。仅传输缺",
@@ -43443,14 +43443,14 @@ var LIVE_VOLUME_FULL = {
           "full_name": "apache/fesod",
           "stars": 6316,
           "starText": "6.3k",
-          "forks": 562,
+          "forks": 563,
           "desc": "告别内存溢出的 Java 电子表格处理库。这是一个高性能、低内存占用的 Java 电子表格处理库，基于 Apache POI 做了优化和封装，通过流式读取有效避免处理大文件时的 O",
           "image": ""
         },
         {
           "name": "jib",
           "full_name": "GoogleContainerTools/jib",
-          "stars": 14463,
+          "stars": 14462,
           "starText": "14.5k",
           "forks": 1476,
           "desc": "开箱即用的 Java 应用镜像构建工具。该项目是 Google 开源的 Java 应用容器镜像构建工具，无需运行 Docker 或编写 Dockerfile 即可构建镜像，提供 M",
@@ -43464,9 +43464,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "alpine",
           "full_name": "alpinejs/alpine",
-          "stars": 32065,
+          "stars": 32066,
           "starText": "32.1k",
-          "forks": 1484,
+          "forks": 1485,
           "desc": "极简轻量级 JavaScript 框架。这是一个轻量级、极简的 JavaScript 框架，专为前端交互设计，提供类似 Vue 的声明式语法，但无需构建工具，可直接在 HTML 中",
           "image": ""
         },
@@ -43475,14 +43475,14 @@ var LIVE_VOLUME_FULL = {
           "full_name": "ChatLab/ChatLab",
           "stars": 7792,
           "starText": "7.8k",
-          "forks": 1554,
+          "forks": 1553,
           "desc": "开箱即用的聊天记录分析工具。这是一款本地优先的聊天记录分析工具，无需上传数据到云端（AI 功能除外），支持 SQL 查询和 AI 智能挖掘、回顾个人聊天历史。",
           "image": "https://img.hellogithub.com/i/oOmedsvBqLDGAYz_1766583366.png"
         },
         {
           "name": "dev",
           "full_name": "codemirror/dev",
-          "stars": 7792,
+          "stars": 7793,
           "starText": "7.8k",
           "forks": 471,
           "desc": "多功能 Web 代码编辑器组件。该项目是知名 Web 代码编辑器组件 CodeMirror 的核心开发仓库。通过 npm 即可安装，轻松开发出一个可扩展、易用的代码编辑器，支持语法",
@@ -43491,8 +43491,8 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ogame-vue-ts",
           "full_name": "setube/ogame-vue-ts",
-          "stars": 536,
-          "starText": "536",
+          "stars": 535,
+          "starText": "535",
           "forks": 71,
           "desc": "纯文字的太空策略游戏。这是一款基于 TypeScript 和 Vue 3 构建的纯文字太空策略游戏，灵感源自经典的 OGame 银河帝国游戏。玩家将在银河系中建设行星与月球、发展科",
           "image": "https://img.hellogithub.com/i/Lj9UTEwIb1aVqXz_1766579071.png"
@@ -43514,16 +43514,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "komi-store",
           "full_name": "komi-store/komi-store",
-          "stars": 24982,
-          "starText": "25.0k",
-          "forks": 914,
+          "stars": 25113,
+          "starText": "25.1k",
+          "forks": 915,
           "desc": "跨平台的 GitHub 应用商店。这是一款基于 Kotlin 开发的跨平台开源应用商店客户端，支持一键发现热门开源项目、下载安装包（如 APK、EXE、DMG 等），以及追踪已安装",
           "image": "https://img.hellogithub.com/i/LJfXzwdtFieAbgj_1766634315.png"
         },
         {
           "name": "Xed-Editor",
           "full_name": "Xed-Editor/Xed-Editor",
-          "stars": 2500,
+          "stars": 2501,
           "starText": "2.5k",
           "forks": 178,
           "desc": "适用于 Android 的代码编辑器。这是一款开源的 Android 文本与代码编辑器，内置 Termux 终端可运行 Python 和 Node.js，支持 200+ 编程语言语",
@@ -43537,7 +43537,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "monica",
           "full_name": "monicahq/monica",
-          "stars": 26071,
+          "stars": 26077,
           "starText": "26.1k",
           "forks": 2658,
           "desc": "开源的个人关系管理系统。这是一款基于 Laravel 和 Vue.js 构建的个人关系管理系统，可用于记录和管理与朋友、家人之间的互动细节，比如人情往来、生日提醒和活动安排等。",
@@ -43551,7 +43551,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "devpush",
           "full_name": "hunvreus/devpush",
-          "stars": 4844,
+          "stars": 4845,
           "starText": "4.8k",
           "forks": 194,
           "desc": "完全免费开源的自托管 PaaS。这是一个开源、可自托管的 Web 应用部署平台，可作为 Vercel 替代方案。实现在自己的服务器上通过 git 推送，自动完成应用的构建与发布，支",
@@ -43560,9 +43560,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Fast-F1",
           "full_name": "theOehrly/Fast-F1",
-          "stars": 5641,
+          "stars": 5642,
           "starText": "5.6k",
-          "forks": 526,
+          "forks": 527,
           "desc": "F1 比赛数据分析库。该项目是用于获取和分析 F1 赛事数据的 Python 库，支持查询比赛结果、赛程、圈速、轮胎、遥测和天气等多种数据。内置 API 请求和解析结果缓存机制，结",
           "image": "https://img.hellogithub.com/i/aO5rbNyfUIguYRq_1766482241.png"
         },
@@ -43578,7 +43578,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "PasteMD",
           "full_name": "RICHQAQ/PasteMD",
-          "stars": 5483,
+          "stars": 5484,
           "starText": "5.5k",
           "forks": 323,
           "desc": "一键将 AI 生成内容粘贴到 Word。这是一款基于 Python 的 Windows 托盘工具，可自动将剪贴板中的 Markdown 和网页 AI 的富文本回复，通过 Pando",
@@ -43587,9 +43587,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "rendercv",
           "full_name": "rendercv/rendercv",
-          "stars": 18142,
+          "stars": 18147,
           "starText": "18.1k",
-          "forks": 1405,
+          "forks": 1406,
           "desc": "像写代码一样制作你的简历。这是一款基于 Typst 的简历生成器，专为程序员、学生和学术研究人员设计。只需要编写纯文本 YAML 文件，即可一键生成排版精美、专业的 PDF 简历。",
           "image": "https://img.hellogithub.com/i/Tzrg3XBJbKDc4HI_1766483258.gif"
         }
@@ -43601,9 +43601,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "check-if-email-exists",
           "full_name": "reacherhq/check-if-email-exists",
-          "stars": 10630,
+          "stars": 10637,
           "starText": "10.6k",
-          "forks": 810,
+          "forks": 811,
           "desc": "无需发邮件验证邮箱有效性的工具。这是一款用 Rust 开发的邮箱验证工具，通过正则表达式、DNS、SMTP 等多重校验，在不发送邮件的情况下验证邮箱有效性，支持 API 和 CLI",
           "image": "https://img.hellogithub.com/i/edzRnY5JCZpA0G9_1767662356.png"
         },
@@ -43624,7 +43624,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "port-killer",
           "full_name": "productdevbook/port-killer",
-          "stars": 5188,
+          "stars": 5191,
           "starText": "5.2k",
           "forks": 209,
           "desc": "一键释放端口的 macOS 应用。这是一款原生 macOS 菜单栏工具，能够自动发现正在监听的 TCP 端口，并一键结束占用进程，方便开发者快速释放常用端口。",
@@ -43638,16 +43638,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "banana-slides",
           "full_name": "Anionex/banana-slides",
-          "stars": 16227,
+          "stars": 16231,
           "starText": "16.2k",
-          "forks": 1806,
+          "forks": 1805,
           "desc": "AI 驱动的 PPT 生成工具。该项目基于 Nano Banana Pro API，能够根据用户的想法、大纲或文档（如 PDF、Markdown）自动生成结构清晰、排版精美的 PP",
           "image": "https://img.hellogithub.com/i/cBIi54zFplOq1Qg_1766494768.png"
         },
         {
           "name": "beads",
           "full_name": "gastownhall/beads",
-          "stars": 29665,
+          "stars": 29684,
           "starText": "29.7k",
           "forks": 2003,
           "desc": "面向 AI 编程工具的记忆系统。该项目是专为 AI 编程工具设计的记忆系统，采用 Git 和 JSON 作为持久化存储，为 AI 编程智能体提供长期、结构化的记忆，解决其在处理长周",
@@ -43656,16 +43656,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "huggingface_hub",
           "full_name": "huggingface/huggingface_hub",
-          "stars": 4139,
+          "stars": 4143,
           "starText": "4.1k",
-          "forks": 1404,
+          "forks": 1407,
           "desc": "HF 的官方 Python 客户端。该项目是 Hugging Face 平台官方开源的 Python 客户端，提供了模型、数据集和 Spaces 的下载、上传、管理等功能。\n```",
           "image": ""
         },
         {
           "name": "LLM-RL-Visualized",
           "full_name": "changyeyu/LLM-RL-Visualized",
-          "stars": 5078,
+          "stars": 5082,
           "starText": "5.1k",
           "forks": 485,
           "desc": "图解大模型技术原理。该项目包含 100 多张大模型技术原理图，系统介绍了大模型和强化学习，内容涵盖 LLM/VLM 大模型结构、训练算法（RL、RLHF、GRPO、DPO、SFT、",
@@ -43674,9 +43674,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ragas",
           "full_name": "vibrantlabsai/ragas",
-          "stars": 16618,
+          "stars": 16622,
           "starText": "16.6k",
-          "forks": 1919,
+          "forks": 1927,
           "desc": "RAG 应用自动化评测框架。这是一个专门用于评测和优化 RAG 应用的开源框架，提供客观、可量化的评测结果，并支持自动生成测试数据集。\n```python\nimport async",
           "image": ""
         }
@@ -43688,7 +43688,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "blog-post-workflow",
           "full_name": "gautamkrishnar/blog-post-workflow",
-          "stars": 3464,
+          "stars": 3462,
           "starText": "3.5k",
           "forks": 287,
           "desc": "GitHub 个人主页动态自动同步工具。这是一个 GitHub Action 工具，可将你最新的博客文章或其他 RSS 源内容，自动同步展示在 GitHub 个人首页或项目 REA",
@@ -43697,17 +43697,17 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "FreeDomain",
           "full_name": "DigitalPlatDev/FreeDomain",
-          "stars": 211276,
-          "starText": "211.3k",
-          "forks": 4738,
+          "stars": 211384,
+          "starText": "211.4k",
+          "forks": 4739,
           "desc": "领取你的免费域名。该项目是由非营利组织 DigitalPlat 发起，旨在为个人和组织免费提供域名注册服务。用户可注册一个免费域名，并将其托管在 Cloudflare、Hostry",
           "image": ""
         },
         {
           "name": "HiSH",
           "full_name": "harmoninux/HiSH",
-          "stars": 716,
-          "starText": "716",
+          "stars": 717,
+          "starText": "717",
           "forks": 52,
           "desc": "鸿蒙上运行 Linux Shell。这是一款专为鸿蒙系统（HarmonyOS）设计的 Linux 模拟器与 Shell 工具。在鸿蒙设备上运行完整的 Linux 环境，让手机或平板",
           "image": "https://img.hellogithub.com/i/tMviuVBmDGoXLYk_1766644564.png"
@@ -43715,7 +43715,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "I-wanna-clean-keyboard",
           "full_name": "Nigh/I-wanna-clean-keyboard",
-          "stars": 1193,
+          "stars": 1192,
           "starText": "1.2k",
           "forks": 41,
           "desc": "让你在键盘上安心吃泡面的小工具。这是一款用于临时屏蔽笔记本键盘和鼠标输入的 Windows 工具。它采用 AutoHotkey 开发，界面简洁美观，一键即可屏蔽键盘输入，让你在清理",
@@ -43724,18 +43724,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "MySpeed",
           "full_name": "gnmyt/MySpeed",
-          "stars": 3070,
+          "stars": 3071,
           "starText": "3.1k",
-          "forks": 154,
+          "forks": 155,
           "desc": "开箱即用的网速测试工具。这是一款开源、轻量级的网络速度监控与统计工具，支持定期执行网速测试并生成统计图表，最多保留 30 天的历史数据。",
           "image": "https://img.hellogithub.com/i/pRPTkFjsfHxmnKO_1766648111.png"
         },
         {
           "name": "UpSnap",
           "full_name": "seriousm4x/UpSnap",
-          "stars": 6507,
+          "stars": 6508,
           "starText": "6.5k",
-          "forks": 260,
+          "forks": 259,
           "desc": "局域网设备唤醒工具。这是一款可自托管的网络唤醒 Web 应用，支持一键唤醒局域网内设备、端口状态监控、定时自动开机和网络设备自动发现功能。",
           "image": "https://img.hellogithub.com/i/kZIJyOSTcURp9oQ_1766648637.png"
         }
@@ -43749,7 +43749,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "clifm",
           "full_name": "leo-arch/clifm",
-          "stars": 1743,
+          "stars": 1744,
           "starText": "1.7k",
           "forks": 56,
           "desc": "纯命令行的文件管理器。这是一款 C 语言写的命令行文件管理工具，使用起来比 Shell 更高效、比 TUI 工具更轻便。它没有复杂的菜单和图形界面，用户只需输入简单的命令即可快速完",
@@ -43763,7 +43763,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "LLPlayer",
           "full_name": "umlx5h/LLPlayer",
-          "stars": 4892,
+          "stars": 4896,
           "starText": "4.9k",
           "forks": 318,
           "desc": "自动生成双语字幕的视频播放器。这是一款基于 C# 开发的 Windows 视频播放器，可实时生成双语字幕。它通过 Whisper 语音转文字模型，能够为无字幕视频实时生成字幕，并结",
@@ -43772,18 +43772,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "opentrace",
           "full_name": "Archeb/opentrace",
-          "stars": 4544,
+          "stars": 4545,
           "starText": "4.5k",
-          "forks": 188,
+          "forks": 189,
           "desc": "跨平台的可视化路由追踪工具。这是一款基于 NextTrace 开发的可视化路由追踪工具，能够直观展示数据包从本地到目标服务器的传输路径，显示每一跳的 IP 地址、延迟和地理位置信息",
           "image": "https://img.hellogithub.com/i/ubdgFShYN8WlPBM_1769244381.jpg"
         },
         {
           "name": "tixl",
           "full_name": "tixl3d/tixl",
-          "stars": 5267,
+          "stars": 5272,
           "starText": "5.3k",
-          "forks": 294,
+          "forks": 295,
           "desc": "开源的实时动态图形创作工具。这是一款免费开源的实时动态图形创作工具，可用于制作随音乐变化的视觉背景和特效。它内置基于节点的程序化内容生成（PCG）和编辑关键帧动画等功能，支持 MI",
           "image": "https://img.hellogithub.com/i/ykDjrNwEaZ1WOG6_1769236927.png"
         }
@@ -43795,7 +43795,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "GeminiWatermarkTool",
           "full_name": "allenk/GeminiWatermarkTool",
-          "stars": 3141,
+          "stars": 3143,
           "starText": "3.1k",
           "forks": 270,
           "desc": "Gemini 生成图片水印清除工具。这是一款用于移除 Gemini Nano Banana 和 Pro 生成图片右下角可见水印的工具，不支持隐形水印（SynthID）。它跨平台、无",
@@ -43813,8 +43813,8 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "toasty",
           "full_name": "shanselman/toasty",
-          "stars": 455,
-          "starText": "455",
+          "stars": 456,
+          "starText": "456",
           "forks": 26,
           "desc": "轻量级 Windows 通知命令行工具。这是一款零依赖、轻量级的 Windows 平台 Toast 通知命令行工具，体积仅 230KB。它能够自动检测并集成 Claude Code",
           "image": "https://img.hellogithub.com/i/NVrW1MhYa5qJ4k8_1769231237.png"
@@ -43836,16 +43836,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "new-api",
           "full_name": "QuantumNous/new-api",
-          "stars": 53561,
+          "stars": 53631,
           "starText": "53.6k",
-          "forks": 13152,
+          "forks": 13163,
           "desc": "新一代 AI 模型聚合管理与分发系统。该项目是基于 One API 二次开发的 AI 模型接口管理与分发平台。它将 OpenAl、Claude、Gemini、DeepSeek 等多",
           "image": "https://img.hellogithub.com/i/vcDq6pSzeyfiZQo_1769443469.png"
         },
         {
           "name": "nginxpulse",
           "full_name": "likaia/nginxpulse",
-          "stars": 2724,
+          "stars": 2726,
           "starText": "2.7k",
           "forks": 207,
           "desc": "轻量级 Nginx 日志可视化平台。该项目是用 Go、Vue3 和 PostgreSQL 构建的轻量级 Nginx 日志分析和可视化平台，支持 PV/UV 统计、IP 归属地分析、",
@@ -43877,9 +43877,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "dslabs",
           "full_name": "emichael/dslabs",
-          "stars": 1839,
+          "stars": 1840,
           "starText": "1.8k",
-          "forks": 435,
+          "forks": 434,
           "desc": "分布式系统课程配套实验框架。该项目是华盛顿大学专为分布式系统教学和学习而设计的 Java 框架，提供网络模拟、自动化测试和可视化调试等功能，帮助初学者从零实现一个具备容错、分片和事",
           "image": ""
         },
@@ -43900,16 +43900,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "chrome-devtools-mcp",
           "full_name": "ChromeDevTools/chrome-devtools-mcp",
-          "stars": 63735,
-          "starText": "63.7k",
-          "forks": 5030,
+          "stars": 63807,
+          "starText": "63.8k",
+          "forks": 5037,
           "desc": "AI 与 Chrome 浏览器之间的桥梁。该项目是 Chrome DevTools 团队开源的官方 MCP 服务实现，将 Chrome DevTools 的能力以 MCP 工具的形",
           "image": ""
         },
         {
           "name": "iii",
           "full_name": "iii-hq/iii",
-          "stars": 19006,
+          "stars": 19007,
           "starText": "19.0k",
           "forks": 1278,
           "desc": "终结后端碎片化的框架。这是一款一站式后端框架，集成了 API、事件驱动、定时任务、实时数据流和 AI Agent 等能力，支持 TypeScript、Python 等多语言混合开发",
@@ -43918,18 +43918,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "pdfcraft",
           "full_name": "PDFCraftTool/pdfcraft",
-          "stars": 9997,
+          "stars": 10006,
           "starText": "10.0k",
-          "forks": 2164,
+          "forks": 2165,
           "desc": "无需上传文件的 PDF 全能工具箱。这是一款基于 Next.js 和 WebAssembly 构建的开源 PDF 工具箱，所有文件操作均在本地浏览器内完成，无需上传到外部服务器。它",
           "image": "https://img.hellogithub.com/i/2fRgqV6Ebskhjrd_1769261737.png"
         },
         {
           "name": "puck",
           "full_name": "puckeditor/puck",
-          "stars": 13866,
+          "stars": 13871,
           "starText": "13.9k",
-          "forks": 1075,
+          "forks": 1078,
           "desc": "React 可视化编辑器组件。这是一款基于 TypeScript 和 React 构建的可视化编辑器，可轻松将拖拽式页面构建功能集成到 Next.js、Remix 等 React ",
           "image": "https://img.hellogithub.com/i/sLPca7idJ63FyE9_1769264685.gif"
         },
@@ -43950,7 +43950,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "roubao",
           "full_name": "Turbo1123/roubao",
-          "stars": 2431,
+          "stars": 2432,
           "starText": "2.4k",
           "forks": 262,
           "desc": "开源的 AI 手机自动化助手。这是一款开源的 Android AI 手机自动化助手，无需电脑即可让用户通过自然语言指令操控手机自动完成任务。它基于视觉语言模型识别屏幕截图，结合委托",
@@ -43959,8 +43959,8 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "traffic-light",
           "full_name": "leekleak/traffic-light",
-          "stars": 980,
-          "starText": "980",
+          "stars": 981,
+          "starText": "981",
           "forks": 43,
           "desc": "极简的 Android 流量监控应用。这是一款免费开源、体积小且无广告的 Android 网络流量监控工具，支持状态栏显示实时网速、历史数据和应用级流量统计等功能。",
           "image": "https://img.hellogithub.com/i/u0DtwMq7HhWQXaS_1769360493.jpg"
@@ -43973,7 +43973,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "dirsearch",
           "full_name": "maurosoria/dirsearch",
-          "stars": 15174,
+          "stars": 15177,
           "starText": "15.2k",
           "forks": 2467,
           "desc": "命令行 Web 路径扫描工具。该项目是用 Python 开发的 Web 路径扫描工具，支持多线程和异步模式，并提供多种报告输出格式。",
@@ -43982,18 +43982,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "keep",
           "full_name": "keephq/keep",
-          "stars": 12621,
+          "stars": 12631,
           "starText": "12.6k",
-          "forks": 1577,
+          "forks": 1580,
           "desc": "更智能的告警管理平台。这是一个智能告警管理和 AIOps 平台，运用 AI 技术实现告警关联和分析。它提供了统一的操作界面，便于集中管理各种告警和事件，支持告警去重、过滤、相关性分",
           "image": "https://img.hellogithub.com/i/3HgUhzcIripYZQE_1733788751.png"
         },
         {
           "name": "maptoposter",
           "full_name": "originalankur/maptoposter",
-          "stars": 14389,
+          "stars": 14392,
           "starText": "14.4k",
-          "forks": 1255,
+          "forks": 1254,
           "desc": "极简的城市地图海报生成器。该项目是用 Python 开发的城市地图海报生成器，可将城市地图数据转化为美观、极简风格的艺术海报。它利用 OpenStreetMap 的数据，自动绘制指",
           "image": "https://img.hellogithub.com/i/HmFLKoPvN9105S6_1769314292.jpg"
         },
@@ -44002,14 +44002,14 @@ var LIVE_VOLUME_FULL = {
           "full_name": "elapouya/python-docx-template",
           "stars": 2745,
           "starText": "2.7k",
-          "forks": 465,
+          "forks": 467,
           "desc": "Python 结合 Jinja2 生成 Word 文档。该项目是结合 python-docx 和 Jinja2 库的 Word 文档渲染库。它能够将 .docx 文档作为模板，在其",
           "image": ""
         },
         {
           "name": "sqlit",
           "full_name": "Maxteabag/sqlit",
-          "stars": 5030,
+          "stars": 5035,
           "starText": "5.0k",
           "forks": 189,
           "desc": "终端里的 SQL 数据库管理工具。这是一款用 Python 开发的终端 TUI 数据库客户端，致力于成为数据库领域的 lazygit。它开箱即用、操作简单，支持查询历史、自动补全、",
@@ -44023,7 +44023,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "serie",
           "full_name": "lusingander/serie",
-          "stars": 2236,
+          "stars": 2238,
           "starText": "2.2k",
           "forks": 76,
           "desc": "可视化展示 Git 提交历史的工具。该项目能够将 Git 提交历史以可视化图表方式展示，可作为 git log --graph 命令的替代品，支持灵活排序、自定义快捷键和外部命令扩",
@@ -44032,9 +44032,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "zensical",
           "full_name": "zensical/zensical",
-          "stars": 6429,
+          "stars": 6440,
           "starText": "6.4k",
-          "forks": 156,
+          "forks": 157,
           "desc": "开箱即用的静态网站生成器。该项目是由 Material for MkDocs 团队用 Rust 和 Pyhton 重写的静态网站生成器，可基于 Markdown 文件构建出美观、专",
           "image": "https://img.hellogithub.com/i/GxAanoHtuNr8jXV_1769348225.png"
         }
@@ -44046,7 +44046,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "FineTune",
           "full_name": "ronitsingh10/FineTune",
-          "stars": 10493,
+          "stars": 10505,
           "starText": "10.5k",
           "forks": 449,
           "desc": "让 macOS 拥有应用级音量控制。这是一款 Swift 开发的 macOS 菜单栏音频控制工具，支持为每个应用独立调节音量、设置不同输出设备等功能。",
@@ -44055,7 +44055,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "keyStats",
           "full_name": "debugtheworldbot/keyStats",
-          "stars": 1523,
+          "stars": 1524,
           "starText": "1.5k",
           "forks": 67,
           "desc": "开源的键鼠统计工具。这是一款轻量级的 macOS/Windows 应用，在不记录具体输入内容的前提下，量化用户的输入行为，支持统计键盘敲击次数、鼠标点击次数、鼠标移动和滚动距离。",
@@ -44064,7 +44064,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "quotio",
           "full_name": "nguyenphutrong/quotio",
-          "stars": 4927,
+          "stars": 4932,
           "starText": "4.9k",
           "forks": 336,
           "desc": "macOS 切换 AI 账号的工具。这是一款用 Swift 开发的 macOS 菜单栏工具，支持统一管理 Claude、Gemini、OpenAI、Qwen 等 AI 服务的账号和",
@@ -44078,7 +44078,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "cultivation-world-simulator",
           "full_name": "4thfever/cultivation-world-simulator",
-          "stars": 2175,
+          "stars": 2178,
           "starText": "2.2k",
           "forks": 245,
           "desc": "AI 驱动的修仙世界模拟器。这是一款基于 LLM 的修仙模拟器游戏，不同于传统 RPG，游戏内的 NPC 均是 AI 智能体，有独立的性格、记忆和行为逻辑，而玩家在游戏中扮演“天道",
@@ -44087,16 +44087,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "happy",
           "full_name": "slopus/happy",
-          "stars": 25085,
+          "stars": 25096,
           "starText": "25.1k",
-          "forks": 2174,
+          "forks": 2173,
           "desc": "用手机操控 Claude Code 和 Codex。这是一款可以远程操作 Claude Code 或 Codex 的工具，让你随时随地通过手机查看和远程控制 AI 编程助手，提供了",
           "image": "https://img.hellogithub.com/i/92O5xK0fsXw41pe_1769257868.png"
         },
         {
           "name": "ml-sharp",
           "full_name": "apple-aiml-research/ml-sharp",
-          "stars": 9502,
+          "stars": 9507,
           "starText": "9.5k",
           "forks": 702,
           "desc": "不到一秒生成 3D 场景。该项目是 Apple 开源的单目视角合成技术的配套代码，能够在短时间内根据单张图片生成高质量的 3D 场景。它通过神经网络从单张照片中回归出 3D 高斯参",
@@ -44128,7 +44128,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Consent-O-Matic",
           "full_name": "cavi-au/Consent-O-Matic",
-          "stars": 4370,
+          "stars": 4371,
           "starText": "4.4k",
           "forks": 228,
           "desc": "告别烦人的 Cookie 授权弹窗。这是一款自动跳过 Cookie 授权弹窗的浏览器插件，用户只需在插件中设置一次隐私偏好，即可自动识别并跳过各种网站的 Cookie 弹框，免去手",
@@ -44137,7 +44137,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "decky-loader",
           "full_name": "SteamDeckHomebrew/decky-loader",
-          "stars": 7604,
+          "stars": 7609,
           "starText": "7.6k",
           "forks": 295,
           "desc": "解锁 Steam Deck 潜能的插件加载器。该项目是专为 Steam Deck 设备打造的插件加载工具，可在 SteamOS 原生界面中无缝加载第三方功能模块，支持界面美化、性能",
@@ -44146,27 +44146,27 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "OpenNutriTracker",
           "full_name": "simonoppowa/OpenNutriTracker",
-          "stars": 3237,
+          "stars": 3242,
           "starText": "3.2k",
-          "forks": 472,
+          "forks": 474,
           "desc": "免费开源的饮食日记应用。这是一款免费开源的移动端营养和热量追踪应用，支持拍照记录每日饮食、扫描食品条形码快速录入营养信息并制定饮食计划。",
           "image": "https://img.hellogithub.com/i/va3T8OMbP6k4o75_1769354821.png"
         },
         {
           "name": "superpowers",
           "full_name": "obra/superpowers",
-          "stars": 338471,
-          "starText": "338.5k",
-          "forks": 30203,
+          "stars": 339186,
+          "starText": "339.2k",
+          "forks": 30254,
           "desc": "让 AI 编程工具按流程工作。该项目是专为 AI 编程智能体打造的完整软件开发工作流，通过组合技能（skills）和指令，让智能体不只是生成代码，而是按照流程进行设计、规划和实现。",
           "image": ""
         },
         {
           "name": "x-algorithm",
           "full_name": "xai-org/x-algorithm",
-          "stars": 34791,
+          "stars": 34820,
           "starText": "34.8k",
-          "forks": 5578,
+          "forks": 5579,
           "desc": "X 平台的信息流推荐算法。该项目是 xAI 官方开源的 X 平台信息流（For You）核心推荐系统和关键组件的技术细节，展示了如何构建生产级、基于大语言模型排序的推荐引擎。",
           "image": ""
         }
@@ -44180,7 +44180,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "voidImageViewer",
           "full_name": "voidtools/voidImageViewer",
-          "stars": 2692,
+          "stars": 2689,
           "starText": "2.7k",
           "forks": 175,
           "desc": "比图片还小的免费看图工具。这是一款用 C 语言编写的 Windows 轻量级图片查看工具，让你几乎感受不到等待。它体积小、启动快，拥有极快的图片加载和切换速度，支持 JPG、PNG",
@@ -44189,7 +44189,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "zenc-lang",
           "full_name": "Zuhaitz-dev/zenc-lang",
-          "stars": 4316,
+          "stars": 4317,
           "starText": "4.3k",
           "forks": 225,
           "desc": "像高级语言一样写 C 代码。这是一个现代系统编程语言，写起来像高级语言又能像 C 语言一样运行。它通过编译生成 GNU C/C11 代码，兼容 C ABI（应用程序二进制接口），支",
@@ -44212,9 +44212,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Winhance",
           "full_name": "memstechtips/Winhance",
-          "stars": 15723,
+          "stars": 15745,
           "starText": "15.7k",
-          "forks": 733,
+          "forks": 734,
           "desc": "开箱即用的 Windows 系统优化工具。这是一款基于 C# 开发的 Windows 10/11 一站式系统优化工具，无需重装系统即可定制、精简系统。它集成了软件管理、系统优化、界",
           "image": "https://img.hellogithub.com/i/GwbNyYm3DlhSuXd_1771837808.png"
         }
@@ -44235,9 +44235,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "zvec",
           "full_name": "alibaba/zvec",
-          "stars": 16355,
+          "stars": 16358,
           "starText": "16.4k",
-          "forks": 1027,
+          "forks": 1026,
           "desc": "轻量级进程内向量数据库。该项目是阿里开源的进程内向量数据库，无需独立部署即可直接使用。它基于 Proxima 引擎构建，提供本地化、低延迟的向量数据管理和语义检索能力，支持混合搜索",
           "image": ""
         }
@@ -44249,7 +44249,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "lazyssh",
           "full_name": "Adembc/lazyssh",
-          "stars": 4042,
+          "stars": 4044,
           "starText": "4.0k",
           "forks": 160,
           "desc": "终端交互式 SSH 管理工具。这是一款 Go 写的终端交互式 SSH 管理工具，基于 OpenSSH 执行连接安全可靠。它提供直观易用的终端界面，支持模糊搜索、排序、Ping 检查",
@@ -44267,7 +44267,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Surge",
           "full_name": "SurgeDM/Surge",
-          "stars": 3668,
+          "stars": 3669,
           "starText": "3.7k",
           "forks": 166,
           "desc": "终端里的高速下载工具。这是一款采用 Go 语言开发的终端下载工具，可将下载文件自动切分为多个数据块并行下载，支持从多个镜像源下载、自动故障转移、顺序下载模式等功能。",
@@ -44276,9 +44276,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "task",
           "full_name": "go-task/task",
-          "stars": 16473,
+          "stars": 16476,
           "starText": "16.5k",
-          "forks": 967,
+          "forks": 969,
           "desc": "告别 Makefile 复杂语法的构建工具。这是一款基于 Go 语言开发的现代化构建工具，可作为 GNU Make 的替代品。它采用更简单的 YAML 语法，支持跨平台、依赖管理、",
           "image": ""
         }
@@ -44299,8 +44299,8 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "pokemon-tbje",
           "full_name": "zachMahan64/pokemon-tbje",
-          "stars": 252,
-          "starText": "252",
+          "stars": 253,
+          "starText": "253",
           "forks": 43,
           "desc": "Java 写的文字版宠物小精灵游戏。这是一款基于 Java 游戏开发框架 LibGDX 构建的终端文字版宠物小精灵游戏，通过 Unicode 盲文字符作为像素点渲染画面，支持对战机",
           "image": "https://img.hellogithub.com/i/cvUItMEib3e5wBD_1772014074.png"
@@ -44313,18 +44313,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "cloud-mail",
           "full_name": "maillab/cloud-mail",
-          "stars": 16973,
+          "stars": 16998,
           "starText": "17.0k",
-          "forks": 24799,
+          "forks": 24904,
           "desc": "基于 Cloudflare 的轻量级邮箱服务。这是一款基于 Cloudflare 的轻量级、响应式邮箱服务，只需一个域名即可在 Cloudflare Workers 上低成本快速搭",
           "image": "https://img.hellogithub.com/i/pMmUoqz7dnGCuJ9_1772022703.png"
         },
         {
           "name": "folio-2025",
           "full_name": "brunosimon/folio-2025",
-          "stars": 2121,
+          "stars": 2128,
           "starText": "2.1k",
-          "forks": 375,
+          "forks": 377,
           "desc": "当个人主页变成 3D 游戏。该项目是前端大神 Bruno Simon 的开源新作，他将个人主页打造成一个可以驾车探索的沉浸式 3D 开放世界游戏，融入了物理模拟、天气系统、植被、昼",
           "image": "https://img.hellogithub.com/i/cQ3vE2HpDeubBTP_1772020757.gif"
         },
@@ -44333,24 +44333,24 @@ var LIVE_VOLUME_FULL = {
           "full_name": "chanind/hanzi-writer",
           "stars": 5097,
           "starText": "5.1k",
-          "forks": 748,
+          "forks": 749,
           "desc": "让汉字在网页上动起来。这是一款用于展示汉字笔画顺序和交互式书写练习的 JavaScript 库，支持简/繁体字、调节播放速度、循环方式、实时检查笔画正确性等功能。\n```javas",
           "image": "https://img.hellogithub.com/i/eJFD1c3QNj8ixpq_1772024655.gif"
         },
         {
           "name": "streamdown",
           "full_name": "vercel/streamdown",
-          "stars": 5815,
+          "stars": 5820,
           "starText": "5.8k",
-          "forks": 356,
+          "forks": 357,
           "desc": "专为流式输出而生的 Markdown 渲染组件。该项目是专为流式传输场景设计的 React Markdown 组件，可用于解决大语言模型逐字输出 Markdown 内容时出现的闪烁",
           "image": ""
         },
         {
           "name": "taoyuan",
           "full_name": "setube/taoyuan",
-          "stars": 629,
-          "starText": "629",
+          "stars": 628,
+          "starText": "628",
           "forks": 90,
           "desc": "文字版田园模拟经营游戏。这是一款名为《桃源乡》的纯前端文字版田园模拟经营游戏，灵感来自《星露谷物语》。它采用像素与中国风相结合的视觉设计，玩家可以按照自己的想法经营农场，体验种植、",
           "image": "https://img.hellogithub.com/i/NL2XO7ZTfUChAB3_1772022239.png"
@@ -44363,8 +44363,8 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Compass",
           "full_name": "Kr0oked/Compass",
-          "stars": 726,
-          "starText": "726",
+          "stars": 725,
+          "starText": "725",
           "forks": 74,
           "desc": "极简的 Android 指南针。这是一款基于 Kotlin 开发的 Android 指南针应用，界面简洁、体积小、无广告，支持实时显示基本方位、传感器状态和震动反馈。",
           "image": "https://img.hellogithub.com/i/ef8ybU1Ri5kIqot_1772094049.png"
@@ -44372,9 +44372,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "PixelPlayer",
           "full_name": "PixelPlayerHQ/PixelPlayer",
-          "stars": 7124,
+          "stars": 7126,
           "starText": "7.1k",
-          "forks": 601,
+          "forks": 598,
           "desc": "高颜值多功能的 Android 音乐播放器。这是一款本地优先、注重隐私的 Android 音乐播放器，拥有美观的 Material You 动态主题 ，界面可随专辑封面或手机壁纸自",
           "image": "https://img.hellogithub.com/i/9VLMe0OHKlfkjYI_1772096188.png"
         }
@@ -44386,9 +44386,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "freemocap",
           "full_name": "freemocap/freemocap",
-          "stars": 11044,
-          "starText": "11.0k",
-          "forks": 1072,
+          "stars": 11053,
+          "starText": "11.1k",
+          "forks": 1073,
           "desc": "免费开源的动作捕捉系统。这是一款基于 Python 开发的动作捕捉系统，无需标记点和 GPU，仅用普通摄像头即可实现全身 3D 动作数据采集，适用于动画制作、游戏开发和教育等场景。",
           "image": "https://img.hellogithub.com/i/x4kdSl1jAwfhMoa_1771926878.gif"
         },
@@ -44404,7 +44404,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "great_expectations",
           "full_name": "fivetran/great_expectations",
-          "stars": 11991,
+          "stars": 11992,
           "starText": "12.0k",
           "forks": 1898,
           "desc": "像写单元测试一样验证数据质量。这是一个基于 Python 的数据质量验证框架，可通过简洁的代码定义验证规则，就像为数据编写单元测试，支持 pandas、Spark 和 SQLAlc",
@@ -44413,9 +44413,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "InvenTree",
           "full_name": "inventree/InvenTree",
-          "stars": 8202,
+          "stars": 8207,
           "starText": "8.2k",
-          "forks": 1699,
+          "forks": 1703,
           "desc": "开源的库存管理系统。这是一款基于 Python 和 Django 开发的库存管理平台，内置 Web 管理界面和 REST API 服务，支持扫码入库、零件追踪、物料清单和供应商管理",
           "image": "https://img.hellogithub.com/i/5r1cACbXlDkofv7_1771925248.png"
         },
@@ -44424,7 +44424,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "eliben/pycparser",
           "stars": 3586,
           "starText": "3.6k",
-          "forks": 660,
+          "forks": 661,
           "desc": "纯 Python 实现的 C 语言解析器。这是一个纯 Python 实现、无第三方依赖的 C 语言解析器，可将 C 代码解析为抽象语法树，从而实现用 Python 轻松分析与操作 ",
           "image": ""
         }
@@ -44445,16 +44445,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "monty",
           "full_name": "pydantic/monty",
-          "stars": 9317,
+          "stars": 9321,
           "starText": "9.3k",
-          "forks": 542,
+          "forks": 544,
           "desc": "启动速度极快的 Python 解释器。该项目是 Pydantic 团队用 Rust 开发的 Python 解释器，具有启动快、安全隔离、状态快照等特点，适合在 AI Agent 中",
           "image": "https://img.hellogithub.com/i/qYxVy67h2vFPpeU_1772009619.png"
         },
         {
           "name": "weathr",
           "full_name": "Veirt/weathr",
-          "stars": 3111,
+          "stars": 3113,
           "starText": "3.1k",
           "forks": 118,
           "desc": "Rust 写的实时 ASCII 天气动画。这是一款用 Rust 编写的终端查看天气工具，可通过 ASCII 动画实时展示当前天气情况，支持下雨、下雪、闪电和昼夜变化等动画效果。",
@@ -44468,7 +44468,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "AppPorts",
           "full_name": "wzh4869/AppPorts",
-          "stars": 2364,
+          "stars": 2367,
           "starText": "2.4k",
           "forks": 110,
           "desc": "一键将 macOS 应用迁移到外部硬盘。该项目通过 Contents 链接的方式，将 macOS 应用迁移到外部存储设备（移动硬盘、SD 卡或 NAS），并在原位置保留应用入口，让",
@@ -44500,18 +44500,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "daily_stock_analysis",
           "full_name": "ZhuLinsen/daily_stock_analysis",
-          "stars": 77380,
+          "stars": 77425,
           "starText": "77.4k",
-          "forks": 60040,
+          "forks": 60062,
           "desc": "基于 LLM 的智能股票分析系统。这是一个由 LLM 驱动的智能股票分析工具，支持 A 股、港股和美股的每日自动分析与推送。它通过 AkShare、Tushare、YFinance",
           "image": "https://img.hellogithub.com/i/IQFw29E8RvHrG6c_1772000685.png"
         },
         {
           "name": "learn-claude-code",
           "full_name": "shareAI-lab/learn-claude-code",
-          "stars": 81713,
-          "starText": "81.7k",
-          "forks": 12989,
+          "stars": 81750,
+          "starText": "81.8k",
+          "forks": 12990,
           "desc": "从零开始动手实现 AI Agent。该项目是讲解如何从零构建类似 Claude Code 的 AI Agent 工具，共计 12 节课，每节课都有一个可运行的 Python 文件。",
           "image": "https://img.hellogithub.com/i/h4HRTwt7lrK8sJk_1771933648.png"
         },
@@ -44527,27 +44527,27 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "openclaw",
           "full_name": "openclaw/openclaw",
-          "stars": 396257,
+          "stars": 396323,
           "starText": "396.3k",
-          "forks": 83207,
+          "forks": 83229,
           "desc": "现象级的个人 AI 助手。这是一款用 TypeScript 开发的开源个人 AI 助手，可快速部署在 macOS、Windows 和 Linux 系统，并支持通过 WhatsApp",
           "image": "https://img.hellogithub.com/i/Qu9ixTf7ptaLU1R_1772016671.png"
         },
         {
           "name": "pi",
           "full_name": "earendil-works/pi",
-          "stars": 127275,
-          "starText": "127.3k",
-          "forks": 16532,
+          "stars": 127410,
+          "starText": "127.4k",
+          "forks": 16563,
           "desc": "极简的 AI Agent 工具箱。这是一款基于 TypeScript 开发的 AI Agent 工具箱，爆火的 OpenClaw 就是基于该项目开发出来的。它提供开发 AI Age",
           "image": "https://img.hellogithub.com/i/123ONo4RBPTcvaF_1771938277.png"
         },
         {
           "name": "qmd",
           "full_name": "tobi/qmd",
-          "stars": 32078,
+          "stars": 32093,
           "starText": "32.1k",
-          "forks": 2027,
+          "forks": 2028,
           "desc": "本地运行的智能知识库搜索工具。这是一款完全本地运行的智能搜索引擎，可用于检索个人文档、知识库、会议记录和 Markdown 文件。它集成了本地运行轻量化模型、BM25 全文检索、向",
           "image": "https://img.hellogithub.com/i/ArP8MgjH7xJ6DEo_1772004742.jpg"
         }
@@ -44561,7 +44561,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "aldenhallak/fishes",
           "stars": 469,
           "starText": "469",
-          "forks": 80,
+          "forks": 81,
           "desc": "手绘鱼类的在线虚拟水族馆。该项目是让用户通过手绘创作鱼类涂鸦，并通过 AI 技术判定作品与鱼的相似度，通过审核的鱼会被放入一个全球共享的虚拟水族箱中。",
           "image": "https://img.hellogithub.com/i/OJhcZDNR5EfK8up_1772027918.png"
         },
@@ -44577,27 +44577,27 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "pakku.js",
           "full_name": "xmcp/pakku.js",
-          "stars": 2710,
+          "stars": 2711,
           "starText": "2.7k",
-          "forks": 92,
+          "forks": 93,
           "desc": "拯救 B 站弹幕体验的浏览器插件。这是一款专为提升哔哩哔哩网站弹幕体验的浏览器插件，能够自动合并重复或相似的弹幕内容，还你清爽的弹幕视频体验。",
           "image": "https://img.hellogithub.com/i/0vmz9MFPjeSQxRG_1772028600.png"
         },
         {
           "name": "quickemu",
           "full_name": "quickemu-project/quickemu",
-          "stars": 16896,
+          "stars": 16908,
           "starText": "16.9k",
-          "forks": 773,
+          "forks": 772,
           "desc": "让小白也能玩转虚拟机的工具。这是一个用于快速创建和运行 QEMU 虚拟机的工具，通过 quickget 和 quickemu 两个命令，能够自动完成系统镜像下载、配置文件生成和启动",
           "image": ""
         },
         {
           "name": "skills",
           "full_name": "anthropics/skills",
-          "stars": 208406,
-          "starText": "208.4k",
-          "forks": 24408,
+          "stars": 208721,
+          "starText": "208.7k",
+          "forks": 24442,
           "desc": "Claude 官方开源的 Skills 教程。该项目是 Anthropic 官方开源的 Agent Skills 仓库，介绍如何通过标准化的 SKILL.md 文件结构，将提示词和",
           "image": "https://img.hellogithub.com/i/7Dwu1m4neFfO5CV_1772085683.png"
         }
@@ -44625,7 +44625,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "DriverStoreExplorer",
           "full_name": "lostindark/DriverStoreExplorer",
-          "stars": 12380,
+          "stars": 12388,
           "starText": "12.4k",
           "forks": 574,
           "desc": "轻松管理你电脑上的驱动程序。这是一款开源的 Windows 驱动管理工具，支持快速查看、安装、卸载和备份驱动程序。它免安装、体积小，可自动比对驱动版本，识别旧版本或未使用的驱动，方",
@@ -44634,16 +44634,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "MonoGame",
           "full_name": "MonoGame/MonoGame",
-          "stars": 14723,
+          "stars": 14729,
           "starText": "14.7k",
-          "forks": 3126,
+          "forks": 3128,
           "desc": "《星露谷物语》背后的游戏引擎。这是一款跨平台、开源的 .NET 游戏开发框架，是微软 XNA 框架的开源实现。它让开发者可以使用 C# 语言开发 2D 和 3D 游戏，代码几乎无需",
           "image": "https://img.hellogithub.com/i/Gg7Idt4O0onLQqK_1774163556.png"
         },
         {
           "name": "RackPeek",
           "full_name": "Timmoth/RackPeek",
-          "stars": 1869,
+          "stars": 1870,
           "starText": "1.9k",
           "forks": 85,
           "desc": "极简的 IT 资产管理工具。这是一款轻量级个人 IT 基础设施管理工具，提供 WebUI 与 CLI 使用方式。它通过 YAML 文件存储数据，内置 Git 方便追踪变更历史，支持",
@@ -44652,7 +44652,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "STranslate",
           "full_name": "STranslate/STranslate",
-          "stars": 8926,
+          "stars": 8935,
           "starText": "8.9k",
           "forks": 486,
           "desc": "即用即走的桌面翻译与 OCR 工具。这是一款基于 WPF 开发的 Windows 翻译与 OCR 工具，集成了 Google、DeepL、OpenAI 等翻译服务，支持划词翻译、截",
@@ -44666,9 +44666,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "mujoco",
           "full_name": "google-deepmind/mujoco",
-          "stars": 19008,
+          "stars": 19040,
           "starText": "19.0k",
-          "forks": 2306,
+          "forks": 2313,
           "desc": "开源的高性能通用物理引擎。该项目是由 Google DeepMind 开源的通用物理仿真引擎，专注于复杂关节结构与环境交互模拟。它内置可视化交互式界面，支持使用 MJCF 描述场景",
           "image": "https://img.hellogithub.com/i/3rGYn2pBZhSsF6z_1774191220.png"
         },
@@ -44689,16 +44689,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "cc-connect",
           "full_name": "chenhg5/cc-connect",
-          "stars": 16660,
+          "stars": 16673,
           "starText": "16.7k",
-          "forks": 1832,
+          "forks": 1837,
           "desc": "把本地 AI 编程助手接入聊天应用。该项目能够将本地运行的 AI Agent 接到你常用的即时通讯平台，比如飞书、钉钉、Slack、Telegram、Discord 等主流平台。同",
           "image": "https://img.hellogithub.com/i/CbRHn5aNsToSqWJ_1774233148.png"
         },
         {
           "name": "ffmpeg-over-ip",
           "full_name": "steelbrain/ffmpeg-over-ip",
-          "stars": 1219,
+          "stars": 1218,
           "starText": "1.2k",
           "forks": 43,
           "desc": "远程使用 GPU 加速 FFmpeg 转码。该项目能够像本地调用 FFmpeg 命令一样进行视频转码，但实际是在远程 GPU 服务器上完成的编解码，整个过程无需复杂配置和跨设备文件",
@@ -44707,16 +44707,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "pinchtab",
           "full_name": "pinchtab/pinchtab",
-          "stars": 10652,
+          "stars": 10653,
           "starText": "10.7k",
-          "forks": 787,
+          "forks": 788,
           "desc": "连接 AI 与 Chrome 浏览器的桥梁。这是一款基于 Go 语言开发的 HTTP 服务器，能够让 AI 代理通过 API 接口或命令行的方式控制 Chrome 浏览器，支持 M",
           "image": "https://img.hellogithub.com/i/6pBTxg4F2W9ryEL_1774271723.png"
         },
         {
           "name": "skillshare",
           "full_name": "runkids/skillshare",
-          "stars": 3733,
+          "stars": 3743,
           "starText": "3.7k",
           "forks": 307,
           "desc": "一键同步多平台 AI 技能的工具。这是一款跨工具、跨平台的 skill 同步工具，可通过一条简单的命令将技能、提示词和配置文件同步到多个 AI 工具中，支持 Claude Code",
@@ -44730,16 +44730,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "floci",
           "full_name": "floci-io/floci",
-          "stars": 32549,
-          "starText": "32.5k",
-          "forks": 3659,
+          "stars": 32575,
+          "starText": "32.6k",
+          "forks": 3663,
           "desc": "开箱即用的 AWS 本地模拟器。这是一款免费、开源的 AWS 本地模拟器，帮助开发者在本地开发和测试 AWS 应用，它启动快、占用少、无需账号，仅需一条命令就能在本地启动 20 多",
           "image": ""
         },
         {
           "name": "openclaw-android",
           "full_name": "aidanpark/openclaw-android",
-          "stars": 1831,
+          "stars": 1832,
           "starText": "1.8k",
           "forks": 231,
           "desc": "在 Android 上运行 OpenClaw。该项目提供两种在 Android 手机上运行 OpenClaw 智能体平台（非客户端）的方式。可通过 Termux 安装 glibc ",
@@ -44748,7 +44748,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "openrocket",
           "full_name": "openrocket/openrocket",
-          "stars": 3317,
+          "stars": 3318,
           "starText": "3.3k",
           "forks": 731,
           "desc": "开源的模型火箭模拟器。这是一款免费、开源的模型火箭（航模）仿真软件，支持模拟火箭的空气动力学性能和飞行轨迹，提供直观的火箭设计界面，可进行六自由度飞行模拟，在模拟过程中实时展示高度",
@@ -44762,7 +44762,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "cobe",
           "full_name": "shuding/cobe",
-          "stars": 6138,
+          "stars": 6137,
           "starText": "6.1k",
           "forks": 364,
           "desc": "仅 5KB 的交互式地球库。这是一款超轻量级的地球 3D 可视化库。仅需几行代码，即可在网页中渲染出精美的 3D 交互式地球视觉效果。",
@@ -44771,25 +44771,25 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "editor",
           "full_name": "pascalorg/editor",
-          "stars": 26239,
-          "starText": "26.2k",
-          "forks": 3282,
+          "stars": 26256,
+          "starText": "26.3k",
+          "forks": 3287,
           "desc": "极简的 3D 建筑编辑器。这是一款基于 React 和 WebGPU 构建的 3D 建筑编辑器，可以在浏览器中创建、编辑和分享 3D 建筑模型。",
           "image": "https://img.hellogithub.com/i/eBOtKIDh2x6jsLF_1774515726.png"
         },
         {
           "name": "EmulatorJS",
           "full_name": "EmulatorJS/EmulatorJS",
-          "stars": 4406,
+          "stars": 4409,
           "starText": "4.4k",
-          "forks": 1060,
+          "forks": 1061,
           "desc": "在浏览器中运行多种复古游戏的模拟器。这是一款基于 JavaScript 和 WebAssembly 开发的复古游戏模拟器，支持 NES、SNES、GBA、PSP、PS1、街机等经典",
           "image": "https://img.hellogithub.com/i/6FkwjU3d45pPOHI_1774453634.png"
         },
         {
           "name": "GitNexus",
           "full_name": "abhigyanpatwari/GitNexus",
-          "stars": 49176,
+          "stars": 49188,
           "starText": "49.2k",
           "forks": 5492,
           "desc": "生成代码仓库知识图谱的工具。该项目能够根据代码仓库生成包含调用链、依赖关系和执行流程的交互式知识图谱，为 Cursor、Claude Code 等 AI 编程工具提供结构化上下文。",
@@ -44798,7 +44798,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "oat",
           "full_name": "knadh/oat",
-          "stars": 5736,
+          "stars": 5739,
           "starText": "5.7k",
           "forks": 271,
           "desc": "极简零依赖的前端 UI 库。这是一个压缩后仅 8KB、零依赖的 UI 组件库，仅需引入极小体积的 CSS 和 JS 文件，就能轻松构建美观且包含常见组件的 Web 应用。",
@@ -44821,9 +44821,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "plain-app",
           "full_name": "plainhub/plain-app",
-          "stars": 7400,
+          "stars": 7406,
           "starText": "7.4k",
-          "forks": 461,
+          "forks": 459,
           "desc": "在浏览器中管理你的手机。这是一款 Kotlin 开发的 Android 应用，让你可以在同一局域网内通过任意电脑上的浏览器，轻松查看和管理手机中的联系人、短信、通话记录、文件和照片",
           "image": "https://img.hellogithub.com/i/B42qQ1DfHxEswOh_1774446824.png"
         }
@@ -44844,7 +44844,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "cronboard",
           "full_name": "antoniorodr/cronboard",
-          "stars": 1483,
+          "stars": 1484,
           "starText": "1.5k",
           "forks": 63,
           "desc": "Crontab 终端可视化管理工具。这是一款基于 Textual 构建的 crontab 可视化管理工具，可用于管理本地和远程服务器的定时任务，支持搜索任务、路径自动补全、表达式转",
@@ -44853,7 +44853,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Mouser",
           "full_name": "TomBadash/Mouser",
-          "stars": 5430,
+          "stars": 5433,
           "starText": "5.4k",
           "forks": 221,
           "desc": "罗技鼠标按键重映射工具。这是一款轻量级、免账号登录的罗技鼠标按键重映射工具，可根据不同应用自动切换按键配置，支持自定义鼠标灵敏度、滚动方向和手势。",
@@ -44862,7 +44862,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "visidata",
           "full_name": "saulpw/visidata",
-          "stars": 9533,
+          "stars": 9534,
           "starText": "9.5k",
           "forks": 382,
           "desc": "终端里的交互式数据文件浏览工具。这是一款 Python 开发的多功能查看数据文件的命令行工具，能够直观且流畅地浏览百万行的数据文件，支持 csv、sqlite、json、xlsx ",
@@ -44876,7 +44876,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "arnis",
           "full_name": "louis-e/arnis",
-          "stars": 19077,
+          "stars": 19081,
           "starText": "19.1k",
           "forks": 1615,
           "desc": "将现实世界场景装进我的世界。这是一款能够将现实世界的地理数据转化为 Minecraft 游戏内地图的工具，用户仅需在交互式地图上选择区域，即可自动生成包含地形、街道、建筑和森林的游",
@@ -44885,9 +44885,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "rtk",
           "full_name": "rtk-ai/rtk",
-          "stars": 90004,
-          "starText": "90.0k",
-          "forks": 5838,
+          "stars": 90114,
+          "starText": "90.1k",
+          "forks": 5851,
           "desc": "降低 Token 消耗的命令行工具。这是一款用于降低 AI 编程助手 Token 消耗的工具，通过压缩常见开发命令的输出、合并重复日志、删除代码注释和多余空行等方式，可将 Toke",
           "image": "https://img.hellogithub.com/i/IyYDpdOuQ0xJBmo_1774275628.png"
         }
@@ -44899,18 +44899,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "cmux",
           "full_name": "manaflow-ai/cmux",
-          "stars": 29198,
+          "stars": 29213,
           "starText": "29.2k",
-          "forks": 2741,
+          "forks": 2746,
           "desc": "为 AI 编程而生的 macOS 终端。这是一款基于 Ghostty 构建的 macOS 终端应用，专为同时跑多个 AI 编程会话而设计。当 AI 完成任务等待输入时，通知提醒环能",
           "image": "https://img.hellogithub.com/i/R0gO34VYEClm6FH_1774444335.png"
         },
         {
           "name": "textream",
           "full_name": "f/textream",
-          "stars": 4552,
+          "stars": 4554,
           "starText": "4.6k",
-          "forks": 339,
+          "forks": 341,
           "desc": "免费开源的 macOS 提词器。这是一款免费开源的 macOS 提词器，无需注册、可离线使用、自由调整位置，提供逐词跟踪、自动滚动和声控三种模式，适用于直播、主持、播客等场景。",
           "image": "https://img.hellogithub.com/i/BWuS1sh2HZemUNq_1774526032.gif"
         }
@@ -44922,7 +44922,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "context-hub",
           "full_name": "andrewyng/context-hub",
-          "stars": 14011,
+          "stars": 14010,
           "starText": "14.0k",
           "forks": 1199,
           "desc": "减少 AI 编码幻觉的专属知识库。该项目是专为 Claude Code 等 AI 编程工具，提供由社区精心整理、版本化的 API 文档知识库，支持按需检索、本地标注和反馈循环等功能",
@@ -44931,7 +44931,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "FireRed-OpenStoryline",
           "full_name": "FireRedTeam/FireRed-OpenStoryline",
-          "stars": 3826,
+          "stars": 3830,
           "starText": "3.8k",
           "forks": 454,
           "desc": "AI 驱动的对话式视频创作智能体。这是一款基于 LLM/VLM 构建的自动化视频创作智能体。用户可通过自然语言描述意图，系统会自动完成素材收集、剪辑、构建故事线、配音和配乐，支持对",
@@ -44940,25 +44940,25 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "gstack",
           "full_name": "garrytan/gstack",
-          "stars": 144199,
-          "starText": "144.2k",
-          "forks": 21410,
+          "stars": 144387,
+          "starText": "144.4k",
+          "forks": 21434,
           "desc": "让 AI 编程助手变身虚拟开发团队。这是一组提升 AI 编程助手开发能力的 Skills 集合，能够让 AI 模拟 YC 合伙人的提问方式，以及 CEO、架构师、设计师和测试等角色",
           "image": "https://img.hellogithub.com/i/1G23r4N0oMAiknb_1774271920.png"
         },
         {
           "name": "harness-sdk",
           "full_name": "strands-agents/harness-sdk",
-          "stars": 9490,
+          "stars": 9502,
           "starText": "9.5k",
-          "forks": 1657,
+          "forks": 1665,
           "desc": "快速构建生产级智能体的 Python 框架。这是一个开发智能体 AI 应用的 Python 框架，可通过简单的代码实现从模型能力、工具调用到自主工作流的构建，支持多种模型、Agen",
           "image": "https://img.hellogithub.com/i/AwlF93QbNS7my05_1774434095.png"
         },
         {
           "name": "page-agent",
           "full_name": "alibaba/page-agent",
-          "stars": 29792,
+          "stars": 29795,
           "starText": "29.8k",
           "forks": 2640,
           "desc": "你网站里的 AI 操作员。这是一个页面内嵌式 GUI Agent，专为网站开发者设计。与传统的浏览器自动化工具不同，它需要通过代码集成到网站中，集成后用户即可通过自然语言与页面进行",
@@ -44972,16 +44972,16 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "browser",
           "full_name": "lightpanda-io/browser",
-          "stars": 43264,
+          "stars": 43335,
           "starText": "43.3k",
-          "forks": 2204,
+          "forks": 2215,
           "desc": "启动速度极快的无头浏览器。这是一款完全用 Zig 语言从零开发的无头浏览器，启动比 Chrome 快 11 倍、内存占用低 9 倍，支持 JavaScript 和 Web API，",
           "image": "https://img.hellogithub.com/i/UIkeHwcDoOP0bFC_1774512957.png"
         },
         {
           "name": "claude-hud",
           "full_name": "jarrodwatts/claude-hud",
-          "stars": 29398,
+          "stars": 29399,
           "starText": "29.4k",
           "forks": 1363,
           "desc": "实时显示 Claude Code 执行状态的插件。这是一个 Claude Code 插件，可实时显示 Claude Code 在做什么、上下文使用情况、运行的子智能体、工具调用和任",
@@ -44990,9 +44990,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "geo-seo-claude",
           "full_name": "zubair-trabzada/geo-seo-claude",
-          "stars": 12334,
-          "starText": "12.3k",
-          "forks": 1823,
+          "stars": 12357,
+          "starText": "12.4k",
+          "forks": 1828,
           "desc": "Claude Code 的 GEO 优化技能插件。这是一个 Claude Code 技能插件，以 GEO 优先、SEO 辅助的理念，通过 11 个 skills 和 5 个子智能体",
           "image": "https://img.hellogithub.com/i/t4PaUKlQ3rXzVkF_1774505929.png"
         },
@@ -45084,18 +45084,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "glow",
           "full_name": "charmbracelet/glow",
-          "stars": 28445,
+          "stars": 28449,
           "starText": "28.4k",
-          "forks": 860,
+          "forks": 861,
           "desc": "直接在命令行浏览 Markdown 的工具。该项目是基于 Go 开发的命令行 Markdown 阅读器，提供 TUI 和 CLI 两种使用方式，可以自动扫描当前目录读取本地文件和远",
           "image": "https://img.hellogithub.com/i/L0EPRc2myZ4zfgx_1777170909.gif"
         },
         {
           "name": "k0s",
           "full_name": "k0sproject/k0s",
-          "stars": 6644,
+          "stars": 6645,
           "starText": "6.6k",
-          "forks": 551,
+          "forks": 553,
           "desc": "轻量级、零依赖的 K8s 发行版。该项目是将集群所需的全部组件打包为单个可执行文件的 K8s 发行版，除内核外无宿主机依赖，最低 1 核 1GB 即可运行，支持云端、边缘计算和 I",
           "image": "https://img.hellogithub.com/i/p04TBjPFqtUzQLo_1777174172.gif"
         },
@@ -45125,7 +45125,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ACGTI",
           "full_name": "tianxingleo/ACGTI",
-          "stars": 1145,
+          "stars": 1147,
           "starText": "1.1k",
           "forks": 73,
           "desc": "二次元版 MBTI 测试网站。这是一个基于 MBTI 理论的二次元角色测试网站，通过 39 道情境题和 110 位热门动漫角色生成专属角色代码，支持四维倾向展示、导出结果海报和排行",
@@ -45152,9 +45152,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "pretext",
           "full_name": "chenglou/pretext",
-          "stars": 51197,
+          "stars": 51200,
           "starText": "51.2k",
-          "forks": 2754,
+          "forks": 2753,
           "desc": "绕过 DOM 的文字快速排版库。这是一款纯 TypeScript 写的文本测量与排版库，可在不依赖 DOM 的情况下，基于浏览器字体引擎精确计算文本的排版尺寸，不触发 DOM 重排",
           "image": "https://img.hellogithub.com/i/ZlHKsamOr40iCGf_1777117063.gif"
         }
@@ -45166,7 +45166,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "MicYou",
           "full_name": "MicYou-Dev/MicYou",
-          "stars": 4740,
+          "stars": 4746,
           "starText": "4.7k",
           "forks": 247,
           "desc": "把 Android 手机变成无线麦克风。这是一款将 Android 手机变成电脑麦克风的跨平台工具，支持 Wi-Fi、USB 和蓝牙连接，可在 Windows、Linux、macO",
@@ -45191,7 +45191,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "pdm-project/pdm",
           "stars": 8752,
           "starText": "8.8k",
-          "forks": 554,
+          "forks": 553,
           "desc": "像 pnpm 一样管理 Python 依赖。该项目是遵循 PEP 517/582/621 等标准的包与依赖管理工具，拥有灵活的插件系统、自动安装 Python 版本等功能，以及类似",
           "image": "https://img.hellogithub.com/i/y2lTpUMZdFKamNt_1777175305.gif"
         },
@@ -45221,9 +45221,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "cc-switch",
           "full_name": "farion1231/cc-switch",
-          "stars": 161548,
-          "starText": "161.5k",
-          "forks": 10501,
+          "stars": 161847,
+          "starText": "161.8k",
+          "forks": 10513,
           "desc": "一键切换 AI 渠道配置的工具。这是一款跨平台的 AI 编程助手增强工具，支持 Claude Code、Codex 和 Gemini CLI 等。它提供了一键切换 API 节点、自",
           "image": "https://img.hellogithub.com/i/7hEVCIazLXG5wSi_1777204251.png"
         },
@@ -45239,7 +45239,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "wsl-dashboard",
           "full_name": "owu/wsl-dashboard",
-          "stars": 4275,
+          "stars": 4282,
           "starText": "4.3k",
           "forks": 201,
           "desc": "轻量级的 WSL 实例管理面板。这是一款基于 Rust 和 Slint 开发的 Windows WSL 实例管理桌面应用，最小化到托盘仅占用约 10MB 内存。支持一键启动、停止、",
@@ -45253,27 +45253,27 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "andrej-karpathy-skills",
           "full_name": "multica-ai/andrej-karpathy-skills",
-          "stars": 241412,
-          "starText": "241.4k",
-          "forks": 24020,
+          "stars": 241577,
+          "starText": "241.6k",
+          "forks": 24041,
           "desc": "让 AI 编程助手少犯错的行为规范。该项目是受 Andrej Karpathy 对 LLM 编码陷阱观察的启发，提炼出编码前思考、简洁优先、精准修改、目标结果验证四条原则，并封装为",
           "image": ""
         },
         {
           "name": "caveman",
           "full_name": "JuliusBrussee/caveman",
-          "stars": 126915,
-          "starText": "126.9k",
-          "forks": 7428,
+          "stars": 127085,
+          "starText": "127.1k",
+          "forks": 7445,
           "desc": "让 AI 编程助手少说废话。这是一款让 AI 编程助手用原始人风格、极简文字回答用户问题的技能包，在保留技术准确性的前提下，可减少 75% 的输出 token。",
           "image": "https://img.hellogithub.com/i/MbG4Dz36WPOY5Q2_1777202377.png"
         },
         {
           "name": "graphify",
           "full_name": "Graphify-Labs/graphify",
-          "stars": 161376,
-          "starText": "161.4k",
-          "forks": 15575,
+          "stars": 161759,
+          "starText": "161.8k",
+          "forks": 15620,
           "desc": "把代码库变成知识图谱的技能包。该项目可以扫描代码仓库、Markdown、PDF、截图和音视频等文件，自动提取概念与关系，构建一个可查询的知识图谱。支持 Claude Code、Co",
           "image": ""
         },
@@ -45303,9 +45303,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "notchi",
           "full_name": "sk-ruban/notchi",
-          "stars": 1057,
+          "stars": 1056,
           "starText": "1.1k",
-          "forks": 86,
+          "forks": 87,
           "desc": "住在 MacBook 刘海里的 Claude Code 吉祥物。这是一款可实时显示 Claude Code 运行状态的 macOS 小工具，包括思考中、执行中、报错和完成等。它能根",
           "image": "https://img.hellogithub.com/i/cmJfr8ayITUqzCx_1777179008.gif"
         },
@@ -45314,7 +45314,7 @@ var LIVE_VOLUME_FULL = {
           "full_name": "kellyvv/PhoneClaw",
           "stars": 1307,
           "starText": "1.3k",
-          "forks": 174,
+          "forks": 176,
           "desc": "运行在 iPhone 上的本地 AI Agent。这是一个面向 iPhone 的手机端 AI Agent，使用 Gemma 4 LiteRT-LM 在移动设备端完成推理，不依赖云端",
           "image": "https://img.hellogithub.com/i/bElfuN5Y2VAhUT4_1777178162.jpg"
         }
@@ -45326,18 +45326,18 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "hermes-agent",
           "full_name": "NousResearch/hermes-agent",
-          "stars": 272985,
-          "starText": "273.0k",
-          "forks": 62553,
+          "stars": 273534,
+          "starText": "273.5k",
+          "forks": 62707,
           "desc": "越用越聪明的 AI 智能体。这是一款开源的自我进化型 AI Agent，能够与用户共同成长的个人 AI 助手。它内置学习循环机制，可根据过往任务经历自动创建和优化技能（Skills",
           "image": "https://img.hellogithub.com/i/NvLXxeO80ZrMBDE_1777119014.png"
         },
         {
           "name": "Horizon",
           "full_name": "Thysrael/Horizon",
-          "stars": 15944,
-          "starText": "15.9k",
-          "forks": 2331,
+          "stars": 15969,
+          "starText": "16.0k",
+          "forks": 2334,
           "desc": "你的专属 AI 新闻雷达工具。这是一款 AI 驱动的个人新闻聚合与简报生成工具，支持从 Hacker News、Reddit、RSS、Telegram、GitHub 等多渠道获取内",
           "image": "https://img.hellogithub.com/i/0KsTrgeJavXCqkU_1777132688.png"
         },
@@ -45376,9 +45376,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "claude-mem",
           "full_name": "thedotmack/claude-mem",
-          "stars": 123025,
-          "starText": "123.0k",
-          "forks": 10783,
+          "stars": 123141,
+          "starText": "123.1k",
+          "forks": 10804,
           "desc": "让 Claude Code 拥有长期记忆。这是一款为 Claude Code 打造的持久化记忆插件，能够自动记录编码过程中的关键信息，并在后续会话中自动注入相关上下文。它支持语义压",
           "image": "https://img.hellogithub.com/i/O3i72sMYKGNFvhj_1777213340.gif"
         },
@@ -45538,9 +45538,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "dolt",
           "full_name": "dolthub/dolt",
-          "stars": 25137,
+          "stars": 25146,
           "starText": "25.1k",
-          "forks": 941,
+          "forks": 942,
           "desc": "像 Git 一样管理数据的 SQL 数据库。这是一款兼容 MySQL 协议的 SQL 数据库，将 Git 的版本控制能力引入数据表管理，支持 branch、merge、push、p",
           "image": "https://img.hellogithub.com/i/uiSa5rCP6OtBDQx_1779546957.png"
         },
@@ -45556,9 +45556,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "witr",
           "full_name": "pranshuparmar/witr",
-          "stars": 23644,
-          "starText": "23.6k",
-          "forks": 832,
+          "stars": 23657,
+          "starText": "23.7k",
+          "forks": 836,
           "desc": "一条命令揭秘进程身世。这是一个用 Go 编写的命令行诊断工具，用于快速定位和分析正在运行的进程。它通过端口、服务名或 PID 映射进程信息，生成通俗易懂的进程因果链，直观展示进程的",
           "image": "https://img.hellogithub.com/i/BKe5VlAuzy98F4s_1779545073.png"
         }
@@ -45868,9 +45868,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "mbedtls",
           "full_name": "Mbed-TLS/mbedtls",
-          "stars": 7128,
+          "stars": 7125,
           "starText": "7.1k",
-          "forks": 3055,
+          "forks": 3058,
           "desc": "灵活易用的 TLS 库。该项目是用 C 语言编写的加密库，可用于实现加密原语、X.509 证书操作以及 SSL/TLS 和 DTLS 协议。它体积小巧、易于移植，并提供丰富的示例，",
           "image": ""
         }
@@ -45946,7 +45946,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "tinyauth",
           "full_name": "tinyauthapp/tinyauth",
-          "stars": 8602,
+          "stars": 8605,
           "starText": "8.6k",
           "forks": 307,
           "desc": "开源的零代码身份认证中间件。这是一个 Go 语言开发的极简认证中间件，可通过 Docker 快速部署。它能为任何 Web 应用或服务一键添加登录界面或 OAuth 登录（Googl",
@@ -45969,8 +45969,8 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "r2-web",
           "full_name": "vikiboss/r2-web",
-          "stars": 510,
-          "starText": "510",
+          "stars": 511,
+          "starText": "511",
           "forks": 110,
           "desc": "纯前端的在线文件管理平台。这是一款纯前端的 Cloudflare R2（云存储）文件管理器，打开网页输入 R2 凭证，就能直接管理桶里的文件。它内置图片、视频、音频和文本预览，支持",
           "image": "https://img.hellogithub.com/i/3BxyCn0gA4FmJdf_1782544710.png"
@@ -46033,9 +46033,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "black",
           "full_name": "psf/black",
-          "stars": 42304,
+          "stars": 42312,
           "starText": "42.3k",
-          "forks": 3152,
+          "forks": 3157,
           "desc": "省心的 Python 代码格式化工具。该项目是由 Python 软件基金会（PSF）官方维护的代码格式化工具。配置项少、结果可重现，只需一条命令，代码就会变成统一风格，彻底消除团队",
           "image": ""
         },
@@ -46051,9 +46051,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "Scrapling",
           "full_name": "D4Vinci/Scrapling",
-          "stars": 109531,
-          "starText": "109.5k",
-          "forks": 11552,
+          "stars": 109663,
+          "starText": "109.7k",
+          "forks": 11562,
           "desc": "自适应网页改版的 Python 爬虫框架。这是一款自适应的 Python 爬虫框架，解析器会学习网站结构变化，在页面改版后自动重新定位目标元素。内置开箱即用的抓取器，支持多会话并发",
           "image": "https://img.hellogithub.com/i/ohOCFixe6UTRau7_1782532765.png"
         },
@@ -46083,9 +46083,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "rerun",
           "full_name": "rerun-io/rerun",
-          "stars": 12003,
+          "stars": 12014,
           "starText": "12.0k",
-          "forks": 939,
+          "forks": 942,
           "desc": "物理 AI 的多模态数据可视化平台。这是一款专为机器人和物理 AI 场景打造的多模态数据可视化平台，支持图像、点云、时序数据、关节状态等随时间变化的传感器数据。它内置实时查看器支持",
           "image": "https://img.hellogithub.com/i/HdMNilXtThmrbwo_1782556185.png"
         },
@@ -46777,9 +46777,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "devpod",
           "full_name": "loft-sh/devpod",
-          "stars": 15370,
+          "stars": 15373,
           "starText": "15.4k",
-          "forks": 590,
+          "forks": 591,
           "desc": "开源的云开发环境。该项目是基于 DevContainer 标准的客户端开发环境工具，可在本地、K8s、远程机器或云服务器中创建一致的容器化开发环境。它支持 SSH、VSCode 和",
           "image": "https://img.hellogithub.com/i/Av37cUuC0Pf6ns9_1688346433.gif"
         },
@@ -47092,7 +47092,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "mhabit",
           "full_name": "FriesI23/mhabit",
-          "stars": 1755,
+          "stars": 1760,
           "starText": "1.8k",
           "forks": 104,
           "desc": "跨平台的习惯养成应用。这是一款用于培养和跟踪个人习惯的应用，通过每日打卡帮助用户更高效地养成习惯。它不只统计连续打卡天数，还提供成长曲线量化长期坚持情况，支持 WebDAV 多端同",
@@ -47140,9 +47140,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "QuickLook",
           "full_name": "QL-Win/QuickLook",
-          "stars": 26313,
+          "stars": 26340,
           "starText": "26.3k",
-          "forks": 1400,
+          "forks": 1401,
           "desc": "Windows 的空格键快速预览工具。这是一款 Windows 文件预览工具，提供类似 macOS 快速预览文件的功能，支持图片、视频、文档、代码、压缩包和 3D 模型等 100 ",
           "image": "https://img.hellogithub.com/i/9aZdeNXhmQ2lFRG_1790262469.png"
         },
@@ -47163,9 +47163,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "flameshot",
           "full_name": "flameshot-org/flameshot",
-          "stars": 31915,
+          "stars": 31922,
           "starText": "31.9k",
-          "forks": 2178,
+          "forks": 2179,
           "desc": "开源的跨平台截图工具。这是一款基于 C++ 和 Qt 开发的截图工具，可在截图上直接添加箭头、文字、形状和马赛克，支持延时截图、复制到剪贴板、上传到 Imgur 等功能，适用于 W",
           "image": "https://img.hellogithub.com/i/GIcpnBEVdJ3Y1WC_1790239592.gif"
         }
@@ -47204,9 +47204,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "PMail",
           "full_name": "Jinnrry/PMail",
-          "stars": 2496,
+          "stars": 2497,
           "starText": "2.5k",
-          "forks": 283,
+          "forks": 282,
           "desc": "一分钟搭建个人域名邮箱。该项目是用 Go 编写的个人邮件服务器，仅需一台服务器和域名，就能部署自己的域名邮箱。它开箱即用、体积小、占用资源少，内置邮件收发服务和 Web 管理界面，",
           "image": "https://img.hellogithub.com/i/aiRBtPngAXWYylC_1790217775.gif"
         }
@@ -47277,7 +47277,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "flet",
           "full_name": "flet-dev/flet",
-          "stars": 17627,
+          "stars": 17629,
           "starText": "17.6k",
           "forks": 771,
           "desc": "用 Python 开发跨平台应用的框架。该项目是基于 Flutter 的 Python 应用开发框架，只用 Python 就能构建 Web、桌面和移动应用，支持 iOS、Andro",
@@ -47286,7 +47286,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "kr8s",
           "full_name": "kr8s-org/kr8s",
-          "stars": 1017,
+          "stars": 1018,
           "starText": "1.0k",
           "forks": 74,
           "desc": "用 Python 轻松操作 K8s。这是一个受 kubectl 启发的 K8s Python 客户端库，熟悉 kubectl 命令即可快速上手。它提供同步和异步 API，支持获取资",
@@ -47304,9 +47304,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "pywebview",
           "full_name": "r0x0r/pywebview",
-          "stars": 6204,
+          "stars": 6203,
           "starText": "6.2k",
-          "forks": 651,
+          "forks": 650,
           "desc": "用 Web 技术打造 Python 桌面应用。这是一个轻量级的 Python 原生 WebView 封装库，可用网页技术构建原生窗口，实现前端与 Python 双向通信。它复用系统",
           "image": "https://img.hellogithub.com/i/OvxWHnkaE4DAYjF_1790344814.png"
         }
@@ -47653,9 +47653,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "puter",
           "full_name": "HeyPuter/puter",
-          "stars": 44383,
+          "stars": 44390,
           "starText": "44.4k",
-          "forks": 4172,
+          "forks": 4171,
           "desc": "运行在浏览器里的云电脑。这是一个运行在浏览器里的桌面操作系统，把文件、应用和游戏集中在一处，随时随地访问。它内置记事本、录音机、电子表格、相机等应用，还为开发者提供 AI、云存储、",
           "image": "https://img.hellogithub.com/i/0PWlxcMzRZbXYJt_1792848620.png"
         },
@@ -47767,7 +47767,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "miniserve",
           "full_name": "svenstaro/miniserve",
-          "stars": 8244,
+          "stars": 8245,
           "starText": "8.2k",
           "forks": 433,
           "desc": "极简的共享文件 HTTP 服务器。这是一款用 Rust 编写的命令行工具，只需一个文件就能通过 HTTP 共享文件和目录。它支持用户名密码认证、文件上传、文件夹打包下载、按名称搜索",
@@ -48016,9 +48016,9 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "snow-shot",
           "full_name": "mg-chao/snow-shot",
-          "stars": 8814,
-          "starText": "8.8k",
-          "forks": 596,
+          "stars": 8859,
+          "starText": "8.9k",
+          "forks": 599,
           "desc": "免费开源的截图和录屏工具。这是一款适用于 Windows 和 macOS 系统的免费开源截图工具，提供区域截图、滚动长截图、标注、贴图和离线 OCR 文字识别等功能。它能够录屏并导",
           "image": "https://img.hellogithub.com/i/6TWI2JNhPGu4lYH_1795065452.png"
         }
@@ -48089,7 +48089,7 @@ var LIVE_VOLUME_FULL = {
         {
           "name": "ForesightJS",
           "full_name": "spaansba/ForesightJS",
-          "stars": 2069,
+          "stars": 2070,
           "starText": "2.1k",
           "forks": 44,
           "desc": "预测用户意图的网页预加载库。该项目能够根据鼠标移动的方向预测用户要点击哪个链接，在光标移到链接上之前就开始加载目标内容，同时支持键盘导航，在手机上则可在链接进入可视区域或用户刚触碰",
