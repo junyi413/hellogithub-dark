@@ -36,11 +36,18 @@ jobs:
       - name: 🔄 运行同步脚本
         run: node sync.js
 
+      - name: 🏷️ 更新 data-live.js 版本号（破浏览器缓存）
+        run: |
+          # 用本次同步的时间戳作为版本号，确保浏览器每次都拉取最新数据
+          STAMP=$(date -u +'%Y%m%d%H%M')
+          sed -i -E "s#data-live\.js\?v=[0-9a-zA-Z]+#data-live.js?v=${STAMP}#g" index.html
+          echo "data-live.js 版本号已更新为 ${STAMP}"
+
       - name: 📤 提交数据变更
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data-live.js assets/avatars/ || true
+          git add data-live.js assets/avatars/ index.html || true
           if git diff --cached --quiet; then
             echo "✅ 数据无变化，跳过提交"
           else
