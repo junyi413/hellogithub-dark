@@ -607,7 +607,9 @@
       const ext = t.closest('[data-external]');
       if (ext) {
         e.preventDefault();
-        showRedirect(ext.getAttribute('href'), ext.dataset.external);
+        // 兼容两类外链元素：<a href=... data-external=名称> 与 <div data-external=URL>（如文章卡片）
+        const url = ext.getAttribute('href') || ext.dataset.external;
+        showRedirect(url, ext.dataset.external);
         return;
       }
 
