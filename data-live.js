@@ -1,20 +1,20 @@
 /* ============================================================
  * data-live.js — 由 sync.js 自动生成，请勿手动修改
- * 同步时间：2026/12/28 00:31:14 (2026-12-28T00:31:14.848Z)
+ * 同步时间：2026/12/28 07:39:57 (2026-12-28T07:39:57.195Z)
  * 数据来源：https://api.hellogithub.com/v1
  * 项目：100 | 文章：20 | 月刊：129 期 / 129 期清单
  * ============================================================ */
-var LIVE_SYNC_TIME = "2026/12/28 00:31:14";
-var LIVE_SYNC_ISO = "2026-12-28T00:31:14.848Z";
-var LIVE_STATS = {"repoTotal":4607,"userTotal":72262};
+var LIVE_SYNC_TIME = "2026/12/28 07:39:57";
+var LIVE_SYNC_ISO = "2026-12-28T07:39:57.195Z";
+var LIVE_STATS = {"repoTotal":4607,"userTotal":72305};
 var LIVE_REPOS = [
   {
     "name": "LoongSage",
     "owner": "baidu-baige",
     "desc": "轻量易用的大模型强化学习框架",
     "lang": "Python",
-    "stars": 5185,
-    "starText": "5.2k",
+    "stars": 5307,
+    "starText": "5.3k",
     "forks": 22,
     "days": 30,
     "avatar": "🐍",
@@ -25,114 +25,12 @@ var LIVE_REPOS = [
     ]
   },
   {
-    "name": "babybuddy",
-    "owner": "babybuddy",
-    "desc": "开源的宝宝日常记录工具",
-    "lang": "Python",
-    "stars": 12,
-    "starText": "12",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🐍",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/60742776.png",
-    "color": "#3572A5",
-    "tags": [
-      "Python"
-    ],
-    "avatarLocal": "assets/avatars/babybuddy_babybuddy.png"
-  },
-  {
-    "name": "PecoFence",
-    "owner": "DayuanJiang",
-    "desc": "开源的 Windows 桌面整理工具",
-    "lang": "Rust",
-    "stars": 11,
-    "starText": "11",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🦀",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/34411969.png",
-    "color": "#dea584",
-    "tags": [
-      "Rust"
-    ],
-    "avatarLocal": "assets/avatars/DayuanJiang_PecoFence.png"
-  },
-  {
-    "name": "BongoCat",
-    "owner": "vladelaina",
-    "desc": "会跟着你敲键盘的桌面宠物",
-    "lang": "C",
-    "stars": 10,
-    "starText": "10",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🔧",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/182907634.jpeg",
-    "color": "#555555",
-    "tags": [
-      "C"
-    ],
-    "avatarLocal": "assets/avatars/vladelaina_BongoCat.jpeg"
-  },
-  {
-    "name": "sculta",
-    "owner": "wrong-nebula",
-    "desc": "面向 AI 智能体的 3D 建模引擎",
-    "lang": "Rust",
-    "stars": 9,
-    "starText": "9",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🦀",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/263823322.png",
-    "color": "#dea584",
-    "tags": [
-      "Rust"
-    ],
-    "avatarLocal": "assets/avatars/wrong-nebula_sculta.png"
-  },
-  {
-    "name": "kestray",
-    "owner": "Ciao1019",
-    "desc": "一句话找到本地文件的搜索工具",
-    "lang": "Go",
-    "stars": 9,
-    "starText": "9",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🐹",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/71380295.png",
-    "color": "#00ADD8",
-    "tags": [
-      "Go"
-    ],
-    "avatarLocal": "assets/avatars/Ciao1019_kestray.png"
-  },
-  {
-    "name": "tailremote",
-    "owner": "LewisOrton",
-    "desc": "无需客户端的跨平台远程桌面工具",
-    "lang": "C",
-    "stars": 9,
-    "starText": "9",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🔧",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/9100561.jpeg",
-    "color": "#555555",
-    "tags": [
-      "C"
-    ],
-    "avatarLocal": "assets/avatars/LewisOrton_tailremote.jpeg"
-  },
-  {
     "name": "ohmwork",
     "owner": "linjiejim",
     "desc": "动手学电子电路的交互课程",
     "lang": "TypeScript",
-    "stars": 9,
-    "starText": "9",
+    "stars": 188,
+    "starText": "188",
     "forks": 0,
     "days": 0,
     "avatar": "🔷",
@@ -140,169 +38,47 @@ var LIVE_REPOS = [
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/linjiejim_ohmwork.jpeg"
+    ]
   },
   {
-    "name": "humanizer",
-    "owner": "blader",
-    "desc": "去除英文写作 AI 味的技能",
-    "lang": "Python",
-    "stars": 8,
-    "starText": "8",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🐍",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/1672.jpeg",
-    "color": "#3572A5",
-    "tags": [
-      "Python"
-    ],
-    "avatarLocal": "assets/avatars/blader_humanizer.jpeg"
-  },
-  {
-    "name": "spaceship",
-    "owner": "chuanqisun",
-    "desc": "探索与 AI 交互方式的原型",
-    "lang": "HTML",
-    "stars": 8,
-    "starText": "8",
-    "forks": 0,
-    "days": 0,
-    "avatar": "📄",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/1895289.png",
-    "color": "#e34c26",
-    "tags": [
-      "HTML"
-    ],
-    "avatarLocal": "assets/avatars/chuanqisun_spaceship.png"
-  },
-  {
-    "name": "wasmdroid",
-    "owner": "Aditya1404Sal",
-    "desc": "在浏览器中运行 Android 系统",
+    "name": "kestray",
+    "owner": "Ciao1019",
+    "desc": "一句话找到本地文件的搜索工具",
     "lang": "Go",
-    "stars": 7,
-    "starText": "7",
-    "forks": 0,
+    "stars": 169,
+    "starText": "169",
+    "forks": 1,
     "days": 0,
     "avatar": "🐹",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/91340059.jpeg",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/71380295.png",
     "color": "#00ADD8",
     "tags": [
       "Go"
-    ],
-    "avatarLocal": "assets/avatars/Aditya1404Sal_wasmdroid.jpeg"
+    ]
   },
   {
-    "name": "Terrain3D",
-    "owner": "TokisanGames",
-    "desc": "Godot 的地形编辑插件",
-    "lang": "C++",
-    "stars": 7,
-    "starText": "7",
+    "name": "tailremote",
+    "owner": "LewisOrton",
+    "desc": "无需客户端的跨平台远程桌面工具",
+    "lang": "C",
+    "stars": 204,
+    "starText": "204",
     "forks": 0,
     "days": 0,
-    "avatar": "⚙️",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/632766.png",
-    "color": "#f34b7d",
+    "avatar": "🔧",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/9100561.jpeg",
+    "color": "#555555",
     "tags": [
-      "C++"
-    ],
-    "avatarLocal": "assets/avatars/TokisanGames_Terrain3D.png"
-  },
-  {
-    "name": "OpenFlare",
-    "owner": "Rain-kl",
-    "desc": "极简轻量的 CDN 平台",
-    "lang": "Go",
-    "stars": 7,
-    "starText": "7",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🐹",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/63696351.jpeg",
-    "color": "#00ADD8",
-    "tags": [
-      "Go"
-    ],
-    "avatarLocal": "assets/avatars/Rain-kl_OpenFlare.jpeg"
-  },
-  {
-    "name": "LAN-Orangutan",
-    "owner": "291-Group",
-    "desc": "可自托管的局域网设备发现工具",
-    "lang": "Go",
-    "stars": 7,
-    "starText": "7",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🐹",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/236867392.png",
-    "color": "#00ADD8",
-    "tags": [
-      "Go"
-    ],
-    "avatarLocal": "assets/avatars/291-Group_LAN-Orangutan.png"
-  },
-  {
-    "name": "zx-study",
-    "owner": "132465798a",
-    "desc": "小学全科学习平台",
-    "lang": "TypeScript",
-    "stars": 6,
-    "starText": "6",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🔷",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/121771880.png",
-    "color": "#2b7489",
-    "tags": [
-      "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/132465798a_zx-study.png"
-  },
-  {
-    "name": "bambuddy",
-    "owner": "maziggy",
-    "desc": "拓竹 3D 打印机管理面板",
-    "lang": "Python",
-    "stars": 6,
-    "starText": "6",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🐍",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/17797632.png",
-    "color": "#3572A5",
-    "tags": [
-      "Python"
-    ],
-    "avatarLocal": "assets/avatars/maziggy_bambuddy.png"
-  },
-  {
-    "name": "NOCA",
-    "owner": "NVIDIA",
-    "desc": "英伟达开源的电脑操作智能体",
-    "lang": "Python",
-    "stars": 6,
-    "starText": "6",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🐍",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/1728152.png",
-    "color": "#3572A5",
-    "tags": [
-      "Python"
-    ],
-    "avatarLocal": "assets/avatars/NVIDIA_NOCA.png"
+      "C"
+    ]
   },
   {
     "name": "Wireless-Device-Battery-Monitor",
     "owner": "krisgfx9",
     "desc": "在任务栏显示无线外设电量",
     "lang": "C++",
-    "stars": 6,
-    "starText": "6",
+    "stars": 130,
+    "starText": "130",
     "forks": 0,
     "days": 0,
     "avatar": "⚙️",
@@ -310,169 +86,47 @@ var LIVE_REPOS = [
     "color": "#f34b7d",
     "tags": [
       "C++"
-    ],
-    "avatarLocal": "assets/avatars/krisgfx9_Wireless-Device-Battery-Monitor.jpeg"
+    ]
   },
   {
-    "name": "paperscroll",
-    "owner": "yanggoumao2",
-    "desc": "像刷短视频一样刷论文",
-    "lang": "Python",
-    "stars": 6,
-    "starText": "6",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🐍",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/149586538.jpeg",
-    "color": "#3572A5",
-    "tags": [
-      "Python"
-    ],
-    "avatarLocal": "assets/avatars/yanggoumao2_paperscroll.jpeg"
-  },
-  {
-    "name": "GSAP",
-    "owner": "greensock",
-    "desc": "零依赖的 JavaScript 动画库",
-    "lang": "JavaScript",
-    "stars": 6,
-    "starText": "6",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🟨",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/2386673.png",
-    "color": "#f1e05a",
-    "tags": [
-      "JavaScript"
-    ],
-    "avatarLocal": "assets/avatars/greensock_GSAP.png"
-  },
-  {
-    "name": "dsh-Go",
-    "owner": "ccch1mneyyy",
-    "desc": "把 AI 编程助手装进口袋",
-    "lang": "Dart",
-    "stars": 6,
-    "starText": "6",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🎯",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/268149062.jpeg",
-    "color": "#00B4AB",
-    "tags": [
-      "Dart"
-    ],
-    "avatarLocal": "assets/avatars/ccch1mneyyy_dsh-Go.jpeg"
-  },
-  {
-    "name": "Pagekin",
-    "owner": "EthanYoQ",
-    "desc": "开源的 AI 小说写作软件",
+    "name": "unkernel",
+    "owner": "pithings",
+    "desc": "在浏览器里运行真正的 Linux",
     "lang": "TypeScript",
-    "stars": 5,
-    "starText": "5",
-    "forks": 0,
+    "stars": 83,
+    "starText": "83",
+    "forks": 1,
     "days": 0,
     "avatar": "🔷",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/257484394.jpeg",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/263128954.png",
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/EthanYoQ_Pagekin.jpeg"
+    ]
   },
   {
-    "name": "career-ops",
-    "owner": "career-ops-hq",
-    "desc": "开源的 AI 求职助手",
-    "lang": "JavaScript",
-    "stars": 5,
-    "starText": "5",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🟨",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/323287742.png",
-    "color": "#f1e05a",
-    "tags": [
-      "JavaScript"
-    ],
-    "avatarLocal": "assets/avatars/career-ops-hq_career-ops.png"
-  },
-  {
-    "name": "Arke",
-    "owner": "Koimsurai",
-    "desc": "流畅不卡的 Windows 文件管理器",
-    "lang": "Rust",
-    "stars": 5,
-    "starText": "5",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🦀",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/132542914.png",
-    "color": "#dea584",
-    "tags": [
-      "Rust"
-    ],
-    "avatarLocal": "assets/avatars/Koimsurai_Arke.png"
-  },
-  {
-    "name": "Toonflow-app",
-    "owner": "HBAI-Ltd",
-    "desc": "开源的 AI 短剧创作平台",
+    "name": "zx-study",
+    "owner": "132465798a",
+    "desc": "小学全科学习平台",
     "lang": "TypeScript",
-    "stars": 5,
-    "starText": "5",
+    "stars": 229,
+    "starText": "229",
     "forks": 0,
     "days": 0,
     "avatar": "🔷",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/257465404.png",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/121771880.png",
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/HBAI-Ltd_Toonflow-app.png"
-  },
-  {
-    "name": "unslop",
-    "owner": "heydamir",
-    "desc": "去除界面 AI 味的设计技能",
-    "lang": "JavaScript",
-    "stars": 4,
-    "starText": "4",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🟨",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/97800728.jpeg",
-    "color": "#f1e05a",
-    "tags": [
-      "JavaScript"
-    ],
-    "avatarLocal": "assets/avatars/heydamir_unslop.jpeg"
-  },
-  {
-    "name": "cinetic",
-    "owner": "Leonxlnx",
-    "desc": "让 AI 编程助手制作产品宣传片",
-    "lang": "TypeScript",
-    "stars": 4,
-    "starText": "4",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🔷",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/219127460.jpeg",
-    "color": "#2b7489",
-    "tags": [
-      "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/Leonxlnx_cinetic.jpeg"
+    ]
   },
   {
     "name": "libredesk",
     "owner": "abhinavxd",
     "desc": "可自托管的开源客服系统",
     "lang": "Go",
-    "stars": 4,
-    "starText": "4",
+    "stars": 92,
+    "starText": "92",
     "forks": 0,
     "days": 0,
     "avatar": "🐹",
@@ -480,101 +134,63 @@ var LIVE_REPOS = [
     "color": "#00ADD8",
     "tags": [
       "Go"
-    ],
-    "avatarLocal": "assets/avatars/abhinavxd_libredesk.jpeg"
+    ]
   },
   {
-    "name": "agency-agents",
-    "owner": "msitarzewski",
-    "desc": "开源的 AI 专家角色库",
-    "lang": "Shell",
-    "stars": 4,
-    "starText": "4",
+    "name": "dsh-Go",
+    "owner": "ccch1mneyyy",
+    "desc": "把 AI 编程助手装进口袋",
+    "lang": "Dart",
+    "stars": 115,
+    "starText": "115",
     "forks": 0,
     "days": 0,
-    "avatar": "🐚",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/1972242.jpeg",
-    "color": "#89e051",
+    "avatar": "🎯",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/268149062.jpeg",
+    "color": "#00B4AB",
     "tags": [
-      "Shell"
-    ],
-    "avatarLocal": "assets/avatars/msitarzewski_agency-agents.jpeg"
+      "Dart"
+    ]
   },
   {
-    "name": "status-trio",
-    "owner": "lingyired",
-    "desc": "三合一的 macOS 状态图标",
-    "lang": "Swift",
-    "stars": 4,
-    "starText": "4",
+    "name": "unslop",
+    "owner": "heydamir",
+    "desc": "去除界面 AI 味的设计技能",
+    "lang": "JavaScript",
+    "stars": 148,
+    "starText": "148",
     "forks": 0,
     "days": 0,
-    "avatar": "🕊️",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/804785.jpeg",
-    "color": "#ffac45",
+    "avatar": "🟨",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/97800728.jpeg",
+    "color": "#f1e05a",
     "tags": [
-      "Swift"
-    ],
-    "avatarLocal": "assets/avatars/lingyired_status-trio.jpeg"
+      "JavaScript"
+    ]
   },
   {
-    "name": "mobile-agent-testers",
-    "owner": "pierridotite",
-    "desc": "让 AI 像新用户一样测试手机应用",
+    "name": "paperscroll",
+    "owner": "yanggoumao2",
+    "desc": "像刷短视频一样刷论文",
     "lang": "Python",
-    "stars": 4,
-    "starText": "4",
+    "stars": 123,
+    "starText": "123",
     "forks": 0,
     "days": 0,
     "avatar": "🐍",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/132000863.jpeg",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/149586538.jpeg",
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/pierridotite_mobile-agent-testers.jpeg"
-  },
-  {
-    "name": "palmier-pro",
-    "owner": "palmier-io",
-    "desc": "为 AI 打造的 macOS 视频编辑器",
-    "lang": "Swift",
-    "stars": 4,
-    "starText": "4",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🕊️",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/173962009.png",
-    "color": "#ffac45",
-    "tags": [
-      "Swift"
-    ],
-    "avatarLocal": "assets/avatars/palmier-io_palmier-pro.png"
-  },
-  {
-    "name": "macshot",
-    "owner": "sw33tLie",
-    "desc": "功能丰富的 macOS 截图录屏工具",
-    "lang": "Swift",
-    "stars": 4,
-    "starText": "4",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🕊️",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/47645560.jpeg",
-    "color": "#ffac45",
-    "tags": [
-      "Swift"
-    ],
-    "avatarLocal": "assets/avatars/sw33tLie_macshot.jpeg"
+    ]
   },
   {
     "name": "img2threejs",
     "owner": "img2threejs",
     "desc": "用一张图片生成 Three.js 模型",
     "lang": "Python",
-    "stars": 4,
-    "starText": "4",
+    "stars": 113,
+    "starText": "113",
     "forks": 0,
     "days": 0,
     "avatar": "🐍",
@@ -582,84 +198,15 @@ var LIVE_REPOS = [
     "color": "#3572A5",
     "tags": [
       "Python"
-    ],
-    "avatarLocal": "assets/avatars/img2threejs_img2threejs.png"
-  },
-  {
-    "name": "iosbackup",
-    "owner": "razeencheng",
-    "desc": "自动备份你的 iPhone 和 iPad",
-    "lang": "Go",
-    "stars": 4,
-    "starText": "4",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🐹",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/16044915.png",
-    "color": "#00ADD8",
-    "tags": [
-      "Go"
-    ],
-    "avatarLocal": "assets/avatars/razeencheng_iosbackup.png"
-  },
-  {
-    "name": "bento",
-    "owner": "nyblnet",
-    "desc": "单文件即用的 PPT 制作工具",
-    "lang": "TypeScript",
-    "stars": 4,
-    "starText": "4",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🔷",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/306268465.png",
-    "color": "#2b7489",
-    "tags": [
-      "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/nyblnet_bento.png"
-  },
-  {
-    "name": "Mochy-Music",
-    "owner": "realidkroo",
-    "desc": "优雅的 Android 音乐播放器",
-    "lang": "Kotlin",
-    "stars": 3,
-    "starText": "3",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🅺",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/123474119.png",
-    "color": "#F18E33",
-    "tags": [
-      "Kotlin"
-    ],
-    "avatarLocal": "assets/avatars/realidkroo_Mochy-Music.png"
-  },
-  {
-    "name": "GNM",
-    "owner": "google",
-    "desc": "谷歌开源的参数化人体模型",
-    "lang": "Python",
-    "stars": 3,
-    "starText": "3",
-    "forks": 0,
-    "days": 0,
-    "avatar": "🐍",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/1342004.png",
-    "color": "#3572A5",
-    "tags": [
-      "Python"
-    ],
-    "avatarLocal": "assets/avatars/google_GNM.png"
+    ]
   },
   {
     "name": "phonebox",
     "owner": "ersinkoc",
     "desc": "把旧手机变成电脑的控制面板",
     "lang": "JavaScript",
-    "stars": 3,
-    "starText": "3",
+    "stars": 87,
+    "starText": "87",
     "forks": 0,
     "days": 0,
     "avatar": "🟨",
@@ -667,33 +214,447 @@ var LIVE_REPOS = [
     "color": "#f1e05a",
     "tags": [
       "JavaScript"
-    ],
-    "avatarLocal": "assets/avatars/ersinkoc_phonebox.jpeg"
+    ]
   },
   {
-    "name": "unkernel",
-    "owner": "pithings",
-    "desc": "在浏览器里运行真正的 Linux",
+    "name": "cinetic",
+    "owner": "Leonxlnx",
+    "desc": "让 AI 编程助手制作产品宣传片",
     "lang": "TypeScript",
-    "stars": 3,
-    "starText": "3",
+    "stars": 77,
+    "starText": "77",
     "forks": 0,
     "days": 0,
     "avatar": "🔷",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/263128954.png",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/219127460.jpeg",
     "color": "#2b7489",
     "tags": [
       "TypeScript"
-    ],
-    "avatarLocal": "assets/avatars/pithings_unkernel.png"
+    ]
+  },
+  {
+    "name": "PecoFence",
+    "owner": "DayuanJiang",
+    "desc": "开源的 Windows 桌面整理工具",
+    "lang": "Rust",
+    "stars": 201,
+    "starText": "201",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🦀",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/34411969.png",
+    "color": "#dea584",
+    "tags": [
+      "Rust"
+    ]
+  },
+  {
+    "name": "Terrain3D",
+    "owner": "TokisanGames",
+    "desc": "Godot 的地形编辑插件",
+    "lang": "C++",
+    "stars": 84,
+    "starText": "84",
+    "forks": 0,
+    "days": 0,
+    "avatar": "⚙️",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/632766.png",
+    "color": "#f34b7d",
+    "tags": [
+      "C++"
+    ]
+  },
+  {
+    "name": "LAN-Orangutan",
+    "owner": "291-Group",
+    "desc": "可自托管的局域网设备发现工具",
+    "lang": "Go",
+    "stars": 78,
+    "starText": "78",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🐹",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/236867392.png",
+    "color": "#00ADD8",
+    "tags": [
+      "Go"
+    ]
+  },
+  {
+    "name": "macshot",
+    "owner": "sw33tLie",
+    "desc": "功能丰富的 macOS 截图录屏工具",
+    "lang": "Swift",
+    "stars": 46,
+    "starText": "46",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🕊️",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/47645560.jpeg",
+    "color": "#ffac45",
+    "tags": [
+      "Swift"
+    ]
+  },
+  {
+    "name": "BongoCat",
+    "owner": "vladelaina",
+    "desc": "会跟着你敲键盘的桌面宠物",
+    "lang": "C",
+    "stars": 134,
+    "starText": "134",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🔧",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/182907634.jpeg",
+    "color": "#555555",
+    "tags": [
+      "C"
+    ]
+  },
+  {
+    "name": "agency-agents",
+    "owner": "msitarzewski",
+    "desc": "开源的 AI 专家角色库",
+    "lang": "Shell",
+    "stars": 116,
+    "starText": "116",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🐚",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/1972242.jpeg",
+    "color": "#89e051",
+    "tags": [
+      "Shell"
+    ]
+  },
+  {
+    "name": "sculta",
+    "owner": "wrong-nebula",
+    "desc": "面向 AI 智能体的 3D 建模引擎",
+    "lang": "Rust",
+    "stars": 115,
+    "starText": "115",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🦀",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/263823322.png",
+    "color": "#dea584",
+    "tags": [
+      "Rust"
+    ]
+  },
+  {
+    "name": "Arke",
+    "owner": "Koimsurai",
+    "desc": "流畅不卡的 Windows 文件管理器",
+    "lang": "Rust",
+    "stars": 103,
+    "starText": "103",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🦀",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/132542914.png",
+    "color": "#dea584",
+    "tags": [
+      "Rust"
+    ]
+  },
+  {
+    "name": "career-ops",
+    "owner": "career-ops-hq",
+    "desc": "开源的 AI 求职助手",
+    "lang": "JavaScript",
+    "stars": 99,
+    "starText": "99",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🟨",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/323287742.png",
+    "color": "#f1e05a",
+    "tags": [
+      "JavaScript"
+    ]
+  },
+  {
+    "name": "Toonflow-app",
+    "owner": "HBAI-Ltd",
+    "desc": "开源的 AI 短剧创作平台",
+    "lang": "TypeScript",
+    "stars": 89,
+    "starText": "89",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🔷",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/257465404.png",
+    "color": "#2b7489",
+    "tags": [
+      "TypeScript"
+    ]
+  },
+  {
+    "name": "OpenFlare",
+    "owner": "Rain-kl",
+    "desc": "极简轻量的 CDN 平台",
+    "lang": "Go",
+    "stars": 68,
+    "starText": "68",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🐹",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/63696351.jpeg",
+    "color": "#00ADD8",
+    "tags": [
+      "Go"
+    ]
+  },
+  {
+    "name": "GSAP",
+    "owner": "greensock",
+    "desc": "零依赖的 JavaScript 动画库",
+    "lang": "JavaScript",
+    "stars": 65,
+    "starText": "65",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🟨",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/2386673.png",
+    "color": "#f1e05a",
+    "tags": [
+      "JavaScript"
+    ]
+  },
+  {
+    "name": "palmier-pro",
+    "owner": "palmier-io",
+    "desc": "为 AI 打造的 macOS 视频编辑器",
+    "lang": "Swift",
+    "stars": 51,
+    "starText": "51",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🕊️",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/173962009.png",
+    "color": "#ffac45",
+    "tags": [
+      "Swift"
+    ]
+  },
+  {
+    "name": "mobile-agent-testers",
+    "owner": "pierridotite",
+    "desc": "让 AI 像新用户一样测试手机应用",
+    "lang": "Python",
+    "stars": 43,
+    "starText": "43",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🐍",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/132000863.jpeg",
+    "color": "#3572A5",
+    "tags": [
+      "Python"
+    ]
+  },
+  {
+    "name": "iosbackup",
+    "owner": "razeencheng",
+    "desc": "自动备份你的 iPhone 和 iPad",
+    "lang": "Go",
+    "stars": 30,
+    "starText": "30",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🐹",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/16044915.png",
+    "color": "#00ADD8",
+    "tags": [
+      "Go"
+    ]
+  },
+  {
+    "name": "babybuddy",
+    "owner": "babybuddy",
+    "desc": "开源的宝宝日常记录工具",
+    "lang": "Python",
+    "stars": 131,
+    "starText": "131",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🐍",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/60742776.png",
+    "color": "#3572A5",
+    "tags": [
+      "Python"
+    ]
+  },
+  {
+    "name": "Pagekin",
+    "owner": "EthanYoQ",
+    "desc": "开源的 AI 小说写作软件",
+    "lang": "TypeScript",
+    "stars": 106,
+    "starText": "106",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🔷",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/257484394.jpeg",
+    "color": "#2b7489",
+    "tags": [
+      "TypeScript"
+    ]
+  },
+  {
+    "name": "wasmdroid",
+    "owner": "Aditya1404Sal",
+    "desc": "在浏览器中运行 Android 系统",
+    "lang": "Go",
+    "stars": 102,
+    "starText": "102",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🐹",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/91340059.jpeg",
+    "color": "#00ADD8",
+    "tags": [
+      "Go"
+    ]
+  },
+  {
+    "name": "NOCA",
+    "owner": "NVIDIA",
+    "desc": "英伟达开源的电脑操作智能体",
+    "lang": "Python",
+    "stars": 96,
+    "starText": "96",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🐍",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/1728152.png",
+    "color": "#3572A5",
+    "tags": [
+      "Python"
+    ]
+  },
+  {
+    "name": "bambuddy",
+    "owner": "maziggy",
+    "desc": "拓竹 3D 打印机管理面板",
+    "lang": "Python",
+    "stars": 68,
+    "starText": "68",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🐍",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/17797632.png",
+    "color": "#3572A5",
+    "tags": [
+      "Python"
+    ]
+  },
+  {
+    "name": "Mochy-Music",
+    "owner": "realidkroo",
+    "desc": "优雅的 Android 音乐播放器",
+    "lang": "Kotlin",
+    "stars": 65,
+    "starText": "65",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🅺",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/123474119.png",
+    "color": "#F18E33",
+    "tags": [
+      "Kotlin"
+    ]
+  },
+  {
+    "name": "GNM",
+    "owner": "google",
+    "desc": "谷歌开源的参数化人体模型",
+    "lang": "Python",
+    "stars": 64,
+    "starText": "64",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🐍",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/1342004.png",
+    "color": "#3572A5",
+    "tags": [
+      "Python"
+    ]
+  },
+  {
+    "name": "spaceship",
+    "owner": "chuanqisun",
+    "desc": "探索与 AI 交互方式的原型",
+    "lang": "HTML",
+    "stars": 63,
+    "starText": "63",
+    "forks": 0,
+    "days": 0,
+    "avatar": "📄",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/1895289.png",
+    "color": "#e34c26",
+    "tags": [
+      "HTML"
+    ]
+  },
+  {
+    "name": "humanizer",
+    "owner": "blader",
+    "desc": "去除英文写作 AI 味的技能",
+    "lang": "Python",
+    "stars": 59,
+    "starText": "59",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🐍",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/1672.jpeg",
+    "color": "#3572A5",
+    "tags": [
+      "Python"
+    ]
+  },
+  {
+    "name": "bento",
+    "owner": "nyblnet",
+    "desc": "单文件即用的 PPT 制作工具",
+    "lang": "TypeScript",
+    "stars": 49,
+    "starText": "49",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🔷",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/306268465.png",
+    "color": "#2b7489",
+    "tags": [
+      "TypeScript"
+    ]
+  },
+  {
+    "name": "status-trio",
+    "owner": "lingyired",
+    "desc": "三合一的 macOS 状态图标",
+    "lang": "Swift",
+    "stars": 35,
+    "starText": "35",
+    "forks": 0,
+    "days": 0,
+    "avatar": "🕊️",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/804785.jpeg",
+    "color": "#ffac45",
+    "tags": [
+      "Swift"
+    ]
   },
   {
     "name": "OpenTabletDriver",
     "owner": "OpenTabletDriver",
     "desc": "开源的跨平台数位板驱动",
     "lang": "C#",
-    "stars": 3,
-    "starText": "3",
+    "stars": 29,
+    "starText": "29",
     "forks": 0,
     "days": 0,
     "avatar": "📦",
@@ -701,16 +662,15 @@ var LIVE_REPOS = [
     "color": "#178600",
     "tags": [
       "C#"
-    ],
-    "avatarLocal": "assets/avatars/OpenTabletDriver_OpenTabletDriver.png"
+    ]
   },
   {
     "name": "omalauncher",
     "owner": "SimonSchubert",
     "desc": "在安卓手机上运行 Arch Linux",
     "lang": "Kotlin",
-    "stars": 266,
-    "starText": "266",
+    "stars": 295,
+    "starText": "295",
     "forks": 0,
     "days": 1,
     "avatar": "🅺",
@@ -725,8 +685,8 @@ var LIVE_REPOS = [
     "owner": "setube",
     "desc": "GitHub 界面汉化与增强插件",
     "lang": "TypeScript",
-    "stars": 8135,
-    "starText": "8.1k",
+    "stars": 8193,
+    "starText": "8.2k",
     "forks": 9,
     "days": 30,
     "avatar": "🔷",
@@ -741,8 +701,8 @@ var LIVE_REPOS = [
     "owner": "t8y2",
     "desc": "集成 AI 助手的远程连接工具",
     "lang": "Go",
-    "stars": 6223,
-    "starText": "6.2k",
+    "stars": 6257,
+    "starText": "6.3k",
     "forks": 35,
     "days": 30,
     "avatar": "🐹",
@@ -757,8 +717,8 @@ var LIVE_REPOS = [
     "owner": "DozenTwelve",
     "desc": "把课本变成会讲解的互动网页",
     "lang": "JavaScript",
-    "stars": 6030,
-    "starText": "6.0k",
+    "stars": 6077,
+    "starText": "6.1k",
     "forks": 1,
     "days": 30,
     "avatar": "🟨",
@@ -769,11 +729,27 @@ var LIVE_REPOS = [
     ]
   },
   {
+    "name": "snow-shot",
+    "owner": "mg-chao",
+    "desc": "免费开源的截图和录屏工具",
+    "lang": "C++",
+    "stars": 4360,
+    "starText": "4.4k",
+    "forks": 5,
+    "days": 30,
+    "avatar": "⚙️",
+    "avatarUrl": "https://img.hellogithub.com/github_avatar/87016106.jpeg",
+    "color": "#f34b7d",
+    "tags": [
+      "C++"
+    ]
+  },
+  {
     "name": "ArcMD",
     "owner": "Ciao1019",
     "desc": "Arc 风格的 Markdown 编辑器",
     "lang": "Go",
-    "stars": 5115,
+    "stars": 5146,
     "starText": "5.1k",
     "forks": 12,
     "days": 30,
@@ -785,27 +761,11 @@ var LIVE_REPOS = [
     ]
   },
   {
-    "name": "snow-shot",
-    "owner": "mg-chao",
-    "desc": "免费开源的截图和录屏工具",
-    "lang": "C++",
-    "stars": 4311,
-    "starText": "4.3k",
-    "forks": 5,
-    "days": 30,
-    "avatar": "⚙️",
-    "avatarUrl": "https://img.hellogithub.com/github_avatar/87016106.jpeg",
-    "color": "#f34b7d",
-    "tags": [
-      "C++"
-    ]
-  },
-  {
     "name": "jiangshan-map",
     "owner": "DeanChensj",
     "desc": "可拖动时间轴的中国历史地图",
     "lang": "JavaScript",
-    "stars": 12585,
+    "stars": 12644,
     "starText": "12.6k",
     "forks": 10,
     "days": 49,
@@ -821,8 +781,8 @@ var LIVE_REPOS = [
     "owner": "Vincentwei1021",
     "desc": "让 AI 帮你做产品宣传片",
     "lang": "TypeScript",
-    "stars": 3929,
-    "starText": "3.9k",
+    "stars": 3955,
+    "starText": "4.0k",
     "forks": 3,
     "days": 30,
     "avatar": "🔷",
@@ -837,7 +797,7 @@ var LIVE_REPOS = [
     "owner": "KnifeLemon",
     "desc": "拖一下就能转换格式的工具",
     "lang": "C#",
-    "stars": 7854,
+    "stars": 7876,
     "starText": "7.9k",
     "forks": 10,
     "days": 60,
@@ -853,8 +813,8 @@ var LIVE_REPOS = [
     "owner": "eternity4719",
     "desc": "《高性价比人生指南》",
     "lang": "HTML",
-    "stars": 11428,
-    "starText": "11.4k",
+    "stars": 11467,
+    "starText": "11.5k",
     "forks": 7,
     "days": 60,
     "avatar": "📄",
@@ -869,8 +829,8 @@ var LIVE_REPOS = [
     "owner": "oinkvm",
     "desc": "一套键鼠操控多台 Mac 和 PC",
     "lang": "Rust",
-    "stars": 3344,
-    "starText": "3.3k",
+    "stars": 3375,
+    "starText": "3.4k",
     "forks": 3,
     "days": 30,
     "avatar": "🦀",
@@ -885,8 +845,8 @@ var LIVE_REPOS = [
     "owner": "thtbee",
     "desc": "安卓手机与电脑的互联工具",
     "lang": "Rust",
-    "stars": 3829,
-    "starText": "3.8k",
+    "stars": 3863,
+    "starText": "3.9k",
     "forks": 2,
     "days": 30,
     "avatar": "🦀",
@@ -901,8 +861,8 @@ var LIVE_REPOS = [
     "owner": "patch-gg",
     "desc": "用代码生成的像素游戏特效库",
     "lang": "JavaScript",
-    "stars": 2747,
-    "starText": "2.7k",
+    "stars": 2762,
+    "starText": "2.8k",
     "forks": 1,
     "days": 30,
     "avatar": "🟨",
@@ -917,7 +877,7 @@ var LIVE_REPOS = [
     "owner": "pengchujin",
     "desc": "给电视换上 Apple TV 风格的桌面",
     "lang": "Kotlin",
-    "stars": 8473,
+    "stars": 8500,
     "starText": "8.5k",
     "forks": 7,
     "days": 60,
@@ -933,7 +893,7 @@ var LIVE_REPOS = [
     "owner": "Oldcircle",
     "desc": "让 AI 看照片推断拍摄地点",
     "lang": "Python",
-    "stars": 3252,
+    "stars": 3285,
     "starText": "3.3k",
     "forks": 1,
     "days": 30,
@@ -949,7 +909,7 @@ var LIVE_REPOS = [
     "owner": "designfuchen",
     "desc": "一词一画的雅思背单词工具",
     "lang": "TypeScript",
-    "stars": 6169,
+    "stars": 6192,
     "starText": "6.2k",
     "forks": 4,
     "days": 60,
@@ -965,7 +925,7 @@ var LIVE_REPOS = [
     "owner": "shanliuling",
     "desc": "DSH 的 AI 绘图插件",
     "lang": "TypeScript",
-    "stars": 3927,
+    "stars": 3943,
     "starText": "3.9k",
     "forks": 2,
     "days": 36,
@@ -981,8 +941,8 @@ var LIVE_REPOS = [
     "owner": "Smart-Paocai",
     "desc": "开源的安卓刷机工具箱",
     "lang": "C#",
-    "stars": 3029,
-    "starText": "3.0k",
+    "stars": 3051,
+    "starText": "3.1k",
     "forks": 2,
     "days": 33,
     "avatar": "📦",
@@ -997,7 +957,7 @@ var LIVE_REPOS = [
     "owner": "DuarteSantos8",
     "desc": "数据由自己掌控的健身记录应用",
     "lang": "JavaScript",
-    "stars": 4334,
+    "stars": 4348,
     "starText": "4.3k",
     "forks": 3,
     "days": 60,
@@ -1013,7 +973,7 @@ var LIVE_REPOS = [
     "owner": "egoist",
     "desc": "纯 Go 的跨平台桌面开发框架",
     "lang": "Go",
-    "stars": 2614,
+    "stars": 2638,
     "starText": "2.6k",
     "forks": 2,
     "days": 30,
@@ -1029,7 +989,7 @@ var LIVE_REPOS = [
     "owner": "HeyPuter",
     "desc": "从零打造商业软件的开源替代品",
     "lang": "JavaScript",
-    "stars": 6752,
+    "stars": 6780,
     "starText": "6.8k",
     "forks": 2,
     "days": 60,
@@ -1045,8 +1005,8 @@ var LIVE_REPOS = [
     "owner": "Inginnng",
     "desc": "用截图告诉 AI 界面该怎么改",
     "lang": "C++",
-    "stars": 3245,
-    "starText": "3.2k",
+    "stars": 3253,
+    "starText": "3.3k",
     "forks": 1,
     "days": 60,
     "avatar": "⚙️",
@@ -1061,8 +1021,8 @@ var LIVE_REPOS = [
     "owner": "DhvanilPatel",
     "desc": "看一群光标重新绘制网页",
     "lang": "JavaScript",
-    "stars": 2034,
-    "starText": "2.0k",
+    "stars": 2057,
+    "starText": "2.1k",
     "forks": 1,
     "days": 30,
     "avatar": "🟨",
@@ -1077,7 +1037,7 @@ var LIVE_REPOS = [
     "owner": "kubai087",
     "desc": "用 AI 绘制整套的动态图标",
     "lang": "JavaScript",
-    "stars": 1811,
+    "stars": 1822,
     "starText": "1.8k",
     "forks": 0,
     "days": 30,
@@ -1093,7 +1053,7 @@ var LIVE_REPOS = [
     "owner": "jamesondh",
     "desc": "模拟人体发声的人声合成器",
     "lang": "Rust",
-    "stars": 2002,
+    "stars": 2021,
     "starText": "2.0k",
     "forks": 0,
     "days": 30,
@@ -1109,7 +1069,7 @@ var LIVE_REPOS = [
     "owner": "JustVugg",
     "desc": "无需显卡运行千亿参数模型",
     "lang": "C",
-    "stars": 4176,
+    "stars": 4189,
     "starText": "4.2k",
     "forks": 3,
     "days": 60,
@@ -1125,8 +1085,8 @@ var LIVE_REPOS = [
     "owner": "hanxi",
     "desc": "把家用打印机变成网络打印服务",
     "lang": "Go",
-    "stars": 2227,
-    "starText": "2.2k",
+    "stars": 2251,
+    "starText": "2.3k",
     "forks": 0,
     "days": 30,
     "avatar": "🐹",
@@ -1141,7 +1101,7 @@ var LIVE_REPOS = [
     "owner": "GoogleChrome",
     "desc": "让 AI 写出现代 Web 代码的技能包",
     "lang": "Other",
-    "stars": 2457,
+    "stars": 2473,
     "starText": "2.5k",
     "forks": 0,
     "days": 30,
@@ -1157,7 +1117,7 @@ var LIVE_REPOS = [
     "owner": "Gathin23",
     "desc": "让安卓电视清爽如 Apple TV",
     "lang": "Python",
-    "stars": 5324,
+    "stars": 5350,
     "starText": "5.3k",
     "forks": 2,
     "days": 62,
@@ -1173,7 +1133,7 @@ var LIVE_REPOS = [
     "owner": "Arjun-Ingole",
     "desc": "无需 U 盘安装双系统",
     "lang": "PowerShell",
-    "stars": 3112,
+    "stars": 3133,
     "starText": "3.1k",
     "forks": 0,
     "days": 30,
@@ -1189,8 +1149,8 @@ var LIVE_REPOS = [
     "owner": "Fei-Craft",
     "desc": "专为 DSH 设计的 AI 机器人团队",
     "lang": "JavaScript",
-    "stars": 2837,
-    "starText": "2.8k",
+    "stars": 2865,
+    "starText": "2.9k",
     "forks": 0,
     "days": 30,
     "avatar": "🟨",
@@ -1205,7 +1165,7 @@ var LIVE_REPOS = [
     "owner": "google-research",
     "desc": "谷歌开源的智能体自我进化框架",
     "lang": "Python",
-    "stars": 3525,
+    "stars": 3537,
     "starText": "3.5k",
     "forks": 2,
     "days": 60,
@@ -1221,7 +1181,7 @@ var LIVE_REPOS = [
     "owner": "davidmonterocrespo24",
     "desc": "浏览器里的开发板与电路模拟器",
     "lang": "TypeScript",
-    "stars": 1128,
+    "stars": 1135,
     "starText": "1.1k",
     "forks": 0,
     "days": 30,
@@ -1237,7 +1197,7 @@ var LIVE_REPOS = [
     "owner": "phone-harness",
     "desc": "让 AI 助手帮你操作手机的命令行工具",
     "lang": "Python",
-    "stars": 1408,
+    "stars": 1418,
     "starText": "1.4k",
     "forks": 0,
     "days": 30,
@@ -1253,7 +1213,7 @@ var LIVE_REPOS = [
     "owner": "yetone",
     "desc": "一键切换 AI 编程助手的模型",
     "lang": "Go",
-    "stars": 3054,
+    "stars": 3068,
     "starText": "3.1k",
     "forks": 4,
     "days": 60,
@@ -1269,7 +1229,7 @@ var LIVE_REPOS = [
     "owner": "vercel-labs",
     "desc": "让 AI 智能体操作桌面应用",
     "lang": "Rust",
-    "stars": 2593,
+    "stars": 2609,
     "starText": "2.6k",
     "forks": 0,
     "days": 30,
@@ -1285,7 +1245,7 @@ var LIVE_REPOS = [
     "owner": "pbakaus",
     "desc": "让 AI 设计的界面更有品味",
     "lang": "Rust",
-    "stars": 2687,
+    "stars": 2698,
     "starText": "2.7k",
     "forks": 2,
     "days": 60,
@@ -1301,7 +1261,7 @@ var LIVE_REPOS = [
     "owner": "amiaoapp",
     "desc": "极简的本地图片压缩工具",
     "lang": "TypeScript",
-    "stars": 2685,
+    "stars": 2695,
     "starText": "2.7k",
     "forks": 2,
     "days": 60,
@@ -1317,7 +1277,7 @@ var LIVE_REPOS = [
     "owner": "Donchitos",
     "desc": "用 Claude Code 组建游戏开发团队",
     "lang": "Shell",
-    "stars": 1782,
+    "stars": 1803,
     "starText": "1.8k",
     "forks": 0,
     "days": 30,
@@ -1333,7 +1293,7 @@ var LIVE_REPOS = [
     "owner": "Droid-Deck",
     "desc": "在安卓手机上玩 Steam 游戏",
     "lang": "Kotlin",
-    "stars": 3035,
+    "stars": 3043,
     "starText": "3.0k",
     "forks": 1,
     "days": 60,
@@ -1349,7 +1309,7 @@ var LIVE_REPOS = [
     "owner": "LNPANDY",
     "desc": "把 Switch 游戏装进 iPhone 的工具",
     "lang": "Swift",
-    "stars": 3710,
+    "stars": 3728,
     "starText": "3.7k",
     "forks": 0,
     "days": 46,
@@ -1365,7 +1325,7 @@ var LIVE_REPOS = [
     "owner": "wireshark",
     "desc": "跨平台的网络抓包分析工具",
     "lang": "C",
-    "stars": 1459,
+    "stars": 1465,
     "starText": "1.5k",
     "forks": 0,
     "days": 30,
@@ -1381,7 +1341,7 @@ var LIVE_REPOS = [
     "owner": "MoFeng2223",
     "desc": "查看 AI 编程额度的灵动岛",
     "lang": "C#",
-    "stars": 1426,
+    "stars": 1434,
     "starText": "1.4k",
     "forks": 0,
     "days": 30,
@@ -1397,7 +1357,7 @@ var LIVE_REPOS = [
     "owner": "academa-labs",
     "desc": "更快的数学动画引擎",
     "lang": "Python",
-    "stars": 2154,
+    "stars": 2163,
     "starText": "2.2k",
     "forks": 1,
     "days": 60,
@@ -1413,7 +1373,7 @@ var LIVE_REPOS = [
     "owner": "yang0",
     "desc": "手绘风格 AI 生图技能包",
     "lang": "HTML",
-    "stars": 8380,
+    "stars": 8392,
     "starText": "8.4k",
     "forks": 1,
     "days": 90,
@@ -1429,7 +1389,7 @@ var LIVE_REPOS = [
     "owner": "saragordic",
     "desc": "给 Mac 窗口穿上毛衣",
     "lang": "C",
-    "stars": 2509,
+    "stars": 2514,
     "starText": "2.5k",
     "forks": 4,
     "days": 45,
@@ -1445,7 +1405,7 @@ var LIVE_REPOS = [
     "owner": "1lck",
     "desc": "轻量级的 Java IDE 编程工具",
     "lang": "Go",
-    "stars": 10130,
+    "stars": 10146,
     "starText": "10.1k",
     "forks": 10,
     "days": 75,
@@ -1461,7 +1421,7 @@ var LIVE_REPOS = [
     "owner": "shihabal3amri",
     "desc": "在安卓设备上用 CarPlay",
     "lang": "Kotlin",
-    "stars": 1721,
+    "stars": 1730,
     "starText": "1.7k",
     "forks": 2,
     "days": 60,
@@ -1477,7 +1437,7 @@ var LIVE_REPOS = [
     "owner": "cathrynlavery",
     "desc": "让 AI 画出有设计感的图",
     "lang": "HTML",
-    "stars": 3459,
+    "stars": 3471,
     "starText": "3.5k",
     "forks": 0,
     "days": 60,
@@ -1493,8 +1453,8 @@ var LIVE_REPOS = [
     "owner": "DavidHDev",
     "desc": "为网页添加交互特效的组件库",
     "lang": "TypeScript",
-    "stars": 1439,
-    "starText": "1.4k",
+    "stars": 1460,
+    "starText": "1.5k",
     "forks": 0,
     "days": 30,
     "avatar": "🔷",
@@ -1509,8 +1469,8 @@ var LIVE_REPOS = [
     "owner": "h4ckf0r0day",
     "desc": "面向 AI 智能体的轻量级无头浏览器",
     "lang": "Rust",
-    "stars": 889,
-    "starText": "889",
+    "stars": 896,
+    "starText": "896",
     "forks": 0,
     "days": 30,
     "avatar": "🦀",
@@ -1525,7 +1485,7 @@ var LIVE_REPOS = [
     "owner": "Noniv",
     "desc": "浏览器里的实时海面模拟器",
     "lang": "HTML",
-    "stars": 2115,
+    "stars": 2131,
     "starText": "2.1k",
     "forks": 0,
     "days": 30,
@@ -1541,7 +1501,7 @@ var LIVE_REPOS = [
     "owner": "Friedrich-M",
     "desc": "一句话让任意 3D 角色动起来",
     "lang": "Python",
-    "stars": 2587,
+    "stars": 2593,
     "starText": "2.6k",
     "forks": 1,
     "days": 60,
@@ -1557,8 +1517,8 @@ var LIVE_REPOS = [
     "owner": "oceanbase",
     "desc": "让 AI 助手共享项目记忆",
     "lang": "Python",
-    "stars": 1649,
-    "starText": "1.6k",
+    "stars": 1665,
+    "starText": "1.7k",
     "forks": 0,
     "days": 30,
     "avatar": "🐍",
@@ -1573,7 +1533,7 @@ var LIVE_REPOS = [
     "owner": "iib0011",
     "desc": "可自托管的全能在线工具箱",
     "lang": "TypeScript",
-    "stars": 1998,
+    "stars": 2004,
     "starText": "2.0k",
     "forks": 1,
     "days": 60,
@@ -1589,8 +1549,8 @@ var LIVE_REPOS = [
     "owner": "ob-f",
     "desc": "用安卓手机打造低成本机器人",
     "lang": "Swift",
-    "stars": 2136,
-    "starText": "2.1k",
+    "stars": 2154,
+    "starText": "2.2k",
     "forks": 0,
     "days": 30,
     "avatar": "🕊️",
@@ -1605,7 +1565,7 @@ var LIVE_REPOS = [
     "owner": "deepseek-ai",
     "desc": "DeepSeek 开源的大模型推理框架",
     "lang": "Python",
-    "stars": 2788,
+    "stars": 2797,
     "starText": "2.8k",
     "forks": 1,
     "days": 60,
@@ -1621,8 +1581,8 @@ var LIVE_REPOS = [
     "owner": "onehumanbeing",
     "desc": "让 AI 自己操作苹果手机",
     "lang": "Swift",
-    "stars": 870,
-    "starText": "870",
+    "stars": 877,
+    "starText": "877",
     "forks": 0,
     "days": 30,
     "avatar": "🕊️",
@@ -1637,7 +1597,7 @@ var LIVE_REPOS = [
     "owner": "mikroverk",
     "desc": "开源的 ESP32 模拟器",
     "lang": "Rust",
-    "stars": 3194,
+    "stars": 3210,
     "starText": "3.2k",
     "forks": 0,
     "days": 60,
@@ -1702,7 +1662,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2024-11-15",
     "category": "原创",
-    "views": 16747,
+    "views": 16759,
     "read": 18,
     "emoji": "🔥",
     "aid": "0ca2b2d2153548898b4bbab9e4c68a7c"
@@ -1712,7 +1672,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2026-01-06",
     "category": "原创",
-    "views": 5459,
+    "views": 5471,
     "read": 6,
     "emoji": "📰",
     "aid": "6df8440e2da1436da00544d334151768"
@@ -1722,7 +1682,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-12-10",
     "category": "原创",
-    "views": 4284,
+    "views": 4301,
     "read": 5,
     "emoji": "📰",
     "aid": "a4841c1c43784112b4d540e05062bdf5"
@@ -1732,7 +1692,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-11-18",
     "category": "原创",
-    "views": 2893,
+    "views": 2895,
     "read": 4,
     "emoji": "📰",
     "aid": "e23cfc38b7b94e22b6236e533158759b"
@@ -1742,7 +1702,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-11-05",
     "category": "原创",
-    "views": 2112,
+    "views": 2115,
     "read": 4,
     "emoji": "📰",
     "aid": "6b00e420133549ecbf1e791dbfb08db1"
@@ -1752,7 +1712,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-10-21",
     "category": "原创",
-    "views": 2863,
+    "views": 2864,
     "read": 4,
     "emoji": "📰",
     "aid": "ccd53189c29b45fb9eae34dbf072a5ca"
@@ -1772,7 +1732,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-08-19",
     "category": "原创",
-    "views": 4911,
+    "views": 4912,
     "read": 5,
     "emoji": "📰",
     "aid": "d73e20d995af4008adc5133c0ec1b41a"
@@ -1782,7 +1742,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-08-12",
     "category": "原创",
-    "views": 2904,
+    "views": 2906,
     "read": 4,
     "emoji": "📰",
     "aid": "9d65ad5abed9409fb2d82fa2666dd54f"
@@ -1802,7 +1762,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-07-15",
     "category": "原创",
-    "views": 3327,
+    "views": 3328,
     "read": 6,
     "emoji": "📰",
     "aid": "6441557012484ef7b9d9570387a2765d"
@@ -1822,7 +1782,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-07-01",
     "category": "原创",
-    "views": 3934,
+    "views": 3935,
     "read": 4,
     "emoji": "📰",
     "aid": "1dfa61126e754bfeb11ef4b755c2bbba"
@@ -1832,7 +1792,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-06-17",
     "category": "原创",
-    "views": 13649,
+    "views": 13651,
     "read": 12,
     "emoji": "📰",
     "aid": "2d5a2581974e417a947a62940c1defe5"
@@ -1842,7 +1802,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-06-10",
     "category": "原创",
-    "views": 4138,
+    "views": 4143,
     "read": 4,
     "emoji": "📰",
     "aid": "f2229c549aa940318303461478798df2"
@@ -1862,7 +1822,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-05-06",
     "category": "原创",
-    "views": 2972,
+    "views": 2974,
     "read": 3,
     "emoji": "📰",
     "aid": "74713077a75d4c36bdbd6c5cf6f200b6"
@@ -1872,7 +1832,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-04-22",
     "category": "原创",
-    "views": 4712,
+    "views": 4715,
     "read": 4,
     "emoji": "📰",
     "aid": "4bd7507e55164821bf7bb6ae2b112158"
@@ -1882,7 +1842,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-04-15",
     "category": "原创",
-    "views": 5240,
+    "views": 5243,
     "read": 5,
     "emoji": "📰",
     "aid": "17b7d705fcdd49029572c5de0fbfdee5"
@@ -1892,7 +1852,7 @@ var LIVE_ARTICLES = [
     "author": "卤蛋",
     "date": "2025-04-01",
     "category": "原创",
-    "views": 3596,
+    "views": 3598,
     "read": 4,
     "emoji": "📰",
     "aid": "0dda860d192e487fa75b1a1a8c69a758"
